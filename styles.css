@@ -575,14 +575,36 @@ body {
 .ing-chip-wrap {
   display: inline-flex;
   align-items: stretch;
-  gap: 4px;
+  gap: 0;
+  border-radius: 16px;
+  box-shadow: var(--shadow-tile);
+  overflow: hidden;
+  transition: transform 0.12s ease, box-shadow 0.14s ease;
+}
+
+.ing-chip-wrap:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(28, 44, 34, 0.1);
+}
+
+.ing-chip-wrap .ing-chip {
+  border-radius: 16px 0 0 16px;
+  border-right: none;
+  box-shadow: none;
+  transform: none;
+}
+
+.ing-chip-wrap .ing-chip:hover {
+  transform: none;
+  box-shadow: none;
 }
 
 .ing-info-btn {
-  border: 1.5px solid #e2b54d;
+  border: 1.5px solid #d4dfd6;
+  border-left: 1px dashed #e2b54d;
   background: #fff6df;
   color: #8a5a00;
-  border-radius: 14px;
+  border-radius: 0 16px 16px 0;
   min-width: 38px;
   min-height: 52px;
   font-size: 1rem;
@@ -591,17 +613,22 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  box-shadow: var(--shadow-tile);
+  box-shadow: none;
 }
 
 .ing-info-btn.is-banned {
   border-color: #de8a8a;
+  border-left: 1px dashed #de8a8a;
   background: #fbe4e4;
   color: #9e1f1f;
 }
 
 .ing-info-btn:hover {
-  transform: translateY(-1px);
+  background: #ffefc2;
+}
+
+.ing-info-btn.is-banned:hover {
+  background: #f7d2d2;
 }
 
 .info-dialog {
