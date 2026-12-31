@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#4E7A5B" />
+  <meta name="description" content="EasyDiet — delikatne i proste przepisy z tego, co jest w lodówce." />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="EasyDiet" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>EasyDiet — Łatwa Dieta</title>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="./icons/icon.svg" alt="EasyDiet logo" class="brand-icon" />
+        <div>
+          <h1 class="brand-title">EasyDiet</h1>
+          <p class="brand-subtitle" id="txt-brand-subtitle">Delikatne posiłki dla wrażliwego żołądka</p>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Nawigacja główna">
+        <button class="nav-btn active" data-tab="fridge">🧊 <span data-i18n="navFridge">Lodówka</span></button>
+        <button class="nav-btn" data-tab="recipes">🍲 <span data-i18n="navRecipes">Przepisy</span></button>
+        <button class="nav-btn" data-tab="menu">📖 <span data-i18n="navMenu">Menu</span></button>
+        <button class="nav-btn" data-tab="settings">⚙️ <span data-i18n="navSettings">Ustawienia</span></button>
+      </nav>
+
+      <button type="button" id="btn-open-favs" class="fav-header-btn" aria-label="Polubione potrawy">
+        <span>❤️</span>
+        <span class="fav-header-text" data-i18n="favButton">Polubione</span>
+        <span class="fav-count" id="fav-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div class="notice-banner" role="note" id="txt-notice-banner">
+      <strong>Wersja testowa:</strong> To 20 przykładowych przepisów (10 słonych + 10 słodkich). Po podaniu diagnozy i zaleceń lekarza zastąpimy je wyłącznie bezpiecznymi potrawami.
+    </div>
+
+    <!-- TAB 1: LODÓWKA -->
+    <section id="tab-fridge" class="tab-panel active" aria-labelledby="fridge-heading">
+      <div class="section-head">
+        <h2 id="fridge-heading" data-i18n="fridgeTitle">Co masz teraz w lodówce?</h2>
+        <p class="section-desc" data-i18n="fridgeDesc">Zaznacz produkty, które są w domu. Pokażemy, co można ugotować albo co trzeba dokupić.</p>
+      </div>
+
+      <div class="fridge-toolbar">
+        <input
+          type="search"
+          id="ingredient-search"
+          class="search-input"
+          placeholder="Szukaj produktu (np. marchew, jabłko)..."
+          aria-label="Szukaj produktu"
+        />
+        <div class="toolbar-actions">
+          <button type="button" id="btn-select-sample" class="btn-secondary" data-i18n="btnSample">Przykładowy zestaw</button>
+          <button type="button" id="btn-clear-fridge" class="btn-ghost" data-i18n="btnClear">Wyczyść</button>
+        </div>
+      </div>
+
+      <div id="ingredient-groups" class="ingredient-groups"></div>
+
+      <div class="fridge-sticky-bar">
+        <div class="sticky-info">
+          <span class="sticky-count" id="selected-count">Zaznaczono: 1 produkt</span>
+          <span class="sticky-hint" id="match-preview">Obliczanie przepisów...</span>
+        </div>
+        <button type="button" id="btn-go-recipes" class="btn-primary" data-i18n="goRecipes">
+          Zobacz przepisy →
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: PRZEPISY (z lodówki) -->
+    <section id="tab-recipes" class="tab-panel" aria-labelledby="recipes-heading">
+      <div class="section-head">
+        <h2 id="recipes-heading" data-i18n="recipesTitle">Przepisy z Twojej lodówki</h2>
+        <p class="section-desc" id="recipes-summary">Dopasowane do produktów w Twojej lodówce.</p>
+      </div>
+
+      <div class="top-type-switcher" role="group" aria-label="Słone czy słodkie">
+        <button type="button" class="type-switch-btn active" data-global-cat="slone" data-i18n="catSavory">🥣 Słone</button>
+        <button type="button" class="type-switch-btn" data-global-cat="slodkie" data-i18n="catSweet">🍓 Słodkie</button>
+      </div>
+
+      <div class="filters-box">
+        <div class="filter-row-split">
+          <div class="filter-group" role="group" aria-label="Tryb dopasowania produktów">
+            <button type="button" class="pill pill-mode active" data-mode="all" data-i18n="modeAll">Wszystkie</button>
+            <button type="button" class="pill pill-mode" data-mode="have" data-i18n="modeHave">✓ Z tego co masz</button>
+            <button type="button" class="pill pill-mode" data-mode="missing" data-i18n="modeMissing">🛒 Brakuje 1–2</button>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Wielkość porcji">
+            <button type="button" class="pill pill-size active" data-size="all" data-i18n="sizeAll">Każda porcja</button>
+            <button type="button" class="pill pill-size" data-size="przekaska" data-i18n="sizeSnack">Przekąska (≤ 250 g)</button>
+            <button type="button" class="pill pill-size" data-size="obiad" data-i18n="sizeDinner">Obiad (&gt; 250 g)</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="recipes-grid" class="recipes-grid"></div>
+      <div id="recipes-empty" class="empty-state hidden">
+        <p class="empty-title" data-i18n="emptyTitle">Brak przepisów dla tych filtrów</p>
+        <p class="empty-desc" data-i18n="emptyDesc">Zmień filtry lub sprawdź listę zakazanych produktów w Ustawieniach.</p>
+        <button type="button" id="btn-reset-filters" class="btn-secondary" data-i18n="btnResetFilters">Pokaż wszystkie</button>
+      </div>
+    </section>
+
+    <!-- TAB 3: MENU / POMYSŁY (niezależnie od lodówki) -->
+    <section id="tab-menu" class="tab-panel" aria-labelledby="menu-heading">
+      <div class="section-head">
+        <h2 id="menu-heading" data-i18n="menuTitle">Menu i pomysły na jedzenie</h2>
+        <p class="section-desc" data-i18n="menuDesc">Wszystkie dozwolone potrawy — nawet jeśli brakuje produktów w lodówce. Produkty z całkowitym zakazem są ukryte.</p>
+      </div>
+
+      <div class="top-type-switcher" role="group" aria-label="Słone czy słodkie w menu">
+        <button type="button" class="type-switch-btn active" data-global-cat="slone" data-i18n="catSavory">🥣 Słone</button>
+        <button type="button" class="type-switch-btn" data-global-cat="slodkie" data-i18n="catSweet">🍓 Słodkie</button>
+      </div>
+
+      <div class="filters-box">
+        <div class="filter-group" role="group" aria-label="Wielkość porcji w menu">
+          <button type="button" class="pill pill-msize active" data-msize="all" data-i18n="sizeAll">Każda porcja</button>
+          <button type="button" class="pill pill-msize" data-msize="przekaska" data-i18n="sizeSnack">Przekąska (≤ 250 g)</button>
+          <button type="button" class="pill pill-msize" data-msize="obiad" data-i18n="sizeDinner">Obiad (&gt; 250 g)</button>
+        </div>
+      </div>
+
+      <div id="menu-grid" class="recipes-grid"></div>
+    </section>
+
+    <!-- TAB 4: USTAWIENIA, ZAKAZANE PRODUKTY & PANEL LAPTOPA -->
+    <section id="tab-settings" class="tab-panel" aria-labelledby="settings-heading">
+      <div class="section-head">
+        <h2 id="settings-heading" data-i18n="settingsTitle">Ustawienia i zakazane produkty</h2>
+        <p class="section-desc" data-i18n="settingsDesc">Dostosuj język, rozmiar liter, listę zakazanych produktów oraz synchronizację z laptopa.</p>
+      </div>
+
+      <!-- Language & Font Size -->
+      <div class="settings-top-grid">
+        <div class="card">
+          <h3 data-i18n="langCardTitle">🌐 Język aplikacji</h3>
+          <div class="segmented-row">
+            <button type="button" class="seg-btn active" data-lang="pl">🇵🇱 Polski</button>
+            <button type="button" class="seg-btn" data-lang="uk">🇺🇦 Українська</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="fontCardTitle">🔤 Rozmiar liter</h3>
+          <div class="segmented-row">
+            <button type="button" class="seg-btn active" data-font="normal" data-i18n="fontNormal">Normalny</button>
+            <button type="button" class="seg-btn" data-font="large" data-i18n="fontLarge">Duży</button>
+            <button type="button" class="seg-btn" data-font="xl" data-i18n="fontXL">Bardzo duży</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Forbidden / Restricted Products -->
+      <div class="card forbidden-card">
+        <h3 data-i18n="forbiddenTitle">🚫 Zakazane i ograniczane produkty</h3>
+        <p class="card-help" id="txt-forbidden-help">
+          Kliknij produkt, aby przełączyć jego status. Produkty z <b>Całkowity zakaz</b> automatycznie ukrywają przepisy.
+        </p>
+
+        <div class="forbidden-legend">
+          <span class="leg-pill leg-allowed">✓ <span data-i18n="legendAllowed">Dozwolone</span></span>
+          <span class="leg-pill leg-rare">⚠ <span data-i18n="legendRare">Rzadko / mało</span></span>
+          <span class="leg-pill leg-banned">⛔ <span data-i18n="legendBanned">Zakaz</span></span>
+        </div>
+
+        <div class="custom-forbidden-form">
+          <input
+            type="text"
+            id="custom-forbidden-input"
+            class="text-input"
+            placeholder="Dodaj własny produkt (np. cebula, pieprz)..."
+          />
+          <button type="button" id="btn-add-banned" class="btn-banned" data-i18n="btnAddBanned">Dodaj: Zakaz</button>
+          <button type="button" id="btn-add-rare" class="btn-rare" data-i18n="btnAddRare">Dodaj: Rzadko / mało</button>
+        </div>
+
+        <p class="hidden-count-note" id="hidden-recipes-note"></p>
+        <div id="forbidden-chips" class="forbidden-chips"></div>
+      </div>
+
+      <!-- Sync & Add Recipe -->
+      <div class="manage-grid">
+        <div class="card sync-card">
+          <h3 data-i18n="syncTitle">☁️ Aktualizacja z laptopa i dodawanie</h3>
+          <p class="card-help" data-i18n="syncHelp">
+            Wklej link do pliku recipes.json w chmurze, aby telefon sam pobierał nowe przepisy z laptopa.
+          </p>
+          <div class="sync-status" id="sync-status">Źródło danych: lokalny plik <code>data/recipes.json</code></div>
+          <label class="field-label" for="sync-url-input" data-i18n="syncUrlLabel">Link do pliku recipes.json w chmurze</label>
+          <input
+            type="url"
+            id="sync-url-input"
+            class="text-input"
+            placeholder="https://twoj-link.pl/recipes.json"
+          />
+          <div class="btn-row">
+            <button type="button" id="btn-save-sync" class="btn-primary" data-i18n="btnSaveSync">Zapisz i aktualizuj</button>
+            <button type="button" id="btn-sync-now" class="btn-secondary" data-i18n="btnSyncNow">Sprawdź teraz</button>
+          </div>
+          <hr class="divider" />
+          <div class="btn-row">
+            <button type="button" id="btn-export-json" class="btn-secondary" data-i18n="btnExport">⬇ Pobierz recipes.json</button>
+            <label class="btn-secondary file-label">
+              <span data-i18n="btnImport">⬆ Wczytaj JSON</span>
+              <input type="file" id="import-json-input" accept="application/json" hidden />
+            </label>
+          </div>
+        </div>
+
+        <form id="add-recipe-form" class="card form-card">
+          <h3 data-i18n="addRecipeTitle">➕ Dodaj nowy przepis</h3>
+
+          <label class="field-label" for="r-title">Nazwa potrawy *</label>
+          <input id="r-title" class="text-input" required placeholder="np. Delikatny krem z brokuła" />
+
+          <div class="form-row-2">
+            <div>
+              <label class="field-label" for="r-category">Kategoria</label>
+              <select id="r-category" class="text-input">
+                <option value="slone">Słone / Wytrawne</option>
+                <option value="slodkie">Słodkie</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="r-size">Typ posiłku</label>
+              <select id="r-size" class="text-input">
+                <option value="przekaska">Mała przekąska (do 250 g)</option>
+                <option value="obiad">Obiad (powyżej 250 g)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-3">
+            <div>
+              <label class="field-label" for="r-weight">Waga (g) *</label>
+              <input id="r-weight" type="number" min="50" max="1500" class="text-input" value="320" required />
+            </div>
+            <div>
+              <label class="field-label" for="r-time">Czas (min) *</label>
+              <input id="r-time" type="number" min="1" max="180" class="text-input" value="20" required />
+            </div>
+            <div>
+              <label class="field-label" for="r-difficulty">Łatwość (1–5)</label>
+              <select id="r-difficulty" class="text-input">
+                <option value="5">5 ★ Bardzo łatwe</option>
+                <option value="4">4 ★ Łatwe</option>
+                <option value="3">3 ★ Średnie</option>
+                <option value="2">2 ★ Trudniejsze</option>
+                <option value="1">1 ★ Wymagające</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="field-label" for="r-texture">Konsystencja</label>
+          <input id="r-texture" class="text-input" value="Gładkie purée (z blendera)" />
+
+          <label class="field-label" for="r-desc">Krótki opis *</label>
+          <input id="r-desc" class="text-input" required placeholder="Krótkie zdanie wyświetlane na karcie przepisu" />
+
+          <label class="field-label" for="r-image">Link do zdjęcia z internetu (opcjonalnie)</label>
+          <input id="r-image" type="url" class="text-input" placeholder="https://..." />
+
+          <label class="field-label" for="r-ingredients">
+            Składniki (każdy w nowej linii: <code>nazwa | gramy | jednostka</code>)
+          </label>
+          <textarea id="r-ingredients" class="text-area" rows="4" required placeholder="Marchew | 200 | g&#10;Ziemniak | 100 | g&#10;Woda | 250 | ml"></textarea>
+
+          <label class="field-label" for="r-steps">Kroki przygotowania (każdy krok w nowej linii)</label>
+          <textarea id="r-steps" class="text-area" rows="4" required placeholder="Pokrój warzywa.&#10;Gotuj 15 minut do miękkości.&#10;Zblenduj na gładki krem."></textarea>
+
+          <button type="submit" class="btn-primary btn-full" data-i18n="btnAddRecipe">Dodaj przepis do EasyDiet</button>
+        </form>
+      </div>
+
+      <div class="card custom-list-card">
+        <h3 data-i18n="customListTitle">Twoje dodane przepisy</h3>
+        <div id="custom-recipes-list" class="custom-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MOBILE BOTTOM NAV (for Grandma on Android) -->
+  <nav class="bottom-nav" aria-label="Nawigacja mobilna">
+    <button class="bnav-btn active" data-tab="fridge">
+      <span class="bnav-icon">🧊</span>
+      <span data-i18n="navFridge">Lodówka</span>
+    </button>
+    <button class="bnav-btn" data-tab="recipes">
+      <span class="bnav-icon">🍲</span>
+      <span data-i18n="navRecipes">Przepisy</span>
+    </button>
+    <button class="bnav-btn" data-tab="menu">
+      <span class="bnav-icon">📖</span>
+      <span data-i18n="navMenu">Menu</span>
+    </button>
+    <button class="bnav-btn" data-tab="settings">
+      <span class="bnav-icon">⚙️</span>
+      <span data-i18n="navSettings">Ustawienia</span>
+    </button>
+  </nav>
+
+  <!-- FAVORITES SIDE DRAWER -->
+  <aside id="fav-drawer" class="fav-drawer hidden" aria-label="Polubione potrawy">
+    <div class="fav-backdrop" id="fav-backdrop"></div>
+    <div class="fav-panel">
+      <div class="fav-panel-head">
+        <h2 data-i18n="favTitle">❤️ Polubione potrawy</h2>
+        <button type="button" id="fav-close" class="fav-close" aria-label="Zamknij">✕</button>
+      </div>
+      <div id="fav-list" class="fav-list"></div>
+    </div>
+  </aside>
+
+  <!-- RECIPE DETAIL MODAL -->
+  <div id="recipe-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-sheet">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Zamknij przepis">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./i18n.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

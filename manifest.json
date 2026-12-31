@@ -1,0 +1,19 @@
+{
+  "name": "EasyDiet — Łatwa Dieta dla Babci",
+  "short_name": "EasyDiet",
+  "description": "Proste i delikatne przepisy z tego, co jest w lodówce. Zaprojektowana z myślą o wrażliwym żołądku.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F2",
+  "theme_color": "#4E7A5B",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#4E7A5B"/>
+  <circle cx="256" cy="256" r="196" fill="#FAF7F2" opacity="0.14"/>
+  <!-- Soft bowl -->
+  <path d="M112 248h288c0 92-64 152-144 152s-144-60-144-152z" fill="#FAF7F2"/>
+  <rect x="96" y="232" width="320" height="28" rx="14" fill="#FFFFFF"/>
+  <!-- Gentle steam / leaf -->
+  <path d="M256 208c0-52 38-88 86-92-4 48-38 86-86 92z" fill="#A9D18E"/>
+  <path d="M244 212c0-44-30-74-70-78 4 40 30 72 70 78z" fill="#DCE9D5"/>
+  <!-- Subtle spoon line -->
+  <path d="M168 310c24 28 56 42 88 42s64-14 88-42" fill="none" stroke="#4E7A5B" stroke-width="16" stroke-linecap="round"/>
+</svg>

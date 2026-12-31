@@ -1,0 +1,2042 @@
+{
+  "version": "3.0.0",
+  "updatedAt": "2026-12-31T17:25:00Z",
+  "diagnosisContext": "C16 / C78.6 — dieta lekkostrawna, miękka/miksowana, małe częste porcje (źródła: NCEŻ, Zwrotnik Raka, NCI, MSKCC).",
+  "defaultRestrictions": {
+    "smazone": "banned",
+    "ostre_przyprawy": "banned",
+    "duzo_soli": "banned",
+    "mocny_rosol": "banned",
+    "cebula_czosnek": "banned",
+    "ocet_musztarda": "banned",
+    "surowe_kapustne": "banned",
+    "wedliny_konserwy": "banned",
+    "tluste_mieso": "banned",
+    "sery_zolte": "banned",
+    "pieczywo_razowe": "banned",
+    "grube_kasze": "banned",
+    "napoje_gazowane": "banned",
+    "kawa_alkohol": "banned",
+    "kakao_czekolada": "banned",
+    "orzechy_pestki": "banned",
+    "cytrusy": "banned",
+    "twarde_surowe": "banned",
+    "kalafior": "rare",
+    "brokul": "rare",
+    "mleko": "rare",
+    "pomidor": "rare",
+    "miod": "rare",
+    "cynamon": "rare"
+  },
+  "ingredients": [
+    {
+      "id": "woda",
+      "name": "Woda niegazowana",
+      "nameUk": "Негазована вода",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "💧",
+      "popular": true,
+      "rank": 1
+    },
+    {
+      "id": "marchew",
+      "name": "Marchew",
+      "nameUk": "Морква",
+      "group": "Warzywa gotowane",
+      "emoji": "🥕",
+      "popular": true,
+      "rank": 2
+    },
+    {
+      "id": "ziemniak",
+      "name": "Ziemniak",
+      "nameUk": "Картопля",
+      "group": "Warzywa gotowane",
+      "emoji": "🥔",
+      "popular": true,
+      "rank": 3
+    },
+    {
+      "id": "cukinia",
+      "name": "Cukinia (bez skórki)",
+      "nameUk": "Кабачок (без шкірки)",
+      "group": "Warzywa gotowane",
+      "emoji": "🥒",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "id": "dynia",
+      "name": "Dynia",
+      "nameUk": "Гарбуз",
+      "group": "Warzywa gotowane",
+      "emoji": "🎃",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "id": "ryz",
+      "name": "Ryż biały",
+      "nameUk": "Білий рис",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🍚",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "id": "kurczak",
+      "name": "Pierś z kurczaka",
+      "nameUk": "Куряче філе",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🍗",
+      "popular": true,
+      "rank": 7
+    },
+    {
+      "id": "indyk",
+      "name": "Pierś z indyka",
+      "nameUk": "Філе індички",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🦃",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "id": "jablko",
+      "name": "Jabłko słodkie (bez skórki)",
+      "nameUk": "Яблуко солодке (без шкірки)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🍎",
+      "popular": true,
+      "rank": 9
+    },
+    {
+      "id": "banan",
+      "name": "Dojrzały banan",
+      "nameUk": "Стиглий банан",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🍌",
+      "popular": true,
+      "rank": 10
+    },
+    {
+      "id": "platki_owsiane",
+      "name": "Płatki owsiane drobne",
+      "nameUk": "Вівсяні пластівці дрібні",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🌾",
+      "popular": true,
+      "rank": 11
+    },
+    {
+      "id": "kasza_manna",
+      "name": "Kasza manna",
+      "nameUk": "Манна крупа",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🥣",
+      "popular": true,
+      "rank": 12
+    },
+    {
+      "id": "maslo",
+      "name": "Masło świeże",
+      "nameUk": "Свіже вершкове масло",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🧈",
+      "popular": true,
+      "rank": 13
+    },
+    {
+      "id": "oliwa",
+      "name": "Oliwa z oliwek (na zimno)",
+      "nameUk": "Оливкова олія (холодна)",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🫒",
+      "popular": true,
+      "rank": 14
+    },
+    {
+      "id": "rumianek",
+      "name": "Rumianek / stokrotka (susz)",
+      "nameUk": "Ромашка / стокротка (сушена)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌼",
+      "popular": true,
+      "rank": 15
+    },
+    {
+      "id": "jajko",
+      "name": "Jajko",
+      "nameUk": "Яйце",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🥚",
+      "popular": true,
+      "rank": 16
+    },
+    {
+      "id": "pietruszka",
+      "name": "Korzeń pietruszki",
+      "nameUk": "Корінь петрушки",
+      "group": "Warzywa gotowane",
+      "emoji": "🌿",
+      "rank": 20
+    },
+    {
+      "id": "batat",
+      "name": "Batat",
+      "nameUk": "Батат",
+      "group": "Warzywa gotowane",
+      "emoji": "🍠",
+      "rank": 21
+    },
+    {
+      "id": "burak",
+      "name": "Burak gotowany",
+      "nameUk": "Буряк варений",
+      "group": "Warzywa gotowane",
+      "emoji": "🫜",
+      "rank": 22
+    },
+    {
+      "id": "seler",
+      "name": "Seler korzeniowy (gotowany)",
+      "nameUk": "Корінь селери (варений)",
+      "group": "Warzywa gotowane",
+      "emoji": "🥬",
+      "rank": 23
+    },
+    {
+      "id": "szpinak",
+      "name": "Szpinak delikatny (miksowany)",
+      "nameUk": "Шпинат ніжний (зблендерований)",
+      "group": "Warzywa gotowane",
+      "emoji": "🍃",
+      "rank": 24
+    },
+    {
+      "id": "kabaczek",
+      "name": "Kabaczek (obrany)",
+      "nameUk": "Кабачок стиглий (очищений)",
+      "group": "Warzywa gotowane",
+      "emoji": "🥒",
+      "rank": 25
+    },
+    {
+      "id": "kalafior",
+      "name": "Kalafior (ostrożnie)",
+      "nameUk": "Цвітна капуста (обережно)",
+      "group": "Warzywa gotowane",
+      "emoji": "🥦",
+      "rank": 28
+    },
+    {
+      "id": "brokul",
+      "name": "Brokuł (ostrożnie)",
+      "nameUk": "Броколі (обережно)",
+      "group": "Warzywa gotowane",
+      "emoji": "🥦",
+      "rank": 29
+    },
+    {
+      "id": "pomidor",
+      "name": "Pomidor (bez skórki, ostrożnie)",
+      "nameUk": "Помідор (без шкірки, обережно)",
+      "group": "Warzywa gotowane",
+      "emoji": "🍅",
+      "rank": 30
+    },
+    {
+      "id": "gruszka",
+      "name": "Gruszka dojrzała (bez skórki)",
+      "nameUk": "Груша стигла (без шкірки)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🍐",
+      "rank": 31
+    },
+    {
+      "id": "brzoskwinia",
+      "name": "Brzoskwinia (bez skórki)",
+      "nameUk": "Персик (без шкірки)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🍑",
+      "rank": 32
+    },
+    {
+      "id": "morela",
+      "name": "Morela (bez skórki, gotowana)",
+      "nameUk": "Абрикос (без шкірки, варений)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🟠",
+      "rank": 33
+    },
+    {
+      "id": "jagoda",
+      "name": "Jagody / borówki (przecedzone)",
+      "nameUk": "Чорниця / лохина (проціджені)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🫐",
+      "rank": 34
+    },
+    {
+      "id": "melon",
+      "name": "Melon (bardzo miękki, dojrzały)",
+      "nameUk": "Диня (дуже м'яка, стигла)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🍈",
+      "rank": 35
+    },
+    {
+      "id": "awokado",
+      "name": "Awokado (dojrzałe, miękkie)",
+      "nameUk": "Авокадо (стигле, м'яке)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🥑",
+      "rank": 36
+    },
+    {
+      "id": "sok_jablkowy",
+      "name": "Łagodny sok jabłkowy (bez cukru)",
+      "nameUk": "Лагідний яблучний сік (без цукру)",
+      "group": "Owoce miękkie / gotowane",
+      "emoji": "🧃",
+      "rank": 37
+    },
+    {
+      "id": "kasza_jaglana",
+      "name": "Kasza jaglana",
+      "nameUk": "Пшоняна крупа",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🟡",
+      "rank": 40
+    },
+    {
+      "id": "kasza_kukurydziana",
+      "name": "Kasza kukurydziana (kleik)",
+      "nameUk": "Кукурудзяна крупа (дрібна)",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🌽",
+      "rank": 41
+    },
+    {
+      "id": "platki_ryzowe",
+      "name": "Płatki ryżowe",
+      "nameUk": "Рисові пластівці",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🍚",
+      "rank": 42
+    },
+    {
+      "id": "kuskus",
+      "name": "Kuskus (bardzo miękki)",
+      "nameUk": "Кускус (дуже м'який)",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🥣",
+      "rank": 43
+    },
+    {
+      "id": "makaron_drobny",
+      "name": "Drobny jasny makaron (nitki)",
+      "nameUk": "Дрібна світла локшина",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🍜",
+      "rank": 44
+    },
+    {
+      "id": "chleb_pszenny",
+      "name": "Czerstwy jasny chleb (rozmoczony)",
+      "nameUk": "Черствий білий хліб (розм'якшений)",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🍞",
+      "rank": 45
+    },
+    {
+      "id": "siemie_lniane",
+      "name": "Siemię lniane (mielone)",
+      "nameUk": "Насіння льону (мелене)",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🤎",
+      "rank": 46
+    },
+    {
+      "id": "maka_ziemniaczana",
+      "name": "Mąka ziemniaczana",
+      "nameUk": "Картопляний крохмаль",
+      "group": "Zboża, kasze i pieczywo jasne",
+      "emoji": "🥄",
+      "rank": 47
+    },
+    {
+      "id": "dorsz",
+      "name": "Dorsz (filet bez ości)",
+      "nameUk": "Тріска (філе без кісток)",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🐟",
+      "rank": 50
+    },
+    {
+      "id": "mintaj",
+      "name": "Mintaj / morszczuk (filet)",
+      "nameUk": "Минтай / хек (філе)",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🐟",
+      "rank": 51
+    },
+    {
+      "id": "sandacz",
+      "name": "Sandacz / pstrąg (gotowany)",
+      "nameUk": "Судак / форель (варена)",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🐠",
+      "rank": 52
+    },
+    {
+      "id": "cielecina",
+      "name": "Cielęcina chuda (gotowana)",
+      "nameUk": "Нежирна телятина (варена)",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🥩",
+      "rank": 53
+    },
+    {
+      "id": "krolik",
+      "name": "Mięso z królika (gotowane)",
+      "nameUk": "Кролик (варений)",
+      "group": "Mięso chude, ryby i jajka",
+      "emoji": "🍖",
+      "rank": 54
+    },
+    {
+      "id": "twarog",
+      "name": "Twaróg chudy / półtłusty",
+      "nameUk": "Сир кисломолочний",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🧀",
+      "rank": 60
+    },
+    {
+      "id": "jogurt",
+      "name": "Jogurt naturalny łagodny",
+      "nameUk": "Натуральний йогурт лагідний",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🥛",
+      "rank": 61
+    },
+    {
+      "id": "kefir",
+      "name": "Kefir naturalny (łagodny)",
+      "nameUk": "Кефір натуральний",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🥛",
+      "rank": 62
+    },
+    {
+      "id": "maslanka",
+      "name": "Maślanka naturalna",
+      "nameUk": "Маслянка натуральна",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🥛",
+      "rank": 63
+    },
+    {
+      "id": "mleko",
+      "name": "Mleko krowie (ostrożnie)",
+      "nameUk": "Коров'яче молоко (обережно)",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🥛",
+      "rank": 64
+    },
+    {
+      "id": "napoj_owsiany",
+      "name": "Napój owsiany / migdałowy",
+      "nameUk": "Вівсяний / мигдальний напій",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🥛",
+      "rank": 65
+    },
+    {
+      "id": "olej_rzepakowy",
+      "name": "Olej rzepakowy (na zimno)",
+      "nameUk": "Ріпакова олія (холодна)",
+      "group": "Nabiał i łagodne tłuszcze",
+      "emoji": "🫙",
+      "rank": 66
+    },
+    {
+      "id": "bulion",
+      "name": "Łagodny wywar warzywny (bez soli)",
+      "nameUk": "Легкий овочевий відвар (без солі)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🍲",
+      "rank": 70
+    },
+    {
+      "id": "koperek",
+      "name": "Koperek (odrobina)",
+      "nameUk": "Кріп (дрібка)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌱",
+      "rank": 71
+    },
+    {
+      "id": "natka",
+      "name": "Natka pietruszki (drobna)",
+      "nameUk": "Зелень петрушки",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌿",
+      "rank": 72
+    },
+    {
+      "id": "majeranek",
+      "name": "Majeranek (szczypta)",
+      "nameUk": "Майоран (дрібка)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌿",
+      "rank": 73
+    },
+    {
+      "id": "bazylia",
+      "name": "Bazylia (szczypta)",
+      "nameUk": "Базилік (дрібка)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌿",
+      "rank": 74
+    },
+    {
+      "id": "wanilia",
+      "name": "Wanilia (odrobina)",
+      "nameUk": "Ваніль (дрібка)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🌸",
+      "rank": 75
+    },
+    {
+      "id": "melisa",
+      "name": "Melisa (napar ziołowy)",
+      "nameUk": "Меліса (трав'яний чай)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🍵",
+      "rank": 76
+    },
+    {
+      "id": "koper_wloski",
+      "name": "Koper włoski (słaby napar)",
+      "nameUk": "Фенхель (слабкий настій)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🍵",
+      "rank": 77
+    },
+    {
+      "id": "miod",
+      "name": "Miód / cukier (minimalnie)",
+      "nameUk": "Мед / цукор (мінімально)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🍯",
+      "rank": 78
+    },
+    {
+      "id": "cynamon",
+      "name": "Cynamon (szczypta)",
+      "nameUk": "Кориця (дрібка)",
+      "group": "Napoje i łagodne zioła",
+      "emoji": "🪵",
+      "rank": 79
+    },
+    {
+      "id": "smazone",
+      "name": "Smażone i tłuste potrawy",
+      "nameUk": "Смажені та жирні страви",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🍳",
+      "rank": 90
+    },
+    {
+      "id": "ostre_przyprawy",
+      "name": "Ostre przyprawy, pieprz, chili",
+      "nameUk": "Гострі спеції, перець, чилі",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🌶️",
+      "rank": 91
+    },
+    {
+      "id": "duzo_soli",
+      "name": "Dużo soli i kostki rosołowe",
+      "nameUk": "Багато солі та бульйонні кубики",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🧂",
+      "rank": 92
+    },
+    {
+      "id": "mocny_rosol",
+      "name": "Esencjonalne / tłuste rosoły",
+      "nameUk": "Насичені / жирні бульйони",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🥣",
+      "rank": 93
+    },
+    {
+      "id": "cebula_czosnek",
+      "name": "Cebula, czosnek i por",
+      "nameUk": "Цибуля, часник і порей",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🧅",
+      "rank": 94
+    },
+    {
+      "id": "ocet_musztarda",
+      "name": "Ocet, musztarda, chrzan",
+      "nameUk": "Оцет, гірчиця, хрін",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🫙",
+      "rank": 95
+    },
+    {
+      "id": "surowe_kapustne",
+      "name": "Kapusta, groch, fasola, bób",
+      "nameUk": "Капуста, горох, квасоля, боби",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🫘",
+      "rank": 96
+    },
+    {
+      "id": "wedliny_konserwy",
+      "name": "Wędliny, konserwy, fast food",
+      "nameUk": "Ковбаси, консерви, фастфуд",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🌭",
+      "rank": 97
+    },
+    {
+      "id": "tluste_mieso",
+      "name": "Tłuste mięso (wieprzowina, kaczka)",
+      "nameUk": "Жирне м'ясо (свинина, качка)",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🥓",
+      "rank": 98
+    },
+    {
+      "id": "sery_zolte",
+      "name": "Sery żółte i topione",
+      "nameUk": "Тверді та плавлені сири",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🧀",
+      "rank": 99
+    },
+    {
+      "id": "pieczywo_razowe",
+      "name": "Pieczywo razowe, otręby",
+      "nameUk": "Цільнозерновий хліб, висівки",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🥖",
+      "rank": 100
+    },
+    {
+      "id": "grube_kasze",
+      "name": "Grube kasze (gryczana)",
+      "nameUk": "Грубі крупи (гречка)",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🌾",
+      "rank": 101
+    },
+    {
+      "id": "napoje_gazowane",
+      "name": "Napoje gazowane",
+      "nameUk": "Газовані напої",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🥤",
+      "rank": 102
+    },
+    {
+      "id": "kawa_alkohol",
+      "name": "Mocna kawa i alkohol",
+      "nameUk": "Міцна кава та алкоголь",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "☕",
+      "rank": 103
+    },
+    {
+      "id": "kakao_czekolada",
+      "name": "Kakao i czekolada",
+      "nameUk": "Какао та шоколад",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🍫",
+      "rank": 104
+    },
+    {
+      "id": "orzechy_pestki",
+      "name": "Orzechy, pestki i twarde skórki",
+      "nameUk": "Горіхи, насіння та тверда шкірка",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🥜",
+      "rank": 105
+    },
+    {
+      "id": "cytrusy",
+      "name": "Kwaśne owoce i cytrusy",
+      "nameUk": "Кислі фрукти та цитрусові",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🍋",
+      "rank": 106
+    },
+    {
+      "id": "twarde_surowe",
+      "name": "Papryka, ogórek, rzodkiewka",
+      "nameUk": "Перець, огірок, редиска",
+      "group": "Zakazane wg wytycznych C16/C78.6",
+      "emoji": "🫑",
+      "rank": 107
+    }
+  ],
+  "recipes": [
+    {
+      "id": "krem-marchew-ziemniak",
+      "title": "Aksamitny krem z marchewki i ziemniaka",
+      "titleUk": "Оксамитовий крем-суп з моркви та картоплі",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 25,
+      "timeBreakdown": "5 min obieranie • 18 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki krem (z blendera)",
+      "textureUk": "Гладкий крем (з блендера)",
+      "shortDescription": "Mała, letnia i bardzo łagodna zupka krem bez soli i przypraw.",
+      "shortDescriptionUk": "Невеликий, теплий і дуже лагідний крем-суп без солі та спецій.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 140,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 220,
+          "unit": "ml"
+        },
+        {
+          "id": "oliwa",
+          "name": "Oliwa z oliwek",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Obierz marchewkę i ziemniaka, pokrój w małe kawałki.",
+        "Gotuj w 220 ml wody pod przykryciem przez 18 minut.",
+        "Dodaj łyżeczkę oliwy na surowo i dokładnie zblenduj.",
+        "Podaj letnie, bez popijania podczas jedzenia."
+      ],
+      "dietNote": "Mała porcja zgodna z zaleceniem 5–6 lekkich posiłków dziennie (NCEŻ / NCI).",
+      "dietNoteUk": "Невелика порція за рекомендацією 5–6 легких прийомів їжі на день."
+    },
+    {
+      "id": "krem-dynia-oliwa",
+      "title": "Delikatny krem z dyni z oliwą",
+      "titleUk": "Ніжний гарбузовий крем-суп з оливковою олією",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 270,
+      "cookingTimeMinutes": 25,
+      "timeBreakdown": "5 min krojenie • 18 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki krem (z blendera)",
+      "textureUk": "Гладкий крем (з блендера)",
+      "shortDescription": "Naturalnie łagodna, ciepła zupa z miąższu dyni i ziemniaka.",
+      "shortDescriptionUk": "Природно ніжна тепла страва з гарбуза та картоплі.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG/330px-K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "dynia",
+          "name": "Dynia (bez pestek)",
+          "grams": 180,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 230,
+          "unit": "ml"
+        },
+        {
+          "id": "oliwa",
+          "name": "Oliwa z oliwek",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Pokrój obrany miąższ dyni i ziemniaka w drobną kostkę.",
+        "Gotuj w wodzie przez 18 minut do pełnej miękkości.",
+        "Dodaj oliwę i zblenduj na gładki krem."
+      ],
+      "dietNote": "Oliwa dodana po ugotowaniu zwiększa kaloryczność małej porcji.",
+      "dietNoteUk": "Оливкова олія після варіння підвищує калорійність маленької порції."
+    },
+    {
+      "id": "zupa-kurczak-ryz",
+      "title": "Odżywcza zupa krem z kurczakiem i ryżem",
+      "titleUk": "Поживний крем-суп з куркою та рисом",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 295,
+      "cookingTimeMinutes": 30,
+      "timeBreakdown": "5 min przygotowanie • 22 min gotowanie • 3 min blendowanie",
+      "difficulty": 4,
+      "texture": "Gładkie, białkowe purée",
+      "textureUk": "Гладке білкове пюре",
+      "shortDescription": "Łatwostrawne białko z gotowanego kurczaka, miękkiego ryżu i marchwi.",
+      "shortDescriptionUk": "Легкозасвоюваний білок з вареної курки, рису та моркви.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kurczak",
+          "name": "Pierś z kurczaka",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "ryz",
+          "name": "Ryż biały",
+          "grams": 35,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "pietruszka",
+          "name": "Korzeń pietruszki",
+          "grams": 25,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 300,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój kurczaka, marchew i pietruszkę w małą kostkę.",
+        "Wsyp ryż, zalej wodą i gotuj 22 minuty na małym ogniu.",
+        "Zblenduj na bardzo gładki krem bez grudek."
+      ],
+      "dietNote": "Białko pomaga chronić mięśnie i siły podczas leczenia onkologicznego.",
+      "dietNoteUk": "Білок допомагає берегти сили та м'язи під час лікування."
+    },
+    {
+      "id": "zupa-indyk-cukinia",
+      "title": "Kremowa zupa z indykiem i cukinią",
+      "titleUk": "Крем-суп з індичкою та кабачком",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 290,
+      "cookingTimeMinutes": 27,
+      "timeBreakdown": "5 min krojenie • 20 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Bardzo gładki krem",
+      "textureUk": "Дуже гладкий крем",
+      "shortDescription": "Chudy gotowany indyk i obrana cukinia w delikatnej kremowej postaci.",
+      "shortDescriptionUk": "Пісна варена індичка та очищений кабачок у формі ніжного крему.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "indyk",
+          "name": "Pierś z indyka",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "cukinia",
+          "name": "Cukinia (obrana)",
+          "grams": 145,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 270,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz cukinię i ziemniaka, usuń pestki.",
+        "Pokrój indyka i warzywa na drobne kawałki.",
+        "Gotuj 20 minut pod przykryciem i dokładnie zblenduj."
+      ],
+      "dietNote": "Bez smażenia i ostrych przypraw — bardzo łagodne dla żołądka.",
+      "dietNoteUk": "Без смаження та гострих спецій — дуже м'яко для шлунка."
+    },
+    {
+      "id": "puree-dorsz-ziemniak",
+      "title": "Dorsz gotowany w purée ziemniaczanym",
+      "titleUk": "Варена тріска у картопляному пюре",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 275,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "4 min przygotowanie • 18 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Wilgotne, miękkie purée",
+      "textureUk": "Вологе, м'яке пюре",
+      "shortDescription": "Chuda biała ryba bez ości zmiksowana z ziemniakiem i odrobiną masła.",
+      "shortDescriptionUk": "Нежирна біла риба без кісток у ніжному картопляному пюре.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sous_vide_mashed_potatoes.jpg/330px-Sous_vide_mashed_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "dorsz",
+          "name": "Dorsz (filet bez ości)",
+          "grams": 90,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 145,
+          "unit": "g"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło świeże",
+          "grams": 6,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 250,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Sprawdź dokładnie filet, czy nie ma ości.",
+        "Gotuj ziemniaki 12 minut, dorzuć dorsza i gotuj jeszcze 6 minut.",
+        "Zblenduj z masłem i kilkoma łyżkami wywaru."
+      ],
+      "dietNote": "Chuda ryba to jedno z najlepiej tolerowanych źródeł białka (NCEŻ).",
+      "dietNoteUk": "Нежирна риба — одне з найкращих легких джерел білка."
+    },
+    {
+      "id": "puree-mintaj-marchew",
+      "title": "Mintaj w delikatnym purée z marchwi",
+      "titleUk": "Минтай у ніжному морквяному пюре",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 265,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "4 min przygotowanie • 16 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Miękkie purée",
+      "textureUk": "М'яке пюре",
+      "shortDescription": "Białkowa porcja z gotowanego mintaja, słodkiej marchewki i oleju.",
+      "shortDescriptionUk": "Білкова порція з вареного минтая, моркви та олії.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "mintaj",
+          "name": "Mintaj (filet bez ości)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 110,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "olej_rzepakowy",
+          "name": "Olej rzepakowy",
+          "grams": 5,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 240,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój warzywa i gotuj 10 minut.",
+        "Dodaj filet z mintaja i gotuj jeszcze 6 minut.",
+        "Dodaj łyżeczkę oleju rzepakowego i zblenduj."
+      ],
+      "dietNote": "Olej rzepakowy tłoczony na zimno dodaje delikatnych kalorii.",
+      "dietNoteUk": "Ріпакова олія холодного віджиму додає лагідних калорій."
+    },
+    {
+      "id": "krem-cielecina-ziemniak",
+      "title": "Aksamitny krem z cielęciny i warzyw",
+      "titleUk": "Оксамитовий крем із телятини та овочів",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 290,
+      "cookingTimeMinutes": 35,
+      "timeBreakdown": "5 min przygotowanie • 27 min gotowanie • 3 min blendowanie",
+      "difficulty": 4,
+      "texture": "Gładkie białkowe purée",
+      "textureUk": "Гладке білкове пюре",
+      "shortDescription": "Bardzo delikatna gotowana cielęcina z ziemniakiem i pietruszką.",
+      "shortDescriptionUk": "Дуже ніжна варена телятина з картоплею та петрушкою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "cielecina",
+          "name": "Cielęcina chuda",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 110,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 50,
+          "unit": "g"
+        },
+        {
+          "id": "pietruszka",
+          "name": "Korzeń pietruszki",
+          "grams": 25,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 300,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój cielęcinę i warzywa na bardzo małe kawałki.",
+        "Gotuj na małym ogniu przez 27 minut do miękkości.",
+        "Zblenduj dokładnie z odrobiną wody z gotowania."
+      ],
+      "dietNote": "Cielęcina jest zalecana jako lekkostrawne chude mięso (Zwrotnik Raka).",
+      "dietNoteUk": "Телятина рекомендована як легке нежирне м'ясо."
+    },
+    {
+      "id": "krem-krolik-dynia",
+      "title": "Delikatne purée z królika i dyni",
+      "titleUk": "Ніжне пюре з кролика та гарбуза",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 280,
+      "cookingTimeMinutes": 32,
+      "timeBreakdown": "5 min przygotowanie • 25 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Aksamitne purée",
+      "textureUk": "Оксамитове пюре",
+      "shortDescription": "Wyjątkowo lekkostrawny królik połączony z miękkim miąższem dyni.",
+      "shortDescriptionUk": "Дуже легкий кролик із м'яким гарбузовим пюре.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG/330px-K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "krolik",
+          "name": "Mięso z królika (bez kości)",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "dynia",
+          "name": "Dynia (miąższ)",
+          "grams": 140,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 50,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 280,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój mięso królika, dynię i ziemniaka w drobną kostkę.",
+        "Gotuj w wodzie pod przykryciem przez 25 minut.",
+        "Zblenduj na gładkie, ciepłe purée."
+      ],
+      "dietNote": "Mięso z królika należy do najbardziej delikatnych białek w diecie.",
+      "dietNoteUk": "М'ясо кролика — одне з найніжніших білкових продуктів."
+    },
+    {
+      "id": "kleik-ryzowy-marchew",
+      "title": "Kleik ryżowy z marchewką",
+      "titleUk": "Рисовий слиз-крем із морквою",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 225,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "2 min przygotowanie • 20 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Otulający kleik krem",
+      "textureUk": "Огортаючий рисовий крем",
+      "shortDescription": "Spokojny kleik na delikatnym wywarze, polecany w gorsze dni.",
+      "shortDescriptionUk": "Спокійний крем на легкому відварі для чутливого шлунка.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "ryz",
+          "name": "Ryż biały",
+          "grams": 35,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "bulion",
+          "name": "Łagodny wywar warzywny (bez soli)",
+          "grams": 250,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Rozgotuj biały ryż i pokrojoną marchew w wywarze przez 20 minut.",
+        "Zblenduj na gładki, ciepły kleik."
+      ],
+      "dietNote": "Łagodny wywar nie stymuluje nadmiernie kwasu żołądkowego.",
+      "dietNoteUk": "Легкий відвар не подразнює слизову шлунка."
+    },
+    {
+      "id": "puree-indyk-batat",
+      "title": "Purée z batata, marchewki i indyka",
+      "titleUk": "Пюре з батату, моркви та індички",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 285,
+      "cookingTimeMinutes": 27,
+      "timeBreakdown": "5 min krojenie • 20 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Sycące purée",
+      "textureUk": "Поживне пюре",
+      "shortDescription": "Naturalnie lekko słodki batat z delikatnym indykiem.",
+      "shortDescriptionUk": "Трохи солодкий батат із ніжною індичкою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG/330px-K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "indyk",
+          "name": "Pierś z indyka",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "batat",
+          "name": "Batat",
+          "grams": 135,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 50,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 260,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój indyka, batata i marchew w drobną kostkę.",
+        "Gotuj 20 minut w wodzie.",
+        "Zblenduj z częścią wody z gotowania."
+      ],
+      "dietNote": "Wysoka gęstość odżywcza w małej objętości posiłku.",
+      "dietNoteUk": "Висока поживність у невеликій порції."
+    },
+    {
+      "id": "zupa-cukinia-maslo",
+      "title": "Lekka zupa krem z cukinii",
+      "titleUk": "Легкий крем-суп з кабачка",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "4 min obieranie • 12 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Bardzo lekki krem",
+      "textureUk": "Дуже легкий крем",
+      "shortDescription": "Szybka zupka z obranej cukinii z łyżeczką świeżego masła.",
+      "shortDescriptionUk": "Швидкий супчик з очищеного кабачка з ложечкою масла.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "cukinia",
+          "name": "Cukinia (obrana)",
+          "grams": 155,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 55,
+          "unit": "g"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło świeże",
+          "grams": 5,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 210,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz cukinię i ziemniaka, usuń pestki.",
+        "Gotuj 12 minut do miękkości.",
+        "Dodaj masło i zmiksuj blenderem."
+      ],
+      "dietNote": "Idealna ciepła przekąska bez ciężkich dodatków.",
+      "dietNoteUk": "Ідеальний теплий перекус без важких додатків."
+    },
+    {
+      "id": "zupa-jajeczna",
+      "title": "Delikatna zupka krem z jajkiem",
+      "titleUk": "Ніжний крем-суп з яйцем та картоплею",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 230,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "3 min przygotowanie • 13 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Jedwabisty krem",
+      "textureUk": "Шовковистий крем",
+      "shortDescription": "Łatwostrawne białko jajka zmiksowane z miękkim ziemniakiem.",
+      "shortDescriptionUk": "Легке білкове яйце, зблендероване з картоплею.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sous_vide_mashed_potatoes.jpg/330px-Sous_vide_mashed_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "jajko",
+          "name": "Jajko",
+          "grams": 55,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 105,
+          "unit": "g"
+        },
+        {
+          "id": "bulion",
+          "name": "Łagodny wywar warzywny",
+          "grams": 210,
+          "unit": "ml"
+        },
+        {
+          "id": "koperek",
+          "name": "Koperek (odrobina)",
+          "grams": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Gotuj ziemniaka w wywarze 12 minut.",
+        "Wlej powoli roztrzepane jajko, mieszając 1 minutę.",
+        "Zblenduj na idealnie gładki krem."
+      ],
+      "dietNote": "Łatwe do jedzenia bez gryzienia i bardzo pożywne.",
+      "dietNoteUk": "Легко їсти без жування, дуже поживно."
+    },
+    {
+      "id": "krem-szpinak-ziemniak",
+      "title": "Delikatny krem ze szpinaku i ziemniaka",
+      "titleUk": "Ніжний крем-суп зі шпинату та картоплі",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 225,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "3 min mycie • 13 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki zielony krem",
+      "textureUk": "Гладкий зелений крем",
+      "shortDescription": "Bardzo miękki, zblendowany szpinak z ziemniakiem i odrobiną masła.",
+      "shortDescriptionUk": "Дуже м'який зблендерований шпинат із картоплею та маслом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "szpinak",
+          "name": "Szpinak delikatny",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 120,
+          "unit": "g"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło świeże",
+          "grams": 5,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 210,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Gotuj pokrojonego ziemniaka 11 minut.",
+        "Dorzuć umyty szpinak i gotuj jeszcze 2 minuty.",
+        "Dodaj masło i dokładnie zmiksuj."
+      ],
+      "dietNote": "Bez czosnku i cebuli — wyłącznie łagodny smak.",
+      "dietNoteUk": "Без часнику й цибулі — лише лагідний смак."
+    },
+    {
+      "id": "krem-burak-ryz",
+      "title": "Łagodny krem z buraka i ryżu",
+      "titleUk": "Лагідний крем-суп з буряка та рису",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 225,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "3 min przygotowanie • 13 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Aksamitny krem",
+      "textureUk": "Оксамитовий крем",
+      "shortDescription": "Ciepły krem z gotowanego buraka bez octu i czosnku.",
+      "shortDescriptionUk": "Теплий крем із вареного буряка без оцту та часнику.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Red_Currant_Kissel.jpg/330px-Red_Currant_Kissel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "burak",
+          "name": "Burak gotowany",
+          "grams": 105,
+          "unit": "g"
+        },
+        {
+          "id": "ryz",
+          "name": "Ryż biały",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 210,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Gotuj ryż w wodzie 13 minut.",
+        "Dodaj pokrojonego gotowanego buraka i podgrzej 2 minuty.",
+        "Zblenduj na gładki krem."
+      ],
+      "dietNote": "W łagodnej postaci — sprawdzaj indywidualną tolerancję.",
+      "dietNoteUk": "У м'якому вигляді — стежте за переносимістю."
+    },
+    {
+      "id": "pasta-awokado-twarog",
+      "title": "Kremowa pasta z awokado i twarogu",
+      "titleUk": "Кремова паста з авокадо та сиру",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 150,
+      "cookingTimeMinutes": 5,
+      "timeBreakdown": "3 min przygotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładka pasta",
+      "textureUk": "Гладка паста",
+      "shortDescription": "Szybka, wysokokaloryczna przekąska bez gotowania (w temperaturze pokojowej).",
+      "shortDescriptionUk": "Швидкий висококалорійний перекус без варіння (кімнатної температури).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/330px-Kiwi_Smoothie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "awokado",
+          "name": "Awokado dojrzałe",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "twarog",
+          "name": "Twaróg chudy",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "koperek",
+          "name": "Koperek (odrobina)",
+          "grams": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Wydrąż dojrzałe awokado i połącz z twarogiem.",
+        "Zblenduj na gładką, kremową pastę.",
+        "Podaj w temperaturze pokojowej."
+      ],
+      "dietNote": "Awokado dostarcza łagodnych tłuszczów przy małej objętości porcji.",
+      "dietNoteUk": "Авокадо дає корисні жири при маленькому об'ємі порції."
+    },
+    {
+      "id": "zupka-sandacz-kuskus",
+      "title": "Delikatna zupa krem z sandaczem i kuskusem",
+      "titleUk": "Ніжний крем-суп із судаком та кускусом",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 280,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "4 min przygotowanie • 16 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Gładki krem rybny",
+      "textureUk": "Гладкий рибний крем",
+      "shortDescription": "Lekka ryba sandacz z bardzo miękkim kuskusem i marchewką.",
+      "shortDescriptionUk": "Легкий судак із дуже м'яким кускусом і морквою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "sandacz",
+          "name": "Sandacz (filet bez ości)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "kuskus",
+          "name": "Kuskus",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 260,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Sprawdź filet pod kątem ości.",
+        "Gotuj marchew 10 minut, dorzuć rybę na 6 minut.",
+        "Dodaj kuskus, poczekaj 3 minuty pod przykryciem i zblenduj."
+      ],
+      "dietNote": "Kuskus jest bardzo delikatnym i lekkim zbożem (Zwrotnik Raka).",
+      "dietNoteUk": "Кускус — дуже ніжна та легка крупа."
+    },
+    {
+      "id": "kleik-siemie",
+      "title": "Otulający kisiel z siemienia lnianego",
+      "titleUk": "Огортаючий кисіль із насіння льону",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 10,
+      "timeBreakdown": "2 min mieszanie • 8 min gotowanie/stygnięcie",
+      "difficulty": 5,
+      "texture": "Śluzowy kisiel",
+      "textureUk": "Слизовий кисіль",
+      "shortDescription": "Naturalnie osłaniający napój-kisiel dla wrażliwego żołądka.",
+      "shortDescriptionUk": "Природно захисний напій-кисіль для чутливого шлунка.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Compote.jpg/330px-Compote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "siemie_lniane",
+          "name": "Siemię lniane (mielone)",
+          "grams": 10,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Wsyp łyżkę mielonego siemienia do zimnej wody.",
+        "Podgrzewaj powoli (bez mocnego wrzenia) 5 minut.",
+        "Odstaw na 3 minuty, pij letnie małymi łykami."
+      ],
+      "dietNote": "Zachowaj odstęp 1–2 godz. od leków doustnych.",
+      "dietNoteUk": "Робіть перерву 1–2 год від ліків."
+    },
+    {
+      "id": "kisiel-jablkowy",
+      "title": "Łagodny kisiel jabłkowy (bez cukru)",
+      "titleUk": "Лагідний яблучний кисіль (без цукру)",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 210,
+      "cookingTimeMinutes": 8,
+      "timeBreakdown": "2 min mieszanie • 6 min gotowanie",
+      "difficulty": 5,
+      "texture": "Gładki kisiel",
+      "textureUk": "Гладкий кисіль",
+      "shortDescription": "Ciepły, domowy kisiel z łagodnego soku jabłkowego bez pestek.",
+      "shortDescriptionUk": "Теплий домашній кисіль із ніжного яблучного соку.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Red_Currant_Kissel.jpg/330px-Red_Currant_Kissel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "sok_jablkowy",
+          "name": "Łagodny sok jabłkowy",
+          "grams": 120,
+          "unit": "ml"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 100,
+          "unit": "ml"
+        },
+        {
+          "id": "maka_ziemniaczana",
+          "name": "Mąka ziemniaczana",
+          "grams": 10,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Rozmieszaj mąkę ziemniaczaną w 40 ml zimnej wody.",
+        "Zagotuj sok z pozostałą wodą.",
+        "Wlej mąkę, mieszając przez 1 minutę, i lekko przestudź."
+      ],
+      "dietNote": "Ograniczamy cukier prosty zgodnie z zaleceniem ACS / NCI.",
+      "dietNoteUk": "Обмежуємо простий цукор за рекомендаціями дієтологів."
+    },
+    {
+      "id": "mus-jablkowy",
+      "title": "Ciepły mus z gotowanego jabłka",
+      "titleUk": "Тепле пюре з вареного яблука",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 180,
+      "cookingTimeMinutes": 15,
+      "timeBreakdown": "4 min obieranie • 10 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki mus",
+      "textureUk": "Гладке пюре",
+      "shortDescription": "Miękkie, słodkie jabłko bez skórki i pestek.",
+      "shortDescriptionUk": "М'яке солодке яблуко без шкірки та кісточок.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Applesauce.jpg/330px-Applesauce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "jablko",
+          "name": "Jabłko słodkie (bez skórki)",
+          "grams": 185,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 50,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz jabłko i usuń gniazdo nasienne.",
+        "Duś pod przykryciem w wodzie przez 10 minut.",
+        "Zblenduj na gładki mus i podaj letni."
+      ],
+      "dietNote": "Gotowane owoce są dużo łagodniejsze od surowych (NCEŻ).",
+      "dietNoteUk": "Варені фрукти значно ніжніші, ніж сирі."
+    },
+    {
+      "id": "mus-gruszkowy",
+      "title": "Aksamitny mus z gotowanej gruszki",
+      "titleUk": "Оксамитове пюре з вареної груші",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 175,
+      "cookingTimeMinutes": 14,
+      "timeBreakdown": "4 min obieranie • 9 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki mus",
+      "textureUk": "Гладке пюре",
+      "shortDescription": "Naturalnie słodki deser z dojrzałej gruszki bez skórki.",
+      "shortDescriptionUk": "Природно солодкий десерт зі стиглої груші без шкірки.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hot_and_Sweet_Baked_Apples_-_50495578482.jpg/330px-Hot_and_Sweet_Baked_Apples_-_50495578482.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "gruszka",
+          "name": "Gruszka dojrzała (bez skórki)",
+          "grams": 185,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 50,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz gruszkę i usuń gniazdo nasienne.",
+        "Duś 9 minut w 50 ml wody.",
+        "Zblenduj na idealnie gładki mus."
+      ],
+      "dietNote": "Bez skórki, pestek i dodanego cukru.",
+      "dietNoteUk": "Без шкірки, насіння та цукру."
+    },
+    {
+      "id": "mus-brzoskwinia-morela",
+      "title": "Mus z gotowanej brzoskwini i moreli",
+      "titleUk": "Пюре з вареного персика та абрикоса",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 170,
+      "cookingTimeMinutes": 12,
+      "timeBreakdown": "3 min obieranie • 8 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki mus owocowy",
+      "textureUk": "Гладке фруктове пюре",
+      "shortDescription": "Delikatny, naturalnie słodki mus z dojrzałych miękkich owoców.",
+      "shortDescriptionUk": "Ніжне природно солодке пюре зі стиглих м'яких фруктів.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Applesauce.jpg/330px-Applesauce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "brzoskwinia",
+          "name": "Brzoskwinia (bez skórki)",
+          "grams": 100,
+          "unit": "g"
+        },
+        {
+          "id": "morela",
+          "name": "Morela (bez skórki)",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 40,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz owoce ze skórki i usuń pestki.",
+        "Duś w małej ilości wody 8 minut.",
+        "Zblenduj na gładki mus."
+      ],
+      "dietNote": "Bardzo miękka konsystencja bez kawałków.",
+      "dietNoteUk": "Дуже м'яка консистенція без шматочків."
+    },
+    {
+      "id": "owsianka-banan",
+      "title": "Kremowa owsianka (zblendowana) z bananem",
+      "titleUk": "Кремова вівсянка (зблендерована) з бананом",
+      "category": "slodkie",
+      "portionType": "obiad",
+      "portionWeightGrams": 260,
+      "cookingTimeMinutes": 12,
+      "timeBreakdown": "2 min przygotowanie • 9 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Aksamitna papka",
+      "textureUk": "Оксамитова каша-крем",
+      "shortDescription": "Delikatne śniadanie na wodzie ze zmiksowanych płatków i banana.",
+      "shortDescriptionUk": "Ніжний сніданок на воді зі зблендерованої вівсянки й банана.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oatmeal.jpg/330px-Oatmeal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "platki_owsiane",
+          "name": "Płatki owsiane drobne",
+          "grams": 40,
+          "unit": "g"
+        },
+        {
+          "id": "banan",
+          "name": "Dojrzały banan",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 220,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zagotuj wodę i wsyp drobne płatki.",
+        "Gotuj 9 minut na małym ogniu.",
+        "Dodaj banana i zblenduj na jednolity krem."
+      ],
+      "dietNote": "Gotowana na wodzie — bezpieczna także przy nietolerancji laktozy.",
+      "dietNoteUk": "Зварена на воді — без лактози."
+    },
+    {
+      "id": "kasza-manna-jablko",
+      "title": "Delikatna kasza manna z musem jabłkowym",
+      "titleUk": "Ніжна манна каша з яблучним пюре",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 225,
+      "cookingTimeMinutes": 10,
+      "timeBreakdown": "2 min przygotowanie • 8 min gotowanie",
+      "difficulty": 5,
+      "texture": "Gładka kaszka",
+      "textureUk": "Гладка кашка",
+      "shortDescription": "Klasyczna, łagodna kaszka manna na wodzie z musem z jabłka.",
+      "shortDescriptionUk": "Класична лагідна манна кашка на воді з яблучним пюре.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Griessbrei.jpg/330px-Griessbrei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kasza_manna",
+          "name": "Kasza manna",
+          "grams": 28,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 180,
+          "unit": "ml"
+        },
+        {
+          "id": "jablko",
+          "name": "Jabłko (gotowany mus)",
+          "grams": 60,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Zagotuj wodę i wsyp powoli kaszę manną.",
+        "Gotuj 5–6 minut, ciągle mieszając.",
+        "Połącz z miękkim musem z jabłka."
+      ],
+      "dietNote": "Bardzo łatwa do przełknięcia i łagodna dla żołądka.",
+      "dietNoteUk": "Дуже легко ковтається та лагідна для шлунка."
+    },
+    {
+      "id": "kleik-ryzowy-banan",
+      "title": "Kremowy kleik ryżowy z bananem",
+      "titleUk": "Кремова рисова каша з бананом",
+      "category": "slodkie",
+      "portionType": "obiad",
+      "portionWeightGrams": 260,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "2 min przygotowanie • 18 min gotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Jedwabisty krem ryżowy",
+      "textureUk": "Шовковистий рисовий крем",
+      "shortDescription": "Rozgotowany biały ryż zmiksowany z dojrzałym bananem.",
+      "shortDescriptionUk": "Розварений білий рис зі стиглим бананом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/330px-Kheer_with_condensed_milk..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "ryz",
+          "name": "Ryż biały",
+          "grams": 45,
+          "unit": "g"
+        },
+        {
+          "id": "banan",
+          "name": "Dojrzały banan",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 230,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Rozgotuj biały ryż w wodzie przez 18 minut.",
+        "Dodaj banana i zblenduj na gładki krem."
+      ],
+      "dietNote": "Naturalnie słodki posiłek bez dodanego cukru.",
+      "dietNoteUk": "Природно солодка страва без доданого цукру."
+    },
+    {
+      "id": "platki-ryzowe-gruszka",
+      "title": "Krem z płatków ryżowych i gruszki",
+      "titleUk": "Крем із рисових пластівців та груші",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 215,
+      "cookingTimeMinutes": 10,
+      "timeBreakdown": "2 min przygotowanie • 7 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Puszysty krem",
+      "textureUk": "Пухкий крем",
+      "shortDescription": "Błyskawiczny, lekki posiłek z płatków ryżowych i miękkiej gruszki.",
+      "shortDescriptionUk": "Швидкий легкий перекус із рисових пластівців та груші.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/330px-Kheer_with_condensed_milk..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "platki_ryzowe",
+          "name": "Płatki ryżowe",
+          "grams": 35,
+          "unit": "g"
+        },
+        {
+          "id": "gruszka",
+          "name": "Gruszka (bez skórki)",
+          "grams": 75,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 170,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Gotuj płatki ryżowe z wodą i gruszką przez 7 minut.",
+        "Zblenduj na gładki, ciepły krem."
+      ],
+      "dietNote": "Szybki posiłek bez glutenu i laktozy.",
+      "dietNoteUk": "Швидка страва без глютену та лактози."
+    },
+    {
+      "id": "kasza-kukurydziana-jablko",
+      "title": "Delikatna kaszka kukurydziana z jabłkiem",
+      "titleUk": "Ніжна кукурудзяна кашка з яблуком",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 15,
+      "timeBreakdown": "2 min przygotowanie • 12 min gotowanie • 1 min blendowanie",
+      "difficulty": 5,
+      "texture": "Gładki krem kukurydziany",
+      "textureUk": "Гладкий кукурудзяний крем",
+      "shortDescription": "Bezglutenowa, miękka kaszka kukurydziana z gotowanym jabłkiem.",
+      "shortDescriptionUk": "Безглютенова м'яка кукурудзяна кашка з вареним яблуком.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Griessbrei.jpg/330px-Griessbrei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kasza_kukurydziana",
+          "name": "Kasza kukurydziana drobna",
+          "grams": 32,
+          "unit": "g"
+        },
+        {
+          "id": "jablko",
+          "name": "Jabłko (bez skórki)",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 190,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Gotuj kaszkę w wodzie 12 minut, często mieszając.",
+        "Połącz z miękkim gotowanym jabłkiem i zblenduj."
+      ],
+      "dietNote": "Dobrze urozmaica dietę bez obciążania żołądka.",
+      "dietNoteUk": "Добре урізноманітнює раціон без навантаження."
+    },
+    {
+      "id": "budyn-jaglany-brzoskwinia",
+      "title": "Budyń jaglany z brzoskwinią",
+      "titleUk": "Пшоняний пудинг з персиком",
+      "category": "slodkie",
+      "portionType": "obiad",
+      "portionWeightGrams": 260,
+      "cookingTimeMinutes": 20,
+      "timeBreakdown": "3 min płukanie • 15 min gotowanie • 2 min blendowanie",
+      "difficulty": 4,
+      "texture": "Gładki budyń",
+      "textureUk": "Гладкий пудинг",
+      "shortDescription": "Bezglutenowa kasza jaglana zmiksowana z brzoskwinią bez skórki.",
+      "shortDescriptionUk": "Безглютенове пшоно, зблендероване з персиком.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Griessbrei.jpg/330px-Griessbrei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kasza_jaglana",
+          "name": "Kasza jaglana",
+          "grams": 40,
+          "unit": "g"
+        },
+        {
+          "id": "brzoskwinia",
+          "name": "Brzoskwinia (bez skórki)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 210,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Przepłucz kaszę jaglaną gorącą wodą.",
+        "Gotuj 15 minut w wodzie do miękkości.",
+        "Dodaj brzoskwinię i zblenduj na gładki budyń."
+      ],
+      "dietNote": "Miękkie źródło energii na drugie śniadanie.",
+      "dietNoteUk": "М'яке джерело енергії на другий сніданок."
+    },
+    {
+      "id": "krem-twarog-banan",
+      "title": "Miękki krem twarogowo-bananowy",
+      "titleUk": "М'який сирно-банановий крем",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 190,
+      "cookingTimeMinutes": 5,
+      "timeBreakdown": "3 min przygotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Aksamitny serek",
+      "textureUk": "Оксамитовий сирок",
+      "shortDescription": "Szybka, białkowa przekąska w temperaturze pokojowej.",
+      "shortDescriptionUk": "Швидкий білковий перекус кімнатної температури.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/330px-Kiwi_Smoothie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "twarog",
+          "name": "Twaróg chudy / półtłusty",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "banan",
+          "name": "Dojrzały banan",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "jogurt",
+          "name": "Jogurt naturalny",
+          "grams": 40,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Włóż składniki do blendera i zmiksuj na puszysty krem.",
+        "Nie podawaj prosto z zimnej lodówki."
+      ],
+      "dietNote": "Jeśli nabiał szkodzi — oznacz Twaróg/Jogurt jako „Zakaz”.",
+      "dietNoteUk": "При непереносимості молочного позначте як «Заборона»."
+    },
+    {
+      "id": "koktajl-kefir-melon",
+      "title": "Łagodny mus z kefiru i dojrzałego melona",
+      "titleUk": "Лагідний мус із кефіру та дині",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 195,
+      "cookingTimeMinutes": 5,
+      "timeBreakdown": "3 min przygotowanie • 2 min blendowanie",
+      "difficulty": 5,
+      "texture": "Lekki koktajl mus",
+      "textureUk": "Легкий коктейль-мус",
+      "shortDescription": "Delikatny, chłodnawy (nie zimny) koktajl z miękkiego melona i kefiru.",
+      "shortDescriptionUk": "Ніжний коктейль кімнатної температури зі стиглої дині й кефіру.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/330px-Kiwi_Smoothie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "melon",
+          "name": "Melon dojrzały (miąższ)",
+          "grams": 100,
+          "unit": "g"
+        },
+        {
+          "id": "kefir",
+          "name": "Kefir naturalny",
+          "grams": 95,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój miękki miąższ melona bez skórki i pestek.",
+        "Zblenduj z kefirem (w temperaturze pokojowej) na gładki mus."
+      ],
+      "dietNote": "Pij powoli małymi łykami między głównymi posiłkami.",
+      "dietNoteUk": "Пийте повільно маленькими ковтками між їжею."
+    },
+    {
+      "id": "napar-rumianek",
+      "title": "Kojąca herbatka z rumianku / stokrotki",
+      "titleUk": "Заспокійливий чай з ромашки / стокротки",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 7,
+      "timeBreakdown": "1 min zaparzanie • 6 min naciąganie",
+      "difficulty": 5,
+      "texture": "Letni napar",
+      "textureUk": "Теплий настій",
+      "shortDescription": "Kojący napar ziołowy do picia między posiłkami.",
+      "shortDescriptionUk": "Заспокійливий трав'яний чай між прийомами їжі.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kamomillasaunio_%28Matricaria_recutita%29.JPG/330px-Kamomillasaunio_%28Matricaria_recutita%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "rumianek",
+          "name": "Rumianek / stokrotka (susz)",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda niegazowana",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zalej susz lekko przestudzoną wodą (ok. 85°C).",
+        "Parz pod przykryciem 6 minut, przecedź.",
+        "Pij letnią małymi łykami 30 min przed lub po posiłku."
+      ],
+      "dietNote": "Oddzielanie płynów od posiłków zmniejsza uczucie pełności (MSKCC).",
+      "dietNoteUk": "Відділення рідини від їжі зменшує відчуття переповнення."
+    }
+  ]
+}
