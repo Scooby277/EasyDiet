@@ -1,5 +1,5 @@
 {
-  "version": "4.2.0",
+  "version": "4.3.0",
   "updatedAt": "2026-12-31T18:01:00Z",
   "diagnosisContext": "Delikatna, miękka kuchnia na co dzień — 100 przepisów (50 słonych + 50 słodkich i napojów).",
   "defaultRestrictions": {
@@ -27,7 +27,9 @@
     "miod": "rare",
     "cynamon": "rare",
     "dzika_roza": "rare",
-    "mieta": "rare"
+    "mieta": "rare",
+    "sliwka_susz_bez": "rare",
+    "topinambur": "rare"
   },
   "ingredients": [
     {
@@ -872,6 +874,163 @@
       "rank": 105,
       "caution": "Twarde, włókniste i trudne do strawienia.",
       "cautionUk": "Тверді, волокнисті й важкі для травлення."
+    },
+    {
+      "id": "lipa",
+      "name": "Kwiat lipy (herbata)",
+      "nameUk": "Липовий цвіт (чай)",
+      "group": "Napoje i zioła",
+      "emoji": "🌼",
+      "popular": true,
+      "rank": 20
+    },
+    {
+      "id": "nagietek",
+      "name": "Nagietek (herbata)",
+      "nameUk": "Календула / нагідки (чай)",
+      "group": "Napoje i zioła",
+      "emoji": "🌻",
+      "rank": 74
+    },
+    {
+      "id": "lisc_maliny",
+      "name": "Liść maliny (herbata)",
+      "nameUk": "Лист малини (чай)",
+      "group": "Napoje i zioła",
+      "emoji": "🍃",
+      "rank": 75
+    },
+    {
+      "id": "kwiat_bzu",
+      "name": "Kwiat czarnego bzu (napar)",
+      "nameUk": "Цвіт бузини (настій)",
+      "group": "Napoje i zioła",
+      "emoji": "🌸",
+      "rank": 76
+    },
+    {
+      "id": "kmin_rzym",
+      "name": "Kminek mielony (słaby napar)",
+      "nameUk": "Кмин (слабкий настій)",
+      "group": "Napoje i zioła",
+      "emoji": "🍵",
+      "rank": 77,
+      "caution": "Parz słabo — pomaga przy uczuciu pełności.",
+      "cautionUk": "Заварюйте слабко — допомагає при відчутті важкості."
+    },
+    {
+      "id": "herbata_owsiana",
+      "name": "Słaby napar z zielonego owsa",
+      "nameUk": "Легкий настій з вівса",
+      "group": "Napoje i zioła",
+      "emoji": "🌾",
+      "rank": 78
+    },
+    {
+      "id": "ricotta",
+      "name": "Ricotta (łagodny ser)",
+      "nameUk": "Рікота (ніжний сир)",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🧀",
+      "rank": 61
+    },
+    {
+      "id": "jogurt_bez_laktozy",
+      "name": "Jogurt naturalny bez laktozy",
+      "nameUk": "Йогурт без лактози",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🥛",
+      "rank": 62
+    },
+    {
+      "id": "kefir_bez_laktozy",
+      "name": "Kefir bez laktozy",
+      "nameUk": "Кефір без лактози",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🥛",
+      "rank": 63
+    },
+    {
+      "id": "twarog_bez_laktozy",
+      "name": "Twaróg bez laktozy",
+      "nameUk": "Сир кисломолочний без лактози",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🧀",
+      "rank": 64
+    },
+    {
+      "id": "platki_jaglane",
+      "name": "Płatki jaglane",
+      "nameUk": "Пшоняні пластівці",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🟡",
+      "rank": 44
+    },
+    {
+      "id": "makaron_ryzowy",
+      "name": "Makaron ryżowy (drobny)",
+      "nameUk": "Рисова локшина (дрібна)",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🍜",
+      "rank": 46
+    },
+    {
+      "id": "susz_morela",
+      "name": "Morele suszone (do kompotu)",
+      "nameUk": "Курага (для компоту)",
+      "group": "Owoce",
+      "emoji": "🟠",
+      "rank": 40,
+      "caution": "Używaj niesiarkowanych, dokładnie namoczonych i odcedzonych.",
+      "cautionUk": "Використовуйте несірковану курагу, добре промийте й замочіть."
+    },
+    {
+      "id": "susz_gruszka",
+      "name": "Gruszki suszone (do kompotu)",
+      "nameUk": "Сушена груша (для компоту)",
+      "group": "Owoce",
+      "emoji": "🍐",
+      "rank": 41,
+      "caution": "Opłucz, namocz i przecedź kompot przed piciem.",
+      "cautionUk": "Промийте, замочіть і процідіть компот."
+    },
+    {
+      "id": "sliwka_susz_bez",
+      "name": "Śliwka łagodna (obrana, rzadko)",
+      "nameUk": "Слива стигла (без шкірки, рідко)",
+      "group": "Owoce",
+      "emoji": "🟣",
+      "rank": 42,
+      "caution": "Jedz rzadko, bez skórki i wyłącznie ugotowaną — może przyspieszać trawienie.",
+      "cautionUk": "Їжте рідко, без шкірки та лише вареною."
+    },
+    {
+      "id": "pstrag",
+      "name": "Pstrąg (filet bez ości)",
+      "nameUk": "Форель (філе без кісток)",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🐠",
+      "rank": 54,
+      "caution": "Sprawdź palcami przed gotowaniem, czy nie zostały ości.",
+      "cautionUk": "Перевірте філе на кістки перед варінням."
+    },
+    {
+      "id": "udko_indyk",
+      "name": "Udko z indyka bez skóry",
+      "nameUk": "Стегно індички без шкіри",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🦃",
+      "rank": 55
+    },
+    {
+      "id": "topinambur",
+      "name": "Topinambur (gotowany, rzadko)",
+      "nameUk": "Топінамбур (варений, рідко)",
+      "group": "Warzywa",
+      "emoji": "🥔",
+      "rank": 27,
+      "caution": "Zawsze obieraj i gotuj — u części osób może powodować wzdęcia.",
+      "cautionUk": "Завжди очищуйте та варіть — може трохи здувати."
     }
   ],
   "recipes": [
@@ -5417,6 +5576,673 @@
       ],
       "dietNote": "UWAGA: jeśli jest zgaga lub refluks — oznacz Miętę jako „Zakaz”.",
       "dietNoteUk": "УВАГА: при печії позначте м'яту як «Заборона»."
+    },
+    {
+      "id": "s51",
+      "title": "Zupa krem z pstrąga i ziemniaka",
+      "titleUk": "Крем-суп із форелі та картоплі",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 280,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "~24 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki krem rybny",
+      "textureUk": "Гладкий рибний крем",
+      "shortDescription": "Delikatny gotowany pstrąg zmiksowany z ziemniakiem i marchewką.",
+      "shortDescriptionUk": "Ніжна варена форель, зблендерована з картоплею та морквою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "pstrag",
+          "name": "Pstrąg (filet)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 120,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 45,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 260,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz filet z pstrąga i sprawdź palcami ości.",
+        "Obierz ziemniaka i marchew, pokrój w kostkę 2 cm i gotuj w 260 ml wody 12 min.",
+        "Dodaj rybę na 6 min (mały ogień).",
+        "Zblenduj na gładki krem i ostudź 4 min do letniej temperatury."
+      ],
+      "dietNote": "Lekkostrawne źródło białka.",
+      "dietNoteUk": "Легке джерело білка."
+    },
+    {
+      "id": "s52",
+      "title": "Krem z udka indyka i marchewki",
+      "titleUk": "Крем-суп зі стегна індички та моркви",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 290,
+      "cookingTimeMinutes": 34,
+      "timeBreakdown": "~34 хв / min",
+      "difficulty": 4,
+      "texture": "Sycące gładkie purée",
+      "textureUk": "Поживне гладке пюре",
+      "shortDescription": "Soczysty, gotowany bez skóry indyk z miękką marchewką.",
+      "shortDescriptionUk": "Соковита індичка без шкіри з м'якою морквою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "udko_indyk",
+          "name": "Udko z indyka bez skóry",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 120,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 300,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Umyj mięso, usuń skórę i tłuste fragmenty, pokrój w kostkę 2 cm.",
+        "Gotuj w 300 ml wody 18 min, zbierając pianę (szumowiny).",
+        "Dodaj pokrojoną marchew i ziemniaka, gotuj jeszcze 14 min.",
+        "Zblenduj na gładkie purée."
+      ],
+      "dietNote": "Bardziej soczyste niż pierś z indyka.",
+      "dietNoteUk": "Соковитіше, ніж філе індички."
+    },
+    {
+      "id": "s53",
+      "title": "Zupka z makaronem ryżowym i kurczakiem",
+      "titleUk": "Легкий супчик із рисовою локшиною та куркою",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 290,
+      "cookingTimeMinutes": 26,
+      "timeBreakdown": "~26 хв / min",
+      "difficulty": 4,
+      "texture": "Miękki krem bez glutenu",
+      "textureUk": "М'який безглютеновий крем",
+      "shortDescription": "Delikatny kurczak z miękkim makaronem ryżowym bez glutenu.",
+      "shortDescriptionUk": "Ніжна курка з м'якою рисовою локшиною без глютену.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kurczak",
+          "name": "Pierś z kurczaka",
+          "grams": 75,
+          "unit": "g"
+        },
+        {
+          "id": "makaron_ryzowy",
+          "name": "Makaron ryżowy",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 50,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 280,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Pokrój kurczaka i marchew w drobną kostkę.",
+        "Gotuj w 280 ml wody 18 min (zbierz szumowiny).",
+        "Wrzuć makaron ryżowy i gotuj 4 min do miękkości.",
+        "Zblenduj lub dokładnie rozgnieć."
+      ],
+      "dietNote": "Bezglutenowa odmiana dla zwykłego makaronu.",
+      "dietNoteUk": "Безглютенова заміна звичайній локшині."
+    },
+    {
+      "id": "s54",
+      "title": "Krem z ricotty i dyni",
+      "titleUk": "Крем-суп із рікоти та гарбуза",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 230,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 5,
+      "texture": "Aksamitny, delikatny krem",
+      "textureUk": "Оксамитовий ніжний крем",
+      "shortDescription": "Słodkawa dynia połączona z kremową, łagodną ricottą.",
+      "shortDescriptionUk": "Солодкавий гарбуз із ніжною кремовою рікотою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG/330px-K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "dynia",
+          "name": "Dynia (miąższ)",
+          "grams": 150,
+          "unit": "g"
+        },
+        {
+          "id": "ricotta",
+          "name": "Ricotta",
+          "grams": 45,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Wyjmij ricottę z lodówki 15 min wcześniej.",
+        "Usuń skórkę i pestki z dyni, gotuj miąższ 16 min w 200 ml wody.",
+        "Zdejmij z ognia, dodaj ricottę i zblenduj na gładko."
+      ],
+      "dietNote": "Bardzo łagodny, lekko słodkawy smak.",
+      "dietNoteUk": "Дуже лагідний, трохи солодкавий смак."
+    },
+    {
+      "id": "s55",
+      "title": "Kremowa pasta z ricotty i awokado",
+      "titleUk": "Кремова паста з рікоти та авокадо",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 150,
+      "cookingTimeMinutes": 4,
+      "timeBreakdown": "~4 хв / min",
+      "difficulty": 5,
+      "texture": "Gładka pasta",
+      "textureUk": "Гладка паста",
+      "shortDescription": "Szybka, białkowo-kaloryczna pasta bez gotowania.",
+      "shortDescriptionUk": "Швидка поживна паста без варіння.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Labneh01.jpg/330px-Labneh01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "ricotta",
+          "name": "Ricotta",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "awokado",
+          "name": "Awokado dojrzałe",
+          "grams": 65,
+          "unit": "g"
+        },
+        {
+          "id": "koperek",
+          "name": "Koperek",
+          "grams": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Wyjmij ricottę 15 min wcześniej z lodówki.",
+        "Wydrąż miękkie awokado i zblenduj z ricottą na gładką pastę."
+      ],
+      "dietNote": "Dobra porcja energii w małej objętości.",
+      "dietNoteUk": "Добра порція енергії в маленькому об'ємі."
+    },
+    {
+      "id": "s56",
+      "title": "Krem z topinamburu i ziemniaka",
+      "titleUk": "Крем-суп із топінамбуру та картоплі",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "~24 хв / min",
+      "difficulty": 5,
+      "texture": "Gładki jasny krem",
+      "textureUk": "Гладкий світлий крем",
+      "shortDescription": "Delikatny, lekko orzechowy w smaku krem z topinamburu (rzadko).",
+      "shortDescriptionUk": "Ніжний крем із топінамбуру (рідко).",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cauliflower_puree.jpg/330px-Cauliflower_puree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "topinambur",
+          "name": "Topinambur (obrany)",
+          "grams": 100,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 220,
+          "unit": "ml"
+        },
+        {
+          "id": "oliwa",
+          "name": "Oliwa",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Obierz dokładnie topinambur i ziemniaka, opłucz i pokrój w kostkę 2 cm.",
+        "Gotuj 18 min w 220 ml wody.",
+        "Dodaj 5 g oliwy po zdjęciu z ognia i zblenduj."
+      ],
+      "dietNote": "Sprawdź tolerancję — jedz rzadko i w małej ilości.",
+      "dietNoteUk": "Перевірте переносимість — їжте рідко й небагато."
+    },
+    {
+      "id": "d51",
+      "title": "Herbatka z kwiatu lipy",
+      "titleUk": "Чай із липового цвіту",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 7,
+      "timeBreakdown": "~7 хв / min",
+      "difficulty": 5,
+      "texture": "Letni napar ziołowy",
+      "textureUk": "Теплий трав'яний чай",
+      "shortDescription": "Pachnący, delikatnie słodkawy napar z lipy — rozgrzewa i koi.",
+      "shortDescriptionUk": "Запашний, природно солодкавий липовий чай — зігріває й заспокоює.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "lipa",
+          "name": "Kwiat lipy (susz / torebka)",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Wsyp kwiat lipy do kubka.",
+        "Zalej wodą o temp. ok. 85–90°C.",
+        "Przykryj spodeczkiem i parz 6 min, następnie przecedź.",
+        "Pij letnią małymi łykami 30 min przed lub po posiłku."
+      ],
+      "dietNote": "Bez kofeiny, bardzo łagodna.",
+      "dietNoteUk": "Без кофеїну, дуже лагідний."
+    },
+    {
+      "id": "d52",
+      "title": "Herbatka z nagietka (łagodna)",
+      "titleUk": "Чай із календули (нагідок)",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 8,
+      "timeBreakdown": "~8 хв / min",
+      "difficulty": 5,
+      "texture": "Letni napar",
+      "textureUk": "Теплий настій",
+      "shortDescription": "Delikatny złocisty napar z kwiatów nagietka dla wrażliwego żołądka.",
+      "shortDescriptionUk": "Ніжний золотистий чай із квітів календули.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "nagietek",
+          "name": "Nagietek (susz)",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Wsyp 2 g suszonego nagietka do kubka.",
+        "Zalej wodą o temp. 85°C, przykryj na 7 min.",
+        "Przecedź przez sitko i pij przyjemnie ciepły."
+      ],
+      "dietNote": "Kojący napar ziołowy bez kofeiny.",
+      "dietNoteUk": "Заспокійливий трав'яний чай без кофеїну."
+    },
+    {
+      "id": "d53",
+      "title": "Herbatka z liści maliny",
+      "titleUk": "Чай із листя малини",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 8,
+      "timeBreakdown": "~8 хв / min",
+      "difficulty": 5,
+      "texture": "Łagodny napar",
+      "textureUk": "Лагідний настій",
+      "shortDescription": "Delikatny napar owocowo-ziołowy bez drobnych pestek malin.",
+      "shortDescriptionUk": "Ніжний фруктово-трав'яний чай без кісточок.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hibiscus_Delight_tisane.jpg/330px-Hibiscus_Delight_tisane.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "lisc_maliny",
+          "name": "Liść maliny (susz)",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zalej 2 g suszonych liści maliny wodą (85–90°C).",
+        "Parz pod przykryciem 7 min, przecedź.",
+        "Pij letni małymi łykami między posiłkami."
+      ],
+      "dietNote": "Łagodniejszy niż kwaśne herbaty owocowe.",
+      "dietNoteUk": "М'якший за кислі фруктові чаї."
+    },
+    {
+      "id": "d54",
+      "title": "Herbatka z kwiatu czarnego bzu",
+      "titleUk": "Чай із цвіту бузини",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 8,
+      "timeBreakdown": "~8 хв / min",
+      "difficulty": 5,
+      "texture": "Aromatyczny napar",
+      "textureUk": "Ароматний настій",
+      "shortDescription": "Lekki, kwiatowy napar o bardzo łagodnym smaku.",
+      "shortDescriptionUk": "Легкий квітковий чай із дуже м'яким смаком.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kwiat_bzu",
+          "name": "Kwiat czarnego bzu",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 200,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zalej susz wodą o temp. 85°C.",
+        "Przykryj spodeczkiem, parz 6 min i przecedź.",
+        "Pij letni."
+      ],
+      "dietNote": "Bezpieczna, delikatna odmiana dla rumianku.",
+      "dietNoteUk": "Ніжна заміна ромашці."
+    },
+    {
+      "id": "d55",
+      "title": "Słaby napar z kminku (na pełność)",
+      "titleUk": "Слабкий настій із кмину",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 180,
+      "cookingTimeMinutes": 10,
+      "timeBreakdown": "~10 хв / min",
+      "difficulty": 5,
+      "texture": "Lekki napar",
+      "textureUk": "Легкий настій",
+      "shortDescription": "Kojący ciepły napar pomocny przy uczuciu pełności.",
+      "shortDescriptionUk": "Теплий настій, що допомагає при важкості.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kmin_rzym",
+          "name": "Kminek",
+          "grams": 2,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 180,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Wsyp szczyptę kminku do kubka, zalej wodą (90°C).",
+        "Przykryj i parz 8 min, dokładnie przecedź przez gęste sitko.",
+        "Pij letni małymi łykami 30 min po posiłku."
+      ],
+      "dietNote": "Bardzo łagodny, bez goryczy.",
+      "dietNoteUk": "Дуже лагідний, без гіркоти."
+    },
+    {
+      "id": "d56",
+      "title": "Napar z owsa (łagodny, otulający)",
+      "titleUk": "Настій із вівса (огортаючий)",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 200,
+      "cookingTimeMinutes": 20,
+      "timeBreakdown": "~20 хв / min",
+      "difficulty": 5,
+      "texture": "Lekko kremowy napój",
+      "textureUk": "Легко кремовий напій",
+      "shortDescription": "Bardzo spokojny dla brzucha wywar z płatków owsianych.",
+      "shortDescriptionUk": "Дуже спокійний для шлунка відвар із вівса.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Compote.jpg/330px-Compote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "herbata_owsiana",
+          "name": "Napar z owsa / płatki",
+          "grams": 15,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 250,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zalej 15 g płatków lub suszu owsianego 250 ml zimnej wody.",
+        "Gotuj na małym ogniu 12 min, potem odstaw na 5 min.",
+        "Przecedź przez sitko i pij letni."
+      ],
+      "dietNote": "Przyjemnie otula żołądek.",
+      "dietNoteUk": "Приємно огортає шлунок."
+    },
+    {
+      "id": "d57",
+      "title": "Kompot z suszonych moreli (kuraga)",
+      "titleUk": "Компот із кураги",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 5,
+      "texture": "Słodki łagodny napój",
+      "textureUk": "Солодкий лагідний напій",
+      "shortDescription": "Naturalnie słodki kompot z niesiarkowanej kuragi bez cukru.",
+      "shortDescriptionUk": "Природно солодкий компот із кураги без цукру.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Compote.jpg/330px-Compote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "susz_morela",
+          "name": "Morele suszone (kuraga)",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 280,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz dokładnie kuragę w ciepłej wodzie i namocz przez 15 min.",
+        "Gotuj na małym ogniu 15 min w 280 ml wody.",
+        "Przecedź i pij letni między posiłkami."
+      ],
+      "dietNote": "Zero dodanego cukru.",
+      "dietNoteUk": "Без доданого цукру."
+    },
+    {
+      "id": "d58",
+      "title": "Kompot z suszonych gruszek",
+      "titleUk": "Компот із сушеної груші",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 5,
+      "texture": "Łagodny kompot",
+      "textureUk": "Лагідний компот",
+      "shortDescription": "Klasyczny domowy kompot z gruszek o spokojnym, słodkim smaku.",
+      "shortDescriptionUk": "Класичний домашній компот із груш.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Compote.jpg/330px-Compote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "susz_gruszka",
+          "name": "Gruszki suszone",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 280,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz suszone gruszki i namocz 15 min.",
+        "Gotuj na małym ogniu 18 min w 280 ml wody.",
+        "Przecedź i pij przyjemnie ciepły."
+      ],
+      "dietNote": "Łagodny napój na cały dzień.",
+      "dietNoteUk": "Лагідний напій на весь день."
+    },
+    {
+      "id": "d59",
+      "title": "Krem z płatków jaglanych i banana",
+      "titleUk": "Крем із пшоняних пластівців та банана",
+      "category": "slodkie",
+      "portionType": "obiad",
+      "portionWeightGrams": 250,
+      "cookingTimeMinutes": 10,
+      "timeBreakdown": "~10 хв / min",
+      "difficulty": 5,
+      "texture": "Aksamitny krem",
+      "textureUk": "Оксамитовий крем",
+      "shortDescription": "Błyskawiczne, bezglutenowe płatki jaglane zmiksowane z bananem.",
+      "shortDescriptionUk": "Швидкі безглютенові пшоняні пластівці з бананом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Custard.jpg/330px-Custard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "platki_jaglane",
+          "name": "Płatki jaglane",
+          "grams": 40,
+          "unit": "g"
+        },
+        {
+          "id": "banan",
+          "name": "Banan dojrzały",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 210,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Zagotuj 210 ml wody w garnuszku.",
+        "Wsyp płatki jaglane i gotuj 5 min ciągle mieszając.",
+        "Dodaj banana i zblenduj na gładki krem."
+      ],
+      "dietNote": "Gotowe w 10 minut, bez laktozy i glutenu.",
+      "dietNoteUk": "Готово за 10 хв, без лактози й глютену."
+    },
+    {
+      "id": "d60",
+      "title": "Twarożek bez laktozy z musem gruszkowym",
+      "titleUk": "Сир без лактози з грушевим пюре",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 180,
+      "cookingTimeMinutes": 12,
+      "timeBreakdown": "~12 хв / min",
+      "difficulty": 5,
+      "texture": "Gładki serek",
+      "textureUk": "Гладкий сирок",
+      "shortDescription": "Wysokobiałkowy deser bez laktozy z duszoną gruszką.",
+      "shortDescriptionUk": "Високобілковий десерт без лактози з тушкованою грушею.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Panna_Cotta_with_cream_and_garnish.jpg/330px-Panna_Cotta_with_cream_and_garnish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "twarog_bez_laktozy",
+          "name": "Twaróg bez laktozy",
+          "grams": 90,
+          "unit": "g"
+        },
+        {
+          "id": "gruszka",
+          "name": "Gruszka (obrana)",
+          "grams": 75,
+          "unit": "g"
+        },
+        {
+          "id": "jogurt_bez_laktozy",
+          "name": "Jogurt bez laktozy",
+          "grams": 30,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Wyjmij twaróg i jogurt 15 min wcześniej z lodówki.",
+        "Obierz gruszkę, duś 8 min w 30 ml wody.",
+        "Zblenduj wszystko razem na puszysty krem."
+      ],
+      "dietNote": "Lekki i bezpieczny dla wrażliwych na laktozę.",
+      "dietNoteUk": "Без лактози — дуже легкий."
     }
   ]
 }
