@@ -1,5 +1,5 @@
 {
-  "version": "4.3.0",
+  "version": "4.4.0",
   "updatedAt": "2026-12-31T18:01:00Z",
   "diagnosisContext": "Delikatna, miękka kuchnia na co dzień — 100 przepisów (50 słonych + 50 słodkich i napojów).",
   "defaultRestrictions": {
@@ -29,7 +29,37 @@
     "dzika_roza": "rare",
     "mieta": "rare",
     "sliwka_susz_bez": "rare",
-    "topinambur": "rare"
+    "topinambur": "rare",
+    "kapusta": "banned",
+    "papryka": "banned",
+    "rzodkiewka": "banned",
+    "cebula": "banned",
+    "czosnek": "banned",
+    "por": "banned",
+    "pieczarki": "banned",
+    "fasola": "banned",
+    "ciecierzyca": "banned",
+    "pomarancza": "banned",
+    "cytryna": "banned",
+    "kiwi": "banned",
+    "ananas": "banned",
+    "winogrono": "banned",
+    "ogorek": "rare",
+    "salata": "rare",
+    "rucola": "rare",
+    "szczaw": "rare",
+    "soczewica": "rare",
+    "kaki": "rare",
+    "truskawki": "rare",
+    "wisnia": "rare",
+    "czeresnia": "rare",
+    "kasza_gryczana": "rare",
+    "bulgur": "rare",
+    "quinoa": "rare",
+    "wolowina_chuda": "rare",
+    "krewetki": "rare",
+    "mascarpone": "rare",
+    "smietana_12": "rare"
   },
   "ingredients": [
     {
@@ -1031,6 +1061,444 @@
       "rank": 27,
       "caution": "Zawsze obieraj i gotuj — u części osób może powodować wzdęcia.",
       "cautionUk": "Завжди очищуйте та варіть — може трохи здувати."
+    },
+    {
+      "id": "ogorek",
+      "name": "Ogórek (bez skórki i pestek)",
+      "nameUk": "Огірок (без шкірки й насіння)",
+      "group": "Warzywa",
+      "emoji": "🥒",
+      "rank": 27,
+      "caution": "Surowy ogórek bywa ciężkostrawny — używaj rzadko, wyłącznie obrany ze skórki i bez pestek (lub duszony).",
+      "cautionUk": "Сирий огірок важчий для шлунка — лише очищений від шкірки й насіння, рідко."
+    },
+    {
+      "id": "baklazan",
+      "name": "Bakłażan (obrany, gotowany)",
+      "nameUk": "Баклажан (очищений, варений)",
+      "group": "Warzywa",
+      "emoji": "🍆",
+      "rank": 27,
+      "caution": "Zawsze obieraj ze skórki i duś lub piecz do całkowitej miękkości (bez smażenia!).",
+      "cautionUk": "Завжди очищайте від шкірки та тушкуйте або запікайте до м'якості (без смаження!)."
+    },
+    {
+      "id": "patison",
+      "name": "Patison (obrany)",
+      "nameUk": "Патисон (очищений)",
+      "group": "Warzywa",
+      "emoji": "🥒",
+      "rank": 27,
+      "caution": "Obierz skórkę i usuń pestki przed gotowaniem — smakuje podobnie do delikatnej cukinii.",
+      "cautionUk": "Очистьте від шкірки й насіння — дуже схожий на ніжний кабачок."
+    },
+    {
+      "id": "szparagi",
+      "name": "Szparagi (miękkie główki)",
+      "nameUk": "Спаржа (м'які верхівки)",
+      "group": "Warzywa",
+      "emoji": "🌿",
+      "rank": 27,
+      "caution": "Odetnij twarde dolne końce i obierz łodygi; dobrze rozgotuj i zblenduj.",
+      "cautionUk": "Відріжте тверді нижні частини, добре розваріть і зблендеруйте."
+    },
+    {
+      "id": "pasternak",
+      "name": "Pasternak",
+      "nameUk": "Пастернак",
+      "group": "Warzywa",
+      "emoji": "🥕",
+      "rank": 26
+    },
+    {
+      "id": "fasolka_szparagowa",
+      "name": "Fasolka szparagowa (bez włókien)",
+      "nameUk": "Стручкова квасоля (м'яка)",
+      "group": "Warzywa",
+      "emoji": "🫛",
+      "rank": 28,
+      "caution": "Gotuj do dużej miękkości i przecieraj przez sitko (usuń włókna).",
+      "cautionUk": "Варіть до повної м'якості та протирайте через сито."
+    },
+    {
+      "id": "kukurydza",
+      "name": "Kukurydza (krem przetarty)",
+      "nameUk": "Кукурудза (протерта)",
+      "group": "Warzywa",
+      "emoji": "🌽",
+      "rank": 29,
+      "caution": "Ziarna mają twardą łupinkę — zawsze zblenduj i przetrzyj przez sitko.",
+      "cautionUk": "Зерна мають тверду шкірку — завжди блендеруйте й протирайте через сито."
+    },
+    {
+      "id": "salata",
+      "name": "Sałata masłowa (duszona/mało)",
+      "nameUk": "Салат листовий (мало)",
+      "group": "Warzywa",
+      "emoji": "🥬",
+      "rank": 29,
+      "caution": "Używaj tylko miękkich liści w małej ilości.",
+      "cautionUk": "Використовуйте лише м'яке листя в малій кількості."
+    },
+    {
+      "id": "rucola",
+      "name": "Rukola (rzadko)",
+      "nameUk": "Рукола (рідко)",
+      "group": "Warzywa",
+      "emoji": "🌿",
+      "rank": 29,
+      "caution": "Ma lekko ostry smak — używaj rzadko i w małej ilości.",
+      "cautionUk": "Трохи гоструватий смак — вживайте рідко й небагато."
+    },
+    {
+      "id": "szczaw",
+      "name": "Szczaw (rzadko)",
+      "nameUk": "Щавель (рідко)",
+      "group": "Warzywa",
+      "emoji": "🍃",
+      "rank": 29,
+      "caution": "Kwaśny — może podrażniać żołądek.",
+      "cautionUk": "Кислий — може подразнювати шлунок."
+    },
+    {
+      "id": "kapusta",
+      "name": "Kapusta biała / pekińska",
+      "nameUk": "Капуста",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🥬",
+      "rank": 96,
+      "caution": "Powoduje silne wzdęcia i jest ciężkostrawna.",
+      "cautionUk": "Спричиняє сильне здуття й важка для шлунка."
+    },
+    {
+      "id": "papryka",
+      "name": "Papryka",
+      "nameUk": "Солодкий перець",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🫑",
+      "rank": 96,
+      "caution": "Twarda skórka jest ciężkostrawna i może drażnić żołądek.",
+      "cautionUk": "Тверда шкірка важка для шлунка."
+    },
+    {
+      "id": "rzodkiewka",
+      "name": "Rzodkiewka",
+      "nameUk": "Редиска",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🔴",
+      "rank": 96,
+      "caution": "Ostra i twarda — silnie drażni śluzówkę.",
+      "cautionUk": "Гостра й тверда — подразнює слизову."
+    },
+    {
+      "id": "cebula",
+      "name": "Cebula",
+      "nameUk": "Цибуля",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🧅",
+      "rank": 96,
+      "caution": "Drażni żołądek i powoduje wzdęcia.",
+      "cautionUk": "Подразнює шлунок і викликає здуття."
+    },
+    {
+      "id": "czosnek",
+      "name": "Czosnek",
+      "nameUk": "Часник",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🧄",
+      "rank": 96,
+      "caution": "Silnie drażni śluzówkę żołądka.",
+      "cautionUk": "Сильно подразнює слизову шлунка."
+    },
+    {
+      "id": "por",
+      "name": "Por",
+      "nameUk": "Цибуля-порей",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🥬",
+      "rank": 96,
+      "caution": "Wzdymający i włóknisty.",
+      "cautionUk": "Спричиняє здуття й волокнистий."
+    },
+    {
+      "id": "pieczarki",
+      "name": "Pieczarki / grzyby",
+      "nameUk": "Печериці / гриби",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🍄",
+      "rank": 96,
+      "caution": "Grzyby są ciężkostrawne i długo zalegają w żołądku.",
+      "cautionUk": "Гриби дуже важкі для перетравлення."
+    },
+    {
+      "id": "fasola",
+      "name": "Fasola",
+      "nameUk": "Квасоля",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🫘",
+      "rank": 96,
+      "caution": "Silnie wzdymająca i ciężkostrawna.",
+      "cautionUk": "Сильно здуває та важко перетравлюється."
+    },
+    {
+      "id": "ciecierzyca",
+      "name": "Ciecierzyca (Hummus)",
+      "nameUk": "Нут (хумус)",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🫘",
+      "rank": 96,
+      "caution": "Wzdymająca w większej ilości.",
+      "cautionUk": "Спричиняє здуття."
+    },
+    {
+      "id": "soczewica",
+      "name": "Soczewica czerwona (przetarta)",
+      "nameUk": "Червона сочевиця (протерта)",
+      "group": "Warzywa",
+      "emoji": "🟠",
+      "rank": 29,
+      "caution": "Tylko czerwona (bez łuski), bardzo rozgotowana, zblendowana i w małej ilości — sprawdź tolerancję.",
+      "cautionUk": "Лише червона без лушпиння, добре розварена й у малій кількості."
+    },
+    {
+      "id": "mango",
+      "name": "Mango dojrzałe (mus)",
+      "nameUk": "Манго стигле (пюре)",
+      "group": "Owoce",
+      "emoji": "🥭",
+      "rank": 35,
+      "caution": "Usuń skórkę i włókna przy pestce; zblenduj sam miękki miąższ.",
+      "cautionUk": "Очистьте від шкірки й волокон біля кісточки; зблендеруйте."
+    },
+    {
+      "id": "kaki",
+      "name": "Kaki / persymona (miąższ)",
+      "nameUk": "Хурма (стигла м'якоть)",
+      "group": "Owoce",
+      "emoji": "🍅",
+      "rank": 36,
+      "caution": "Tylko bardzo miękki miąższ bez skórki i rzadko (zawiera taniny).",
+      "cautionUk": "Лише дуже м'яка м'якоть без шкірки й рідко."
+    },
+    {
+      "id": "truskawki",
+      "name": "Truskawki (przecedzone)",
+      "nameUk": "Полуниця (проціджена)",
+      "group": "Owoce",
+      "emoji": "🍓",
+      "rank": 37,
+      "caution": "Ugotuj i przetrzyj przez gęste sitko — drobne pestki drażnią żołądek.",
+      "cautionUk": "Зваріть і протріть через густе сито — дрібні кісточки подразнюють."
+    },
+    {
+      "id": "wisnia",
+      "name": "Wiśnie (kompot, rzadko)",
+      "nameUk": "Вишня (компот, рідко)",
+      "group": "Owoce",
+      "emoji": "🍒",
+      "rank": 38,
+      "caution": "Kwaśne — używaj tylko do słabego kompotu bez pestek.",
+      "cautionUk": "Кисла — лише у слабкому компоті без кісточок."
+    },
+    {
+      "id": "czeresnia",
+      "name": "Czereśnie (gotowane, bez skórki)",
+      "nameUk": "Черешня (варена, без шкірки)",
+      "group": "Owoce",
+      "emoji": "🍒",
+      "rank": 38,
+      "caution": "Obierz lub przetrzyj przez sitko i jedz w małej ilości.",
+      "cautionUk": "Без шкірки й кісточок, у малій кількості."
+    },
+    {
+      "id": "pomarancza",
+      "name": "Pomarańcza / mandarynka",
+      "nameUk": "Апельсин / мандарин",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🍊",
+      "rank": 98,
+      "caution": "Kwaśne cytrusy drażnią błonę śluzową żołądka.",
+      "cautionUk": "Кислі цитрусові подразнюють слизову шлунка."
+    },
+    {
+      "id": "cytryna",
+      "name": "Cytryna",
+      "nameUk": "Лимон",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🍋",
+      "rank": 98,
+      "caution": "Bardzo kwaśna — może powodować pieczenie.",
+      "cautionUk": "Дуже кислий — може викликати печію."
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "nameUk": "Ківі",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🥝",
+      "rank": 98,
+      "caution": "Kwaśne i z drobnymi pestkami.",
+      "cautionUk": "Кисле та з дрібним насінням."
+    },
+    {
+      "id": "ananas",
+      "name": "Ananas",
+      "nameUk": "Ананас",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🍍",
+      "rank": 98,
+      "caution": "Włóknisty i kwaśny — drażni żołądek.",
+      "cautionUk": "Волокнистий і кислий."
+    },
+    {
+      "id": "winogrono",
+      "name": "Winogrona",
+      "nameUk": "Виноград",
+      "group": "Produkty zakazane dla Twojej choroby",
+      "emoji": "🍇",
+      "rank": 98,
+      "caution": "Skórki i pestki często powodują wzdęcia.",
+      "cautionUk": "Шкірка й кісточки спричиняють здуття."
+    },
+    {
+      "id": "kasza_jeczmienna",
+      "name": "Kasza jęczmienna drobna",
+      "nameUk": "Ячна крупа (дрібна)",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🌾",
+      "rank": 44
+    },
+    {
+      "id": "kasza_gryczana",
+      "name": "Kasza gryczana (biała, rzadko)",
+      "nameUk": "Гречка (добре розварена)",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🥣",
+      "rank": 45,
+      "caution": "Ciemna palona gryka bywa cięższa; dobrze rozgotuj i zblenduj w małej ilości.",
+      "cautionUk": "Добре розваріть і зблендеруйте; їжте в малій кількості."
+    },
+    {
+      "id": "bulgur",
+      "name": "Bulgur drobny",
+      "nameUk": "Булгур дрібний",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🥣",
+      "rank": 45,
+      "caution": "Dobrze rozgotuj i zblenduj, używaj rzadziej niż biały ryż.",
+      "cautionUk": "Добре розваріть і зблендеруйте."
+    },
+    {
+      "id": "quinoa",
+      "name": "Komosa ryżowa (quinoa)",
+      "nameUk": "Кіноа (добре розварена)",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🌾",
+      "rank": 45,
+      "caution": "Przepłucz dokładnie przed gotowaniem, rozgotuj i zblenduj.",
+      "cautionUk": "Добре промийте перед варінням, розваріть і зблендеруйте."
+    },
+    {
+      "id": "tapioka",
+      "name": "Tapioka (kremowy deser)",
+      "nameUk": "Тапіока (десерт)",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "⚪",
+      "rank": 46
+    },
+    {
+      "id": "skrobia_kukurydziana",
+      "name": "Skrobia kukurydziana",
+      "nameUk": "Кукурудзяний крохмаль",
+      "group": "Zboża, kasze i makaron",
+      "emoji": "🥄",
+      "rank": 48
+    },
+    {
+      "id": "morszczuk",
+      "name": "Morszczuk (filet bez ości)",
+      "nameUk": "Хек (філе без кісток)",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🐟",
+      "rank": 53,
+      "caution": "Sprawdź dokładnie palcami, czy nie ma ości.",
+      "cautionUk": "Ретельно перевірте філе на кістки."
+    },
+    {
+      "id": "tilapia",
+      "name": "Tilapia / sola (filet)",
+      "nameUk": "Тілапія / камбала (філе)",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🐟",
+      "rank": 54,
+      "caution": "Sprawdź ości i gotuj w wodzie lub na parze.",
+      "cautionUk": "Перевірте кістки, варіть або готуйте на парі."
+    },
+    {
+      "id": "wolowina_chuda",
+      "name": "Chuda wołowina (gotowana, rzadko)",
+      "nameUk": "Пісна яловичина (рідко)",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🥩",
+      "rank": 58,
+      "caution": "Ciężej strawna niż drób — gotuj długo do miękkości, zblenduj i jedz rzadko.",
+      "cautionUk": "Важча за птицю — варіть довго, зблендеруйте та їжте рідко."
+    },
+    {
+      "id": "krewetki",
+      "name": "Krewetki (gotowane, rzadko)",
+      "nameUk": "Креветки (варені, рідко)",
+      "group": "Mięso, ryby i jajka",
+      "emoji": "🦐",
+      "rank": 58,
+      "caution": "Tylko dobrze ugotowane, drobno zmiksowane i w małej ilości.",
+      "cautionUk": "Добре зварені, подрібнені й у малій кількості."
+    },
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone (minimalnie)",
+      "nameUk": "Маскарпоне (трохи)",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🧀",
+      "rank": 65,
+      "caution": "Bardzo tłuste — tylko ½ łyżeczki do podniesienia kalorii, jeśli dobrze tolerowane.",
+      "cautionUk": "Дуже жирне — лише ½ ч.л. за доброї переносимості."
+    },
+    {
+      "id": "smietana_12",
+      "name": "Śmietana 12% (minimalnie)",
+      "nameUk": "Сметана 12% (трохи)",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🥛",
+      "rank": 66,
+      "caution": "Używaj rzadko i po 1 małej łyżeczce.",
+      "cautionUk": "Використовуйте рідко, по 1 маленькій ложечці."
+    },
+    {
+      "id": "olej_lniany",
+      "name": "Olej lniany (na zimno)",
+      "nameUk": "Лляна олія (холодна)",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🫙",
+      "rank": 67,
+      "caution": "Dodawaj wyłącznie na zimno po ugotowaniu — nigdy nie podgrzewaj.",
+      "cautionUk": "Додавайте лише холодною після варіння — не грійте."
+    },
+    {
+      "id": "napoj_kokosowy",
+      "name": "Napój kokosowy (lekki)",
+      "nameUk": "Кокосовий напій (легкий)",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🥥",
+      "rank": 68
+    },
+    {
+      "id": "napoj_ryzowy",
+      "name": "Napój ryżowy",
+      "nameUk": "Рисовий напій",
+      "group": "Nabiał i tłuszcze",
+      "emoji": "🥛",
+      "rank": 69
     }
   ],
   "recipes": [
@@ -6243,6 +6711,634 @@
       ],
       "dietNote": "Lekki i bezpieczny dla wrażliwych na laktozę.",
       "dietNoteUk": "Без лактози — дуже легкий."
+    },
+    {
+      "id": "s57",
+      "title": "Krem z pasternaku i ziemniaka",
+      "titleUk": "Крем-суп із пастернаку та картоплі",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 230,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "~24 хв / min",
+      "difficulty": 5,
+      "texture": "Aksamitny jasny krem",
+      "textureUk": "Оксамитовий світлий крем",
+      "shortDescription": "Słodkawy, łagodny pasternak zmiksowany z ziemniakiem i masłem.",
+      "shortDescriptionUk": "Солодкавий ніжний пастернак із картоплею та маслом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cauliflower_puree.jpg/330px-Cauliflower_puree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "pasternak",
+          "name": "Pasternak",
+          "grams": 110,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 90,
+          "unit": "g"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło",
+          "grams": 5,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 230,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Obierz pasternak i ziemniaka, opłucz w zimnej wodzie i pokrój w kostkę 2 cm.",
+        "Gotuj w garnku (230 ml wody) przez 18 min pod przykryciem.",
+        "Dodaj 5 g masła po zdjęciu z ognia i zblenduj na gładki krem.",
+        "Odstaw na 4 min do letniej temperatury."
+      ],
+      "dietNote": "Pasternak jest bardzo łagodny dla żołądka.",
+      "dietNoteUk": "Пастернак дуже лагідний для шлунка."
+    },
+    {
+      "id": "s58",
+      "title": "Krem z patisona i ryżu",
+      "titleUk": "Крем-суп із патисона та рису",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 260,
+      "cookingTimeMinutes": 25,
+      "timeBreakdown": "~25 хв / min",
+      "difficulty": 5,
+      "texture": "Lekki krem",
+      "textureUk": "Легкий крем",
+      "shortDescription": "Delikatny patison bez skórki i pestek zagęszczony białym ryżem.",
+      "shortDescriptionUk": "Ніжний патисон без шкірки й насіння з білим рисом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vichyssoise.jpg/330px-Vichyssoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "patison",
+          "name": "Patison (obrany)",
+          "grams": 150,
+          "unit": "g"
+        },
+        {
+          "id": "ryz",
+          "name": "Ryż biały",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 260,
+          "unit": "ml"
+        },
+        {
+          "id": "oliwa",
+          "name": "Oliwa",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Przepłucz ryż w zimnej wodzie i namocz 15 min.",
+        "Obierz patison, usuń pestki i pokrój w kostkę.",
+        "Gotuj ryż i patison w 260 ml wody 18 min.",
+        "Dodaj 5 g oliwy po zdjęciu z ognia i zblenduj."
+      ],
+      "dietNote": "Bardzo podobny w smaku do łagodnej cukinii.",
+      "dietNoteUk": "Дуже схожий на ніжний кабачок."
+    },
+    {
+      "id": "s59",
+      "title": "Krem ze szparagów (przetarty)",
+      "titleUk": "Крем-суп зі спаржі (протертий)",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki zielony krem",
+      "textureUk": "Гладкий зелений крем",
+      "shortDescription": "Miękkie główki szparagów zmiksowane z ziemniakiem bez włókien.",
+      "shortDescriptionUk": "М'які верхівки спаржі, зблендеровані з картоплею.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cream_of_spinach_soup_%28rotated%29.jpg/330px-Cream_of_spinach_soup_%28rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "szparagi",
+          "name": "Szparagi (miękkie końce)",
+          "grams": 120,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 230,
+          "unit": "ml"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Odetnij twarde dolne końce szparagów, obierz łodygi.",
+        "Gotuj pokrojonego ziemniaka 10 min, dorzuć szparagi na 8 min.",
+        "Zblenduj, a w razie potrzeby przetrzyj przez sitko i dodaj 5 g masła."
+      ],
+      "dietNote": "Delikatne warzywo w gładkiej formie.",
+      "dietNoteUk": "Ніжний овоч у гладкій формі."
+    },
+    {
+      "id": "s60",
+      "title": "Krem z bakłażana (obranego)",
+      "titleUk": "Крем-суп із баклажана (очищеного)",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 26,
+      "timeBreakdown": "~26 хв / min",
+      "difficulty": 4,
+      "texture": "Gładkie purée",
+      "textureUk": "Гладке пюре",
+      "shortDescription": "Duszony bez smażenia obrany bakłażan z ziemniakiem.",
+      "shortDescriptionUk": "Тушкований без смаження баклажан без шкірки з картоплею.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Velout%C3%A9_de_mousseron.jpg/330px-Velout%C3%A9_de_mousseron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "baklazan",
+          "name": "Bakłażan (obrany)",
+          "grams": 130,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 75,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 220,
+          "unit": "ml"
+        },
+        {
+          "id": "oliwa",
+          "name": "Oliwa",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Obierz bakłażana całkowicie ze skórki, usuń większe pestki.",
+        "Gotuj w 220 ml wody z pokrojonym ziemniakiem przez 20 min.",
+        "Dodaj 5 g oliwy i zblenduj na gładki krem."
+      ],
+      "dietNote": "Bez smażenia i czosnku.",
+      "dietNoteUk": "Без смаження й часнику."
+    },
+    {
+      "id": "s61",
+      "title": "Zupa krem z morszczuka i marchewki",
+      "titleUk": "Крем-суп із хека та моркви",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 280,
+      "cookingTimeMinutes": 24,
+      "timeBreakdown": "~24 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki krem rybny",
+      "textureUk": "Гладкий рибний крем",
+      "shortDescription": "Chudy gotowany filet z morszczuka z miękką marchewką.",
+      "shortDescriptionUk": "Нежирний варений хек із м'якою морквою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "morszczuk",
+          "name": "Morszczuk (filet)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 100,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 260,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz filet i dokładnie sprawdź palcami ości.",
+        "Gotuj marchew i ziemniaka 14 min w 260 ml wody.",
+        "Dorzuć rybę na 6 min (mały ogień).",
+        "Zblenduj na gładki krem."
+      ],
+      "dietNote": "Lekkie, chude białko rybne.",
+      "dietNoteUk": "Легкий білок із білої риби."
+    },
+    {
+      "id": "s62",
+      "title": "Krem z fasolki szparagowej (przetarty)",
+      "titleUk": "Крем-суп зі стручкової квасолі (протертий)",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 215,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki przecier",
+      "textureUk": "Гладке пюре",
+      "shortDescription": "Miękko ugotowana fasolka przetarta przez sitko bez włókien.",
+      "shortDescriptionUk": "М'яко зварена стручкова квасоля через сито.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hernekeitto.jpg/330px-Hernekeitto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "fasolka_szparagowa",
+          "name": "Fasolka szparagowa",
+          "grams": 110,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 80,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 230,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Odetnij końcówki fasolki i opłucz.",
+        "Gotuj z pokrojonym ziemniakiem w 230 ml wody 16 min.",
+        "Zblenduj, a następnie przetrzyj przez sitko, aby usunąć włókna."
+      ],
+      "dietNote": "Przecieranie zapewnia bardzo miękką konsystencję.",
+      "dietNoteUk": "Протирання робить текстуру дуже ніжною."
+    },
+    {
+      "id": "s63",
+      "title": "Krem z czerwonej soczewicy (rzadko)",
+      "titleUk": "Крем-суп із червоної сочевиці (рідко)",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 220,
+      "cookingTimeMinutes": 26,
+      "timeBreakdown": "~26 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki krem",
+      "textureUk": "Гладкий крем",
+      "shortDescription": "Mała porcja mocno rozgotowanej czerwonej soczewicy z marchewką.",
+      "shortDescriptionUk": "Мала порція добре розвареної червоної сочевиці з морквою.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "soczewica",
+          "name": "Soczewica czerwona",
+          "grams": 35,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 260,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Przepłucz soczewicę na sitku w zimnej wodzie.",
+        "Gotuj z pokrojoną marchewką w 260 ml wody 20 min do całkowitego rozpadnięcia.",
+        "Zblenduj na bardzo gładki krem."
+      ],
+      "dietNote": "Jedz rzadko i obserwuj tolerancję.",
+      "dietNoteUk": "Їжте рідко й стежте за переносимістю."
+    },
+    {
+      "id": "s64",
+      "title": "Delikatna kasza jęczmienna (krem)",
+      "titleUk": "Ніжний крем із ячної крупи",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 225,
+      "cookingTimeMinutes": 25,
+      "timeBreakdown": "~25 хв / min",
+      "difficulty": 5,
+      "texture": "Miękka papka",
+      "textureUk": "М'яка каша",
+      "shortDescription": "Drobna kasza jęczmienna gotowana na wodzie z łyżeczką masła.",
+      "shortDescriptionUk": "Дрібна ячна крупа на воді з маслом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Oatmeal_%281%29.jpg/330px-Oatmeal_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "kasza_jeczmienna",
+          "name": "Kasza jęczmienna drobna",
+          "grams": 35,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 220,
+          "unit": "ml"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło",
+          "grams": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Przepłucz kaszę w zimnej wodzie.",
+        "Gotuj w 220 ml wody na małym ogniu 20 min mieszając.",
+        "Dodaj 5 g masła i zblenduj na gładko."
+      ],
+      "dietNote": "Łagodna odmiana dla ryżu.",
+      "dietNoteUk": "Лагідна заміна рису."
+    },
+    {
+      "id": "s65",
+      "title": "Krem z tilapii i kuskusu",
+      "titleUk": "Крем-суп із тілапії та кускусу",
+      "category": "slone",
+      "portionType": "obiad",
+      "portionWeightGrams": 275,
+      "cookingTimeMinutes": 22,
+      "timeBreakdown": "~22 хв / min",
+      "difficulty": 4,
+      "texture": "Gładki krem rybny",
+      "textureUk": "Гладкий рибний крем",
+      "shortDescription": "Chuda tilapia z miękkim kuskusem i odrobiną masła.",
+      "shortDescriptionUk": "Нежирна тілапія з м'яким кускусом.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "tilapia",
+          "name": "Tilapia (filet)",
+          "grams": 85,
+          "unit": "g"
+        },
+        {
+          "id": "kuskus",
+          "name": "Kuskus",
+          "grams": 30,
+          "unit": "g"
+        },
+        {
+          "id": "marchew",
+          "name": "Marchew",
+          "grams": 60,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 250,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz filet i sprawdź ości.",
+        "Gotuj marchew 10 min w 250 ml wody, dodaj rybę na 6 min.",
+        "Wsyp kuskus, wyłącz ogień i przykryj na 4 min. Zblenduj."
+      ],
+      "dietNote": "Łatwy obiad z delikatną rybą.",
+      "dietNoteUk": "Легкий обід із ніжною рибою."
+    },
+    {
+      "id": "s66",
+      "title": "Lekki krem z ogórka duszonego (rzadko)",
+      "titleUk": "Легкий крем із тушкованого огірка (рідко)",
+      "category": "slone",
+      "portionType": "przekaska",
+      "portionWeightGrams": 210,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "~18 хв / min",
+      "difficulty": 5,
+      "texture": "Bardzo lekki krem",
+      "textureUk": "Дуже легкий крем",
+      "shortDescription": "Obrany ogórek bez pestek duszony z ziemniakiem — bez surowości.",
+      "shortDescriptionUk": "Очищений огірок без насіння, тушкований із картоплею.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vichyssoise.jpg/330px-Vichyssoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "ogorek",
+          "name": "Ogórek (obrany, bez pestek)",
+          "grams": 130,
+          "unit": "g"
+        },
+        {
+          "id": "ziemniak",
+          "name": "Ziemniak",
+          "grams": 70,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 210,
+          "unit": "ml"
+        },
+        {
+          "id": "maslo",
+          "name": "Masło",
+          "grams": 4,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Obierz ogórka dokładnie ze skórki i wydrąż środek z pestkami.",
+        "Gotuj z pokrojonym ziemniakiem w 210 ml wody przez 14 min.",
+        "Dodaj 4 g masła i zblenduj na gładki krem."
+      ],
+      "dietNote": "Tylko gotowany, bez skórki i rzadko.",
+      "dietNoteUk": "Лише варений, без шкірки та рідко."
+    },
+    {
+      "id": "d61",
+      "title": "Mus z dojrzałego mango",
+      "titleUk": "Пюре зі стиглого манго",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 160,
+      "cookingTimeMinutes": 4,
+      "timeBreakdown": "~4 хв / min",
+      "difficulty": 5,
+      "texture": "Aksamitny mus",
+      "textureUk": "Оксамитове пюре",
+      "shortDescription": "Naturalnie słodki, gładki mus ze świeżego mango bez włókien.",
+      "shortDescriptionUk": "Природно солодке гладке пюре зі свіжого манго.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Custard.jpg/330px-Custard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "mango",
+          "name": "Mango dojrzałe (miąższ)",
+          "grams": 160,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Obierz mango ze skórki, odkrój miąższ od pestki (omijając twarde włókna).",
+        "Zblenduj na idealnie gładki mus w temperaturze pokojowej."
+      ],
+      "dietNote": "Bez dodanego cukru.",
+      "dietNoteUk": "Без доданого цукру."
+    },
+    {
+      "id": "d62",
+      "title": "Budyń z tapioki na napoju ryżowym",
+      "titleUk": "Пудинг із тапіоки на рисовому напої",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 210,
+      "cookingTimeMinutes": 18,
+      "timeBreakdown": "~18 хв / min",
+      "difficulty": 4,
+      "texture": "Kremowy budyń",
+      "textureUk": "Кремовий пудинг",
+      "shortDescription": "Delikatny, bezglutenowy i bezlaktozowy deser z tapioki.",
+      "shortDescriptionUk": "Ніжний безглютеновий і безлактозний десерт із тапіоки.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Blanc-manger_on_glass_platter.jpg/330px-Blanc-manger_on_glass_platter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "tapioka",
+          "name": "Tapioka drobna",
+          "grams": 25,
+          "unit": "g"
+        },
+        {
+          "id": "napoj_ryzowy",
+          "name": "Napój ryżowy",
+          "grams": 200,
+          "unit": "ml"
+        },
+        {
+          "id": "wanilia",
+          "name": "Wanilia (odrobina)",
+          "grams": 1,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Namocz tapiokę w napoju ryżowym przez 10 min.",
+        "Gotuj na małym ogniu 7 min ciągle mieszając, aż zgęstnieje.",
+        "Dodaj wanilię i lekko przestudź."
+      ],
+      "dietNote": "Bardzo łagodny deser.",
+      "dietNoteUk": "Дуже лагідний десерт."
+    },
+    {
+      "id": "d63",
+      "title": "Mus truskawkowy (przecedzony)",
+      "titleUk": "Полуничне пюре (проціджене)",
+      "category": "slodkie",
+      "portionType": "przekaska",
+      "portionWeightGrams": 160,
+      "cookingTimeMinutes": 12,
+      "timeBreakdown": "~12 хв / min",
+      "difficulty": 5,
+      "texture": "Gładki mus bez pestek",
+      "textureUk": "Гладке пюре без кісточок",
+      "shortDescription": "Gotowane truskawki przetarte przez gęste sitko bez drobnych pestek.",
+      "shortDescriptionUk": "Варена полуниця, протерта через густе сито.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/330px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "truskawki",
+          "name": "Truskawki",
+          "grams": 150,
+          "unit": "g"
+        },
+        {
+          "id": "woda",
+          "name": "Woda",
+          "grams": 40,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Opłucz truskawki i usuń szypułki.",
+        "Duś w 40 ml wody przez 7 min.",
+        "Zblenduj i koniecznie przetrzyj przez gęste sitko, aby usunąć wszystkie pestki."
+      ],
+      "dietNote": "Jedz rzadziej, sprawdź tolerancję.",
+      "dietNoteUk": "Їжте рідше, перевірте переносимість."
+    },
+    {
+      "id": "d64",
+      "title": "Krem z płatków owsianych na napoju kokosowym",
+      "titleUk": "Вівсяний крем на кокосовому напої",
+      "category": "slodkie",
+      "portionType": "obiad",
+      "portionWeightGrams": 250,
+      "cookingTimeMinutes": 12,
+      "timeBreakdown": "~12 хв / min",
+      "difficulty": 5,
+      "texture": "Gładki krem",
+      "textureUk": "Гладкий крем",
+      "shortDescription": "Delikatna owsianka bez laktozy z lekkim napojem kokosowym.",
+      "shortDescriptionUk": "Ніжна вівсянка без лактози з кокосовим напоєм.",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oatmeal.jpg/330px-Oatmeal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "ingredients": [
+        {
+          "id": "platki_owsiane",
+          "name": "Płatki owsiane drobne",
+          "grams": 40,
+          "unit": "g"
+        },
+        {
+          "id": "napoj_kokosowy",
+          "name": "Napój kokosowy lekki",
+          "grams": 210,
+          "unit": "ml"
+        },
+        {
+          "id": "banan",
+          "name": "Banan dojrzały",
+          "grams": 55,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Podgrzej lekki napój kokosowy i wsyp drobne płatki.",
+        "Gotuj 9 min na małym ogniu mieszając.",
+        "Dodaj banana i zblenduj na gładko."
+      ],
+      "dietNote": "Smaczna odmiana bez mleka krowiego.",
+      "dietNoteUk": "Смачна заміна коров'ячому молоку."
     }
   ]
 }
