@@ -238,6 +238,7 @@ function getIngredientStatus(id) {
 }
 
 function getIngEmoji(id) {
+  if (id === "woda") return "💧";
   const found = getMergedIngredients().find((i) => i.id === id);
   return (found && found.emoji) || "🍽️";
 }
