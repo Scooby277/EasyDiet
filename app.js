@@ -590,7 +590,7 @@ function renderForbiddenManager() {
   const hiddenCount = all.filter((r) => analyzeRecipe(r).isBanned).length;
   $("#hidden-recipes-note").textContent = t("hiddenCountNote", hiddenCount);
 
-  const merged = getMergedIngredients();
+  const merged = getMergedIngredients().filter((i) => !i.alwaysAvailable && i.id !== "woda");
   const ids = new Set(merged.map((i) => i.id));
   const combined = [...merged];
   for (const c of state.customRestricted) {
