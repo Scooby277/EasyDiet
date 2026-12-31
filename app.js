@@ -702,7 +702,13 @@ function renderRecipeModalContent() {
     `;
   }).join("");
 
-  const stepsHtml = r.steps.map((s) => `<li>${s}</li>`).join("");
+  const activeSteps = (state.lang === "uk" && Array.isArray(r.stepsUk) && r.stepsUk.length > 0)
+    ? r.stepsUk
+    : r.steps;
+  const stepsHtml = activeSteps.map((s) => `<li>${s}</li>`).join("");
+  const tbText = r.timeBreakdown
+    ? (state.lang === "uk" ? r.timeBreakdown.replace("Razem ok.", "Разом бл.").replace("min", "хв") : r.timeBreakdown)
+    : "";
 
   $("#modal-content").innerHTML = `
     ${
@@ -743,7 +749,7 @@ function renderRecipeModalContent() {
         </div>
       </div>
 
-      ${r.timeBreakdown ? `<p style="margin:0 0 10px; font-size:0.9rem; color:var(--text-muted);"><strong>${t("detailTimeBreakdown")}:</strong> ${r.timeBreakdown}</p>` : ""}
+      ${tbText ? `<p style="margin:0 0 10px; font-size:0.9rem; color:var(--text-muted);"><strong>${t("detailTimeBreakdown")}:</strong> ${tbText}</p>` : ""}
 
       <h3 class="modal-section-title">${t("detailIngredients")}</h3>
       <div class="portion-switcher" role="group">
