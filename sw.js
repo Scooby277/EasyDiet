@@ -1,4 +1,4 @@
-const CACHE_NAME = "easydiet-shell-v13";
+const CACHE_NAME = "easydiet-shell-v14";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
