@@ -31,15 +31,6 @@
   },
   "ingredients": [
     {
-      "id": "woda",
-      "name": "Woda",
-      "nameUk": "Вода",
-      "group": "Baza",
-      "emoji": "💧",
-      "alwaysAvailable": true,
-      "rank": 0
-    },
-    {
       "id": "marchew",
       "name": "Marchew",
       "nameUk": "Морква",
