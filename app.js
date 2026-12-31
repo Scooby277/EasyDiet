@@ -11,7 +11,7 @@ const STORAGE_KEYS = {
 };
 
 const state = {
-  lang: "pl",
+  lang: "uk",
   fontSize: "normal",
   ingredients: [],
   recipes: [],
@@ -47,6 +47,23 @@ function normalizeId(str) {
     .replace(/ł/g, "l")
     .replace(/[^a-z0-9а-яіїєґ]+/gi, "_")
     .replace(/^_|_$/g, "");
+}
+
+const GROUP_UK_MAP = {
+  "Warzywa": "Овочі",
+  "Owoce": "Фрукти",
+  "Zboża, kasze i makaron": "Крупи, каші та локшина",
+  "Mięso, ryby i jajka": "М'ясо, риба та яйця",
+  "Nabiał i tłuszcze": "Молочні продукти та олії",
+  "Napoje i zioła": "Напої та трави",
+  "Produkty zakazane dla Twojej choroby": "Продукти, заборонені при вашому стані",
+  "Dodane z przepisów": "Додані з рецептів",
+  "Inne": "Інше"
+};
+
+function groupLabel(groupName) {
+  if (state.lang === "uk" && GROUP_UK_MAP[groupName]) return GROUP_UK_MAP[groupName];
+  return groupName;
 }
 
 function ingLabel(ing) {
@@ -443,7 +460,7 @@ function renderIngredientGroups() {
     box.className = "ing-group";
     const title = document.createElement("h3");
     title.className = "ing-group-title";
-    title.textContent = groupName;
+    title.textContent = groupLabel(groupName);
     box.appendChild(title);
     const chips = document.createElement("div");
     chips.className = "ing-chips";
