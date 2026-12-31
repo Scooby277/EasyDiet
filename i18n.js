@@ -1,7 +1,7 @@
 const I18N = {
   pl: {
     brandSubtitle: "Delikatna dieta papkowata (C16 / C78.6)",
-    noticeBanner: "<strong>Dieta C16 / C78.6 (źródła: NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 30 łagodnych przepisów (16 słonych + 14 słodkich), 80 produktów. Małe częste porcje (5–6/dzień), bez smażenia i ostrych przypraw. Zawsze konsultuj z onkologiem / dietetykiem.",
+    noticeBanner: "<strong>Dieta C16 / C78.6 (NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 100 delikatnych przepisów (zupy, purée, pieczone, kompoty i herbaty). Małe porcje co 2–3 godz., temperatura letnia. Zawsze konsultuj z onkologiem / dietetykiem.",
 
     navFridge: "Lodówka",
     navRecipes: "Przepisy",
@@ -13,6 +13,14 @@ const I18N = {
     favEmpty: "Nie masz jeszcze polubionych potraw. Kliknij serduszko przy przepisie, aby zapisać go tutaj.",
     likeAdd: "Polub potrawę",
     likeRemove: "Usuń z polubionych",
+    difficultyPrefix: "Łatwość gotowania:",
+    diff5: "Bardzo łatwe",
+    diff4: "Łatwe",
+    diff3: "Średnie",
+    diff2: "Wymaga uwagi",
+    diff1: "Trudniejsze",
+    infoBtnTitle: "Dlaczego trzeba uważać?",
+    infoClose: "Rozumiem",
 
     fridgeTitle: "Co masz teraz w lodówce?",
     fridgeDesc: "Zaznacz produkty, które są w domu. Pokażemy, co można ugotować albo co trzeba dokupić.",
@@ -98,7 +106,7 @@ const I18N = {
 
   uk: {
     brandSubtitle: "Ніжна протерта дієта (C16 / C78.6)",
-    noticeBanner: "<strong>Дієта C16 / C78.6 (джерела: NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 30 лагідних рецептів (16 солоних + 14 солодких), 80 продуктів. Малі часті порції (5–6/день), без смаження й гострих спецій. Узгоджуйте з онкологом / дієтологом.",
+    noticeBanner: "<strong>Дієта C16 / C78.6 (NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 100 лагідних рецептів (супи, пюре, запечене, компоти й чаї). Малі порції кожні 2–3 год., тепла температура. Узгоджуйте з онкологом / дієтологом.",
 
     navFridge: "Холодильник",
     navRecipes: "Рецепти",
@@ -110,6 +118,14 @@ const I18N = {
     favEmpty: "У вас ще немає улюблених страв. Натисніть сердечко на рецепті, щоб зберегти його тут.",
     likeAdd: "В улюблені",
     likeRemove: "Прибрати з улюблених",
+    difficultyPrefix: "Легкість приготування:",
+    diff5: "Дуже легко",
+    diff4: "Легко",
+    diff3: "Середньо",
+    diff2: "Потребує уваги",
+    diff1: "Складніше",
+    infoBtnTitle: "Чому треба бути обережним?",
+    infoClose: "Зрозуміло",
 
     fridgeTitle: "Що зараз є в холодильнику?",
     fridgeDesc: "Позначте продукти, які є вдома. Покажемо, що можна приготувати або що докупити.",
