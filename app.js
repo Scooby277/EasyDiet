@@ -261,7 +261,7 @@ function analyzeRecipe(recipe) {
     if (status === "banned") banned.push(ing);
     if (status === "rare") rare.push(ing);
 
-    if (state.fridge.has(ing.id)) {
+    if (ing.id === "woda" || state.fridge.has(ing.id)) {
       have.push(ing);
     } else {
       missing.push(ing);
@@ -275,6 +275,21 @@ function analyzeRecipe(recipe) {
     rare,
     isBanned: banned.length > 0
   };
+}
+
+function diffLabel(n) {
+  const v = Math.max(1, Math.min(5, Number(n) || 4));
+  return t(`diff${v}`);
+}
+
+function openInfoModal(title, text) {
+  $("#info-modal-title").textContent = title;
+  $("#info-modal-text").textContent = text;
+  $("#info-modal").classList.remove("hidden");
+}
+
+function closeInfoModal() {
+  $("#info-modal").classList.add("hidden");
 }
 
 function starsText(n) {
@@ -344,6 +359,8 @@ function renderIngredientGroups() {
   const createChip = (item) => {
     const status = getIngredientStatus(item.id);
     const isSelected = state.fridge.has(item.id);
+    const cautionText = state.lang === "uk" ? (item.cautionUk || item.caution) : item.caution;
+
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = `ing-chip${isSelected ? " selected" : ""}${status === "banned" ? " is-banned" : ""}${status === "rare" ? " is-rare" : ""}`;
@@ -360,14 +377,34 @@ function renderIngredientGroups() {
       renderRecipes();
       renderMenu();
     });
+
+    if (cautionText || status === "rare" || status === "banned") {
+      const wrap = document.createElement("span");
+      wrap.className = "ing-chip-wrap";
+      wrap.appendChild(btn);
+      const infoBtn = document.createElement("button");
+      infoBtn.type = "button";
+      infoBtn.className = `ing-info-btn${status === "banned" ? " is-banned" : ""}`;
+      infoBtn.title = t("infoBtnTitle");
+      infoBtn.textContent = "!";
+      infoBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const fallback = status === "banned"
+          ? t("legendBanned")
+          : t("legendRare");
+        openInfoModal(`${emoji} ${ingLabel(item)}`, cautionText || fallback);
+      });
+      wrap.appendChild(infoBtn);
+      return wrap;
+    }
     return btn;
   };
 
   container.innerHTML = "";
 
-  // Show "Most frequently used" FIRST when not searching
+  // Show "Most frequently used" FIRST when not searching (skip water since everyone has it)
   if (!q) {
-    const popular = merged.filter((i) => i.popular);
+    const popular = merged.filter((i) => i.popular && !i.alwaysAvailable && i.id !== "woda");
     if (popular.length > 0) {
       const pBox = document.createElement("div");
       pBox.className = "ing-group popular-group";
@@ -385,6 +422,7 @@ function renderIngredientGroups() {
 
   const groups = {};
   for (const ing of merged) {
+    if (ing.alwaysAvailable || ing.id === "woda") continue; // everyone has water at home
     const label = ingLabel(ing);
     if (q && !label.toLowerCase().includes(q) && !ing.name.toLowerCase().includes(q)) continue;
     if (!q && ing.popular) continue; // already shown at the top
@@ -471,7 +509,10 @@ function buildRecipeCard(recipe, match) {
       <p class="card-desc">${rDesc}</p>
       <div class="card-meta">
         <span>⏱ ${recipe.cookingTimeMinutes} min</span>
-        <span class="stars">${starsText(recipe.difficulty)}</span>
+        <div class="diff-wrap">
+          <span class="stars">${starsText(recipe.difficulty)}</span>
+          <span class="diff-caption">${t("difficultyPrefix")} ${diffLabel(recipe.difficulty)}</span>
+        </div>
       </div>
     </div>
   `;
@@ -630,7 +671,7 @@ function renderRecipeModalContent() {
   const emojiFallback = r.category === "slodkie" ? "🍯" : "🥣";
 
   const ingRows = r.ingredients.map((ing) => {
-    const hasIt = state.fridge.has(ing.id);
+    const hasIt = ing.id === "woda" || state.fridge.has(ing.id);
     const status = getIngredientStatus(ing.id);
     const amount = Math.round(ing.grams * mult * 10) / 10;
     const unit = ing.unit || "g";
@@ -676,6 +717,7 @@ function renderRecipeModalContent() {
         <div class="meta-tile">
           <span class="meta-tile-label">${t("detailDifficulty")}</span>
           <span class="meta-tile-value stars">${starsText(r.difficulty)}</span>
+          <span class="diff-caption" style="display:block; margin-top:2px;">${diffLabel(r.difficulty)}</span>
         </div>
         <div class="meta-tile">
           <span class="meta-tile-label">${t("detailTexture")}</span>
@@ -848,8 +890,10 @@ function bindEvents() {
 
   $("#modal-close").addEventListener("click", closeRecipeModal);
   $("#modal-backdrop").addEventListener("click", closeRecipeModal);
+  $("#info-close").addEventListener("click", closeInfoModal);
+  $("#info-backdrop").addEventListener("click", closeInfoModal);
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeRecipeModal();
+    if (e.key === "Escape") { closeRecipeModal(); closeInfoModal(); }
   });
 
   // Add Recipe Form
