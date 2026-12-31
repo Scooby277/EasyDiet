@@ -1,7 +1,7 @@
 const I18N = {
   pl: {
-    brandSubtitle: "Delikatna dieta papkowata (C16 / C78.6)",
-    noticeBanner: "<strong>Dieta C16 / C78.6 (NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 100 delikatnych przepisów (zupy, purée, pieczone, kompoty i herbaty). Małe porcje co 2–3 godz., temperatura letnia. Zawsze konsultuj z onkologiem / dietetykiem.",
+    brandSubtitle: "Delikatna kuchnia na co dzień",
+    noticeBanner: "<strong>EasyDiet:</strong> 100 delikatnych przepisów (zupy, purée, pieczone, kompoty i herbaty). Najlepiej jeść małe porcje co 2–3 godz., w przyjemnie ciepłej temperaturze.",
 
     navFridge: "Lodówka",
     navRecipes: "Przepisy",
@@ -105,8 +105,8 @@ const I18N = {
   },
 
   uk: {
-    brandSubtitle: "Ніжна протерта дієта (C16 / C78.6)",
-    noticeBanner: "<strong>Дієта C16 / C78.6 (NCEŻ, Zwrotnik Raka, NCI, MSKCC):</strong> 100 лагідних рецептів (супи, пюре, запечене, компоти й чаї). Малі порції кожні 2–3 год., тепла температура. Узгоджуйте з онкологом / дієтологом.",
+    brandSubtitle: "Ніжна кухня на кожен день",
+    noticeBanner: "<strong>EasyDiet:</strong> 100 лагідних рецептів (супи, пюре, запечене, компоти й чаї). Найкраще їсти невеликі порції кожні 2–3 год., приємно теплими.",
 
     navFridge: "Холодильник",
     navRecipes: "Рецепти",
