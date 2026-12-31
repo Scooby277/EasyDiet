@@ -1,5 +1,5 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "updatedAt": "2026-12-31T18:01:00Z",
   "diagnosisContext": "Delikatna, miękka kuchnia na co dzień — 100 przepisów (50 słonych + 50 słodkich i napojów).",
   "defaultRestrictions": {
@@ -901,7 +901,9 @@
       "steps": [
         "Piekarnik: nagrzej do 180°C.",
         "Umyj buraka (nie obieraj), zawiń szczelnie w folię aluminiową i piecz 45 min do miękkości.",
-        "Ostudź 5 min, obierz skórkę i zblenduj lub rozgnieć widelcem."
+        "Ostudź 5 min, obierz skórkę i zblenduj lub rozgnieć widelcem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łatwy, pojedynczy posiłek; można dodać ½ łyżeczki oliwy przed podaniem.",
       "dietNoteUk": "Проста страва; можна додати ½ ч.л. оливкової олії перед подачею."
@@ -936,9 +938,12 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Piekarnik: nagrzej do 190°C.",
         "Ziemniaka umyj, nakłuj widelcem, zawiń w folię i piecz 40 min.",
-        "Przekrój, wyjmij sam miękki środek (bez skórki), dodaj 6 g masła i rozgnieć."
+        "Przekrój, wyjmij sam miękki środek (bez skórki), dodaj 6 g masła i rozgnieć.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Skórki nie jedz — sam miękki miąższ jest bardzo łagodny.",
       "dietNoteUk": "Шкірку не їсти — лише м'яку середину."
@@ -973,9 +978,13 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Piekarnik: nagrzej do 180°C.",
         "Zawiń umytego batata w papier/folię i piecz 35 min do miękkości.",
-        "Wyjmij łyżką sam miąższ (bez skórki), skrop 5 g oliwy i rozgnieć."
+        "Wyjmij łyżką sam miąższ (bez skórki), skrop 5 g oliwy i rozgnieć.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bogaty w łagodne węglowodany i beta-karoten.",
       "dietNoteUk": "Багатий на легку енергію та бета-каротин."
@@ -1010,9 +1019,13 @@
         }
       ],
       "steps": [
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Piekarnik: nagrzej do 180°C. Blachę wyłóż papierem.",
         "Pokrój obrany miąższ dyni w kostkę 3 cm, piecz 30 min do miękkości.",
-        "Przełóż do miski, dodaj 5 g oliwy i zblenduj na gładki mus."
+        "Przełóż do miski, dodaj 5 g oliwy i zblenduj na gładki mus.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Podaj ciepłe, ale nie gorące.",
       "dietNoteUk": "Подавати теплим, не гарячим."
@@ -1053,9 +1066,12 @@
         }
       ],
       "steps": [
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "W garnku zagotuj 200 ml wody.",
         "Obierz marchew, pokrój w plastry, wrzuć i gotuj pod przykryciem 18 min.",
-        "Odlej wodę (zostaw 3 łyżki), dodaj 6 g masła i zblenduj."
+        "Odlej wodę (zostaw 3 łyżki), dodaj 6 g masła i zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bardzo prosty i łagodny posiłek na każdą porę.",
       "dietNoteUk": "Дуже проста й лагідна страва."
@@ -1102,9 +1118,14 @@
         }
       ],
       "steps": [
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Obierz warzywa, pokrój w kostkę 2 cm.",
         "W garnku zalej 240 ml wody, gotuj 18 min pod przykryciem (mały ogień).",
-        "Zdejmij z ognia, dodaj 5 g oliwy i dokładnie zblenduj."
+        "Zdejmij z ognia, dodaj 5 g oliwy i dokładnie zblenduj.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Oliwa po ugotowaniu dodaje wartości odżywczych.",
       "dietNoteUk": "Оливкова олія після варіння додає калорій."
@@ -1151,9 +1172,13 @@
         }
       ],
       "steps": [
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Pokrój dynię i obraną marchew w kostkę.",
         "Gotuj w garnku w 250 ml wody przez 20 min pod przykryciem.",
-        "Dodaj 6 g masła i zblenduj na jednolity krem."
+        "Dodaj 6 g masła i zblenduj na jednolity krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Idealny na obiad w małej miseczce.",
       "dietNoteUk": "Ідеальний на обід у невеликій мисочці."
@@ -1200,9 +1225,14 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "W garnku zalej pokrojoną dynię i ziemniaka 240 ml wody.",
         "Gotuj 18 min pod przykryciem na małym ogniu.",
-        "Dodaj oliwę i zblenduj na aksamitny krem."
+        "Dodaj oliwę i zblenduj na aksamitny krem.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez pestek i smażenia.",
       "dietNoteUk": "Без насіння та смаження."
@@ -1249,9 +1279,13 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Umyj cukinię, obierz dokładnie ze skórki, przekrój wzdłuż i łyżeczką wydrąż środek z pestkami. Miąższ pokrój w kostkę.",
         "Obierz cukinię, usuń pestki i obierz ziemniaka.",
         "Gotuj w garnku w 220 ml wody przez 12 min.",
-        "Dodaj 5 g masła i zblenduj do gładkości."
+        "Dodaj 5 g masła i zblenduj do gładkości.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Jedno z najłagodniejszych warzyw na żołądek.",
       "dietNoteUk": "Один із найлагідніших овочів."
@@ -1298,9 +1332,14 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Umyj cukinię, obierz dokładnie ze skórki, przekrój wzdłuż i łyżeczką wydrąż środek z pestkami. Miąższ pokrój w kostkę.",
         "Wsyp ryż do garnka z 260 ml wody i gotuj 8 min.",
         "Dorzuć pokrojoną cukinię bez pestek i gotuj jeszcze 10 min.",
-        "Dodaj oliwę i zblenduj."
+        "Dodaj oliwę i zblenduj.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Dobre na delikatną kolację.",
       "dietNoteUk": "Добре на легку вечерю."
@@ -1347,9 +1386,13 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Szpinak baby dokładnie opłucz w misce z zimną wodą, odcedź na sitku i usuń ewentualne twardsze ogonki.",
         "Gotuj pokrojonego ziemniaka w garnku (220 ml wody) przez 12 min.",
         "Dorzuć szpinak na ostatnie 2 minuty gotowania.",
-        "Dodaj 5 g masła i dokładnie zmiksuj."
+        "Dodaj 5 g masła i dokładnie zmiksuj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Krótkie gotowanie zachowuje kolor i smak.",
       "dietNoteUk": "Коротке варіння зберігає колір і смак."
@@ -1396,9 +1439,14 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Szpinak baby dokładnie opłucz w misce z zimną wodą, odcedź na sitku i usuń ewentualne twardsze ogonki.",
         "Gotuj ryż w 260 ml wody przez 16 min.",
         "Wrzuć szpinak i gotuj jeszcze 2 min.",
-        "Dodaj oliwę i zblenduj na gładko."
+        "Dodaj oliwę i zblenduj na gładko.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez czosnku, śmietany i ostrego pieprzu.",
       "dietNoteUk": "Без часнику, вершків і перцю."
@@ -1445,9 +1493,14 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Upewnij się, że burak jest już miękki (ugotowany lub upieczony) i dokładnie obrany ze skórki; pokrój w kostkę.",
         "W garnku gotuj ziemniaka w 230 ml wody przez 14 min.",
         "Dodaj pokrojonego gotowanego buraka, gotuj jeszcze 3 min.",
-        "Dodaj oliwę i dokładnie zblenduj."
+        "Dodaj oliwę i dokładnie zblenduj.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez octu i chrzanu.",
       "dietNoteUk": "Без оцту та хрону."
@@ -1488,9 +1541,13 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Upewnij się, że burak jest już miękki (ugotowany lub upieczony) i dokładnie obrany ze skórki; pokrój w kostkę.",
         "Gotuj ryż w 250 ml wody przez 15 min.",
         "Dodaj pokrojonego gotowanego buraka, gotuj 2 min.",
-        "Zblenduj na gładko."
+        "Zblenduj na gładko.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Przyjemny, lekko słodki smak.",
       "dietNoteUk": "Приємний трохи солодкий смак."
@@ -1537,9 +1594,14 @@
         }
       ],
       "steps": [
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Obierz warzywa i pokrój w kostkę.",
         "Gotuj w garnku w 250 ml wody przez 18 min.",
-        "Dodaj oliwę i zmiksuj blenderem."
+        "Dodaj oliwę i zmiksuj blenderem.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez przypraw i śmietany.",
       "dietNoteUk": "Без спецій та вершків."
@@ -1586,9 +1648,12 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Obierz seler i ziemniaka, pokrój w drobną kostkę.",
         "Gotuj w garnku (230 ml wody) przez 19 min.",
-        "Dodaj 5 g masła i zblenduj."
+        "Dodaj 5 g masła i zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bardzo łagodna alternatywa dla rosołu.",
       "dietNoteUk": "Ніжна альтернатива бульйону."
@@ -1635,9 +1700,15 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Pokrój kurczaka i marchew w drobną kostkę.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "W garnku zalej wszystko (z ryżem) 300 ml wody i gotuj 22 min na małym ogniu.",
-        "Zblenduj bardzo dokładnie na krem."
+        "Zblenduj bardzo dokładnie na krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Dobre źródło łatwego białka.",
       "dietNoteUk": "Гарне джерело легкого білка."
@@ -1684,9 +1755,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Gotuj pokrojonego kurczaka i marchew w 280 ml wody przez 16 min.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Dorzuć makaron nitki i gotuj 6 min do dużej miękkości.",
-        "Zblenduj na gładko lub rozgnieć."
+        "Zblenduj na gładko lub rozgnieć.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez kostek rosołowych i nadmiaru soli.",
       "dietNoteUk": "Без бульйонних кубиків і зайвої солі."
@@ -1733,9 +1809,15 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Pokrój kurczaka, dynię i ziemniaka w kostkę 2 cm.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Gotuj w garnku w 260 ml wody przez 20 min.",
-        "Zblenduj na aksamitny krem."
+        "Zblenduj na aksamitny krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Pożywny obiad o małej objętości.",
       "dietNoteUk": "Поживний обід у маленькій порції."
@@ -1782,9 +1864,15 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Umyj cukinię, obierz dokładnie ze skórki, przekrój wzdłuż i łyżeczką wydrąż środek z pestkami. Miąższ pokrój w kostkę.",
         "Pokrój kurczaka, obraną cukinię bez pestek i ziemniaka.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Gotuj 18 min w 260 ml wody.",
-        "Zblenduj na gładki krem."
+        "Zblenduj na gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Nie obciąża żołądka.",
       "dietNoteUk": "Не навантажує шлунок."
@@ -1831,9 +1919,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj pokrojonego kurczaka i ziemniaki w 250 ml wody przez 18 min.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Odlej większość wody (zostaw 4 łyżki), dodaj 6 g masła.",
-        "Dokładnie zmiksuj na gładkie purée."
+        "Dokładnie zmiksuj na gładkie purée.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Zero gryzienia, maksimum białka.",
       "dietNoteUk": "Не треба жувати, багато білка."
@@ -1880,9 +1973,15 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Na parowarze lub sicie nad garnkiem gotuj kurczaka i batata 20 min.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Przełóż do miski, dodaj 5 g oliwy i 3 łyżki ciepłej wody.",
-        "Zblenduj na gładką masę."
+        "Zblenduj na gładką masę.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Gotowanie na parze zachowuje delikatny smak.",
       "dietNoteUk": "Приготування на парі зберігає ніжність."
@@ -1929,9 +2028,15 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
+        "Szpinak baby dokładnie opłucz w misce z zimną wodą, odcedź na sitku i usuń ewentualne twardsze ogonki.",
         "Gotuj kurczaka i ziemniaka w 260 ml wody przez 18 min.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Dorzuć szpinak na ostatnie 2 min.",
-        "Zblenduj dokładnie na gładki krem."
+        "Zblenduj dokładnie na gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez czosnku i cebuli.",
       "dietNoteUk": "Без часнику та цибулі."
@@ -1978,9 +2083,15 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Pokrój indyka i marchew.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Gotuj z ryżem w 300 ml wody przez 22 min na małym ogniu.",
-        "Zblenduj na aksamitny krem."
+        "Zblenduj na aksamitny krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Indyk jest wyjątkowo łagodnym białkiem.",
       "dietNoteUk": "Індичка — дуже лагідний білок."
@@ -2027,8 +2138,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj pokrojonego indyka, marchew i ziemniaka w 250 ml wody przez 20 min.",
-        "Zblenduj z kilkoma łyżkami wywaru."
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
+        "Zblenduj z kilkoma łyżkami wywaru.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Naturalnie lekko słodkawy smak.",
       "dietNoteUk": "Природно трохи солодкий смак."
@@ -2075,9 +2192,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Umyj cukinię, obierz dokładnie ze skórki, przekrój wzdłuż i łyżeczką wydrąż środek z pestkami. Miąższ pokrój w kostkę.",
         "Gotuj indyka i cukinię w 240 ml wody przez 16 min.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Wsyp kuskus, wyłącz ogień i przykryj na 4 min.",
-        "Zblenduj na gładkie purée."
+        "Zblenduj na gładkie purée.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Kuskus bardzo szybko mięknie.",
       "dietNoteUk": "Кускус дуже швидко стає м'яким."
@@ -2124,9 +2246,15 @@
         }
       ],
       "steps": [
+        "Wsyp kaszę jaglaną na gęste sitko, przelej najpierw zimną wodą, a potem dokładnie wrzątkiem — usunie to ewentualną goryczkę.",
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Przepłucz kaszę gorącą wodą.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Gotuj indyka, dynię i kaszę w 260 ml wody przez 20 min.",
-        "Zblenduj dokładnie na gładko."
+        "Zblenduj dokładnie na gładko.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łagodne i bezglutenowe.",
       "dietNoteUk": "Лагідне й безглютенове."
@@ -2173,9 +2301,15 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Pokrój cielęcinę i warzywa na małe kawałki.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Gotuj pod przykryciem przez 27 min na małym ogniu.",
-        "Zblenduj na bardzo gładki krem."
+        "Zblenduj na bardzo gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Delikatne, chude mięso.",
       "dietNoteUk": "Рекомендоване нежирне м'ясо."
@@ -2216,9 +2350,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Gotuj drobną cielęcinę 15 min w 280 ml wody.",
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
         "Dodaj pokrojoną dynię i gotuj jeszcze 14 min.",
-        "Zblenduj na gładko."
+        "Zblenduj na gładko.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Lekkie, bez smażenia.",
       "dietNoteUk": "Легке, без смаження."
@@ -2265,8 +2404,14 @@
         }
       ],
       "steps": [
+        "Umyj mięso w zimnej wodzie, odetnij widoczne błony lub tłuste kawałki i pokrój w małą kostkę (ok. 1,5–2 cm), żeby równo i szybko zmiękło.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj pokrojonego królika i warzywa w 270 ml wody przez 26 min.",
-        "Zblenduj dokładnie z częścią wywaru."
+        "Podczas gotowania mięsa zdejmij łyżką białą pianę (szumowiny), która zbierze się na powierzchni wody.",
+        "Zblenduj dokładnie z częścią wywaru.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Świetne dla wrażliwego żołądka.",
       "dietNoteUk": "Чудово для чутливого шлунка."
@@ -2313,9 +2458,14 @@
         }
       ],
       "steps": [
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Sprawdź ości. Gotuj ziemniaki i marchew 12 min w 260 ml wody.",
         "Dorzuć dorsza i gotuj jeszcze 6 min.",
-        "Zblenduj na gładką zupkę."
+        "Zblenduj na gładką zupkę.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Biała ryba jest bardzo lekkostrawna.",
       "dietNoteUk": "Біла риба дуже легко перетравлюється."
@@ -2362,9 +2512,13 @@
         }
       ],
       "steps": [
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj ziemniaki 12 min, dorzuć dorsza na 6 min.",
         "Odlej wodę (zostaw 4 łyżki), dodaj 6 g masła.",
-        "Zblenduj na kremowe purée."
+        "Zblenduj na kremowe purée.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Nie smaż i nie panieruj ryby.",
       "dietNoteUk": "Не смажити та не панірувати."
@@ -2411,8 +2565,13 @@
         }
       ],
       "steps": [
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Odetnij twardą skórkę dyni, usuń wszystkie pestki i włókna ze środka, a sam miękki miąższ pokrój w kostkę ok. 2–3 cm.",
         "Gotuj dynię na parze 14 min, dodaj mintaja na 6 min.",
-        "Zblenduj z 5 g oliwy i 3 łyżkami ciepłej wody."
+        "Zblenduj z 5 g oliwy i 3 łyżkami ciepłej wody.",
+        "Oliwę lub olej dodawaj zawsze NA KOŃCU, już po zdjęciu garnka z ognia — nie gotuj ich i nie smaż.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Delikatne białko i lekkie tłuszcze.",
       "dietNoteUk": "Ніжний білок і легкі жири."
@@ -2459,9 +2618,14 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Gotuj ryż i marchew 15 min w 270 ml wody.",
         "Dodaj mintaja na 6 min.",
-        "Zblenduj na gładki krem."
+        "Zblenduj na gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Sprawdź filet pod kątem ości.",
       "dietNoteUk": "Перевірте філе на кістки."
@@ -2508,9 +2672,13 @@
         }
       ],
       "steps": [
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Gotuj marchew 10 min, dodaj rybę na 6 min.",
         "Wsyp kuskus, przykryj na 3 min poza ogniem.",
-        "Zblenduj dokładnie."
+        "Zblenduj dokładnie.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Chudy, delikatny smak.",
       "dietNoteUk": "Пісний ніжний смак."
@@ -2551,9 +2719,13 @@
         }
       ],
       "steps": [
+        "Opłucz filet z ryby w zimnej wodzie, osusz ręcznikiem papierowym i dokładnie przesuń palcami po mięsie, aby sprawdzić i usunąć ewentualne ości. Pokrój w mniejsze kawałki.",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj ziemniaki 12 min w 240 ml wody.",
         "Dorzuć łososia na 6 min.",
-        "Zblenduj na wilgotne purée."
+        "Zblenduj na wilgotne purée.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Tylko w małej porcji — łosoś jest tłustszy od dorsza.",
       "dietNoteUk": "Лише малою порцією — лосось жирніший."
@@ -2588,9 +2760,12 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
         "Włóż jajko do delikatnie wrzącej wody na dokładnie 4 minuty i 30 sekund.",
         "Przelej 5 sekund zimną wodą, obierz.",
-        "Zjedz ciepłe łyżeczką (bez pieprzu i nadmiaru soli)."
+        "Zjedz ciepłe łyżeczką (bez pieprzu i nadmiaru soli).",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Dobre źródło białka bez smażenia.",
       "dietNoteUk": "Гарне джерело білка без смаження."
@@ -2631,9 +2806,13 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Ugotuj ziemniaki 14 min i rozgnieć na purée.",
         "W osobnym garnku w delikatnie pyrkozącej wodzie (nie wrzątku) wbij jajko na 3 min.",
-        "Wyjmij łyżką cedzakową i połóż na ciepłym purée."
+        "Wyjmij łyżką cedzakową i połóż na ciepłym purée.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez octu i bez smażenia na patelni.",
       "dietNoteUk": "Без оцту й без смаження."
@@ -2668,9 +2847,12 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
         "W małej miseczce roztrzep 2 jajka z łyżką wody.",
         "Postaw miseczkę nad garnkiem z lekko gotującą się wodą.",
-        "Mieszaj powoli 4 min, aż się miękko zetnie; zdejmij i dodaj 5 g masła."
+        "Mieszaj powoli 4 min, aż się miękko zetnie; zdejmij i dodaj 5 g masła.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Zero przypalonego tłuszczu.",
       "dietNoteUk": "Нуль підгорілого жиру."
@@ -2711,9 +2893,13 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj ziemniaka w wywarze przez 12 min.",
         "Wlej roztrzepane jajko, mieszaj 1 min.",
-        "Zblenduj na jednolity krem."
+        "Zblenduj na jednolity krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łatwe do przełknięcia.",
       "dietNoteUk": "Легко ковтати."
@@ -2754,9 +2940,12 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
         "Roztrzep białka z 2 łyżkami wody.",
         "Przelej do małego naczynia żaroodpornego, przykryj i gotuj na parze 7 min.",
-        "Dodaj odrobinę masła przed podaniem."
+        "Dodaj odrobinę masła przed podaniem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Ultralekka porcja białka.",
       "dietNoteUk": "Ультралегкий білок."
@@ -2791,9 +2980,12 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
         "Wsyp ryż do garnka z 280 ml wody.",
         "Gotuj na bardzo małym ogniu 20 min pod przykryciem.",
-        "Zblenduj na gładki, ciepły kleik."
+        "Zblenduj na gładki, ciepły kleik.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Dobry również przy nudnościach.",
       "dietNoteUk": "Добре також при нудоті."
@@ -2834,8 +3026,12 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Marchewkę dokładnie umyj, cienko obierz obieraczką, odetnij oba końce i pokrój w cienkie plastry lub małą kostkę (1,5–2 cm).",
         "Gotuj ryż i pokrojoną marchew w wywarze 20 min.",
-        "Zblenduj na gładki kleik."
+        "Zblenduj na gładki kleik.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Uspokaja podrażniony żołądek.",
       "dietNoteUk": "Заспокоює шлунок."
@@ -2876,9 +3072,12 @@
         }
       ],
       "steps": [
+        "Odmierz kaszę na suchą łyżkę lub do miseczki, aby wygodnie wsypywać ją cienkim strumieniem do gorącego płynu (nie zrobią się grudki).",
         "Zagotuj 200 ml wody i wsyp cienko kaszkę.",
         "Gotuj 12 min ciągle mieszając na małym ogniu.",
-        "Wmieszaj 6 g masła i podaj ciepłe."
+        "Wmieszaj 6 g masła i podaj ciepłe.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bardzo gładka, bez grudek.",
       "dietNoteUk": "Дуже гладка, без грудочок."
@@ -2919,9 +3118,12 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Obierz ziemniaki, pokrój w kostkę.",
         "Gotuj w garnku (240 ml wody) przez 15 min.",
-        "Odlej wodę (zostaw 3–4 łyżki), dodaj masło i zmiksuj."
+        "Odlej wodę (zostaw 3–4 łyżki), dodaj masło i zmiksuj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Nie używaj dużej ilości soli.",
       "dietNoteUk": "Без зайвої солі."
@@ -2962,9 +3164,12 @@
         }
       ],
       "steps": [
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Wydrąż dojrzałe awokado i przełóż do miski z twarogiem.",
         "Zblenduj na idealnie gładką pastę.",
-        "Podaj w temperaturze pokojowej."
+        "Podaj w temperaturze pokojowej.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Wygodna porcja zdrowych tłuszczów.",
       "dietNoteUk": "Корисні жири у маленькій порції."
@@ -2999,9 +3204,12 @@
         }
       ],
       "steps": [
+        "Wyjmij jajko 15 minut wcześniej z lodówki i opłucz skorupkę w ciepłej wodzie (nie pęknie podczas gotowania).",
         "Ugotuj jajko 6 min, obierz.",
         "Rozgnieć widelcem lub zblenduj z miękkim awokado.",
-        "Zjedz w temperaturze pokojowej."
+        "Zjedz w temperaturze pokojowej.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Świetna opcja na podniesienie kalorii.",
       "dietNoteUk": "Добре для підвищення калорійності."
@@ -3036,9 +3244,12 @@
         }
       ],
       "steps": [
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Przełóż serek wiejski do kielicha blendera.",
         "Zmiksuj 1 min na gładki krem z odrobiną koperku.",
-        "Wyjmij 15 min wcześniej z lodówki."
+        "Wyjmij 15 min wcześniej z lodówki.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "W wersji bez laktozy, jeśli nabiał szkodzi.",
       "dietNoteUk": "При потребі обирайте безлактозний."
@@ -3079,8 +3290,11 @@
         }
       ],
       "steps": [
+        "Obierz ziemniaki/batata/seler grubo ze skórki, usuń ewentualne ciemne miejsca („oczka”), opłucz w zimnej wodzie i pokrój w równą kostkę ok. 2 cm.",
         "Gotuj groszek i ziemniaka w 220 ml wody przez 14 min.",
-        "Zblenduj, a następnie przetrzyj przez sitko, by usunąć łupinki."
+        "Zblenduj, a następnie przetrzyj przez sitko, by usunąć łupinki.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Sprawdź tolerancję — jedz rzadziej, w małej ilości.",
       "dietNoteUk": "Стежте за переносимістю — їжте рідше."
@@ -3121,9 +3335,13 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Sparz pomidora, obierz skórkę i usuń pestki.",
         "Gotuj ryż z pomidorem w 230 ml wody przez 16 min.",
-        "Zblenduj na gładki krem."
+        "Zblenduj na gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Pomidor jest kwaśny — jedz rzadko i tylko jeśli dobrze tolerujesz.",
       "dietNoteUk": "Помідор кислий — їжте рідко й обережно."
@@ -3152,9 +3370,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Piekarnik: nagrzej do 180°C.",
         "Obierz jabłko ze skórki, wytnij gniazdo nasienne.",
-        "Piecz w małym naczyniu z 2 łyżkami wody przez 20 min do pełnej miękkości."
+        "Piecz w małym naczyniu z 2 łyżkami wody przez 20 min do pełnej miękkości.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Jedz ciepłe łyżeczką.",
       "dietNoteUk": "Їсти теплим ложечкою."
@@ -3183,8 +3404,11 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Piekarnik: 180°C. Obierz gruszkę, przekrój i wyjmij pestki.",
-        "Piecz z 2 łyżkami wody pod przykryciem przez 20 min."
+        "Piecz z 2 łyżkami wody pod przykryciem przez 20 min.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez dodanego cukru.",
       "dietNoteUk": "Без доданого цукру."
@@ -3219,9 +3443,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz jabłko i pokrój w drobną kostkę.",
         "Duś w garnuszku z 50 ml wody przez 10 min pod przykryciem.",
-        "Zblenduj na gładki mus."
+        "Zblenduj na gładki mus.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Znacznie delikatniejsze niż surowe jabłko.",
       "dietNoteUk": "Значно ніжніше за сире яблуко."
@@ -3256,9 +3483,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz gruszkę, usuń pestki.",
         "Duś w 50 ml wody przez 9 min.",
-        "Zblenduj na aksamitny mus."
+        "Zblenduj na aksamitny mus.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez skórek i pestek.",
       "dietNoteUk": "Без шкірки й насіння."
@@ -3299,9 +3529,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz owoce i pokrój w kostkę.",
         "Duś w garnuszku z 50 ml wody przez 10 min.",
-        "Zblenduj do gładkości."
+        "Zblenduj do gładkości.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Świetna słodka przekąska.",
       "dietNoteUk": "Чудовий солодкий перекус."
@@ -3336,9 +3569,12 @@
         }
       ],
       "steps": [
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Sparz brzoskwinię, zdejmij skórkę, usuń pestkę.",
         "Duś w 40 ml wody 8 min.",
-        "Zblenduj na gładki mus."
+        "Zblenduj na gładki mus.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Lekki i pachnący deser.",
       "dietNoteUk": "Легкий і запашний десерт."
@@ -3373,9 +3609,12 @@
         }
       ],
       "steps": [
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Obierz morele ze skórki i usuń pestki.",
         "Duś 8 min w 40 ml wody.",
-        "Zblenduj na jednolity mus."
+        "Zblenduj na jednolity mus.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Podaj w temperaturze pokojowej.",
       "dietNoteUk": "Подавати кімнатної температури."
@@ -3416,8 +3655,11 @@
         }
       ],
       "steps": [
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Obierz nektarynkę ze skórki, duś w 40 ml wody 7 min.",
-        "Dodaj banana i zblenduj razem."
+        "Dodaj banana i zblenduj razem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Naturalnie słodkie bez cukru.",
       "dietNoteUk": "Природно солодке без цукру."
@@ -3447,7 +3689,9 @@
       ],
       "steps": [
         "Obierz bardzo dojrzałego banana (z małymi plamkami na skórce).",
-        "Rozgnieć dokładnie widelcem w miseczce na gładką papkę."
+        "Rozgnieć dokładnie widelcem w miseczce na gładką papkę.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łagodny dla żołądka i szybki.",
       "dietNoteUk": "Лагідний для шлунка і швидкий."
@@ -3478,7 +3722,9 @@
       "steps": [
         "Piekarnik: nagrzej do 180°C.",
         "Przekrój obranego banana, włóż do naczynia żaroodpornego.",
-        "Piecz 10 min i rozgnieć na ciepło."
+        "Piecz 10 min i rozgnieć na ciepło.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Ciepły deser bez dodanego cukru.",
       "dietNoteUk": "Теплий десерт без цукру."
@@ -3519,8 +3765,11 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz jabłko, duś w 40 ml wody przez 9 min.",
-        "Dodaj banana i zblenduj razem."
+        "Dodaj banana i zblenduj razem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Ulubione klasyczne połączenie.",
       "dietNoteUk": "Класичне лагідне поєднання."
@@ -3550,7 +3799,9 @@
       ],
       "steps": [
         "Usuń skórkę i wszystkie pestki melona.",
-        "Zblenduj sam miękki miąższ na gładki mus (nie zimny)."
+        "Zblenduj sam miękki miąższ na gładki mus (nie zimny).",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Lekkie nawodnienie między posiłkami.",
       "dietNoteUk": "Легке зволоження між прийомами їжі."
@@ -3580,7 +3831,9 @@
       ],
       "steps": [
         "Dokładnie usuń wszystkie pestki.",
-        "Zblenduj i jedz w temperaturze pokojowej (nie prosto z lodówki)."
+        "Zblenduj i jedz w temperaturze pokojowej (nie prosto z lodówki).",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Nie łącz z dużym posiłkiem.",
       "dietNoteUk": "Не поєднувати з великим прийомом їжі."
@@ -3621,9 +3874,12 @@
         }
       ],
       "steps": [
+        "Odmierz drobne płatki owsiane. Jeśli chcesz, aby owsianka była jeszcze bardziej kremowa, zalej je ciepłą wodą na 10 minut przed gotowaniem.",
         "W garnuszku zagotuj 220 ml wody i wsyp płatki.",
         "Gotuj 9 min na małym ogniu, mieszając.",
-        "Dodaj banana i dokładnie zblenduj."
+        "Dodaj banana i dokładnie zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez laktozy, bardzo łagodna.",
       "dietNoteUk": "Без лактози, дуже ніжна."
@@ -3664,8 +3920,12 @@
         }
       ],
       "steps": [
+        "Odmierz drobne płatki owsiane. Jeśli chcesz, aby owsianka była jeszcze bardziej kremowa, zalej je ciepłą wodą na 10 minut przed gotowaniem.",
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Gotuj płatki i pokrojone jabłko w 220 ml wody przez 10 min.",
-        "Zblenduj na jednolity krem."
+        "Zblenduj na jednolity krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Ciepłe, spokojne śniadanie.",
       "dietNoteUk": "Теплий спокійний сніданок."
@@ -3706,8 +3966,12 @@
         }
       ],
       "steps": [
+        "Odmierz drobne płatki owsiane. Jeśli chcesz, aby owsianka była jeszcze bardziej kremowa, zalej je ciepłą wodą na 10 minut przed gotowaniem.",
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Podgrzej napój owsiany, wsyp płatki i pokrojoną gruszkę.",
-        "Gotuj 9 min, a następnie zblenduj."
+        "Gotuj 9 min, a następnie zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Delikatna alternatywa dla mleka krowiego.",
       "dietNoteUk": "Ніжна альтернатива молоку."
@@ -3748,9 +4012,13 @@
         }
       ],
       "steps": [
+        "Odmierz kaszę na suchą łyżkę lub do miseczki, aby wygodnie wsypywać ją cienkim strumieniem do gorącego płynu (nie zrobią się grudki).",
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Zagotuj 180 ml wody.",
         "Wsyp cienko kaszę manną, mieszaj 5 min.",
-        "Podaj z ciepłym musem z ugotowanego jabłka."
+        "Podaj z ciepłym musem z ugotowanego jabłka.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łatwa do jedzenia bez gryzienia.",
       "dietNoteUk": "Легко їсти без жування."
@@ -3791,9 +4059,12 @@
         }
       ],
       "steps": [
+        "Odmierz kaszę na suchą łyżkę lub do miseczki, aby wygodnie wsypywać ją cienkim strumieniem do gorącego płynu (nie zrobią się grudki).",
         "Podgrzej mleko bez laktozy w garnuszku.",
         "Wsyp kaszę manną, mieszaj 5 min do zgęstnienia.",
-        "Dodaj odrobinę wanilii."
+        "Dodaj odrobinę wanilii.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez laktozy — mniej wzdęć.",
       "dietNoteUk": "Без лактози — менше здуття."
@@ -3834,8 +4105,12 @@
         }
       ],
       "steps": [
+        "Odmierz kaszę na suchą łyżkę lub do miseczki, aby wygodnie wsypywać ją cienkim strumieniem do gorącego płynu (nie zrobią się grudki).",
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Ugotuj kaszę manną w 180 ml wody (5 min).",
-        "Zblenduj obraną brzoskwinię i połóż na ciepłej kaszce."
+        "Zblenduj obraną brzoskwinię i połóż na ciepłej kaszce.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Delikatny deser lub podwieczorek.",
       "dietNoteUk": "Ніжний десерт або полуденок."
@@ -3876,8 +4151,11 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
         "Gotuj ryż w 230 ml wody na małym ogniu 18 min.",
-        "Dodaj banana i dokładnie zblenduj."
+        "Dodaj banana i dokładnie zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Naturalnie słodki, bez cukru.",
       "dietNoteUk": "Природно солодкий, без цукру."
@@ -3918,9 +4196,13 @@
         }
       ],
       "steps": [
+        "Wsyp ryż na sitko i przepłucz dokładnie pod zimną bieżącą wodą (aż woda będzie przejrzysta). Następnie namocz w zimnej wodzie przez 15–20 minut i odcedź — szybciej i bardziej miękko się rozgotuje.",
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Gotuj ryż 12 min w 230 ml wody.",
         "Dodaj pokrojoną gruszkę i gotuj jeszcze 6 min.",
-        "Zblenduj na krem."
+        "Zblenduj na krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bardzo spokojny posiłek.",
       "dietNoteUk": "Дуже спокійна страва."
@@ -3961,8 +4243,11 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Gotuj płatki ryżowe z pokrojonym jabłkiem w 180 ml wody 7 min.",
-        "Zblenduj na gładki krem."
+        "Zblenduj na gładki krem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez glutenu i laktozy.",
       "dietNoteUk": "Без глютену та лактози."
@@ -4004,7 +4289,9 @@
       ],
       "steps": [
         "Gotuj płatki w 170 ml wody 5 min.",
-        "Dodaj banana i zblenduj na gładko."
+        "Dodaj banana i zblenduj na gładko.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bardzo proste i delikatne.",
       "dietNoteUk": "Дуже просте й ніжне."
@@ -4045,9 +4332,13 @@
         }
       ],
       "steps": [
+        "Wsyp kaszę jaglaną na gęste sitko, przelej najpierw zimną wodą, a potem dokładnie wrzątkiem — usunie to ewentualną goryczkę.",
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Przepłucz kaszę gorącą wodą.",
         "Gotuj 15 min w 210 ml wody.",
-        "Dodaj brzoskwinię i zblenduj."
+        "Dodaj brzoskwinię i zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Dobrze syci w małej miseczce.",
       "dietNoteUk": "Добре насичує в маленькій порції."
@@ -4088,9 +4379,12 @@
         }
       ],
       "steps": [
+        "Wsyp kaszę jaglaną na gęste sitko, przelej najpierw zimną wodą, a potem dokładnie wrzątkiem — usunie to ewentualną goryczkę.",
         "Przepłucz kaszę gorącą wodą.",
         "Gotuj 15 min w 210 ml wody.",
-        "Dodaj banana i zmiksuj blenderem."
+        "Dodaj banana i zmiksuj blenderem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Naturalnie bezglutenowe.",
       "dietNoteUk": "Природно безглютенове."
@@ -4131,8 +4425,12 @@
         }
       ],
       "steps": [
+        "Odmierz kaszę na suchą łyżkę lub do miseczki, aby wygodnie wsypywać ją cienkim strumieniem do gorącego płynu (nie zrobią się grudki).",
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Gotuj kaszkę w 190 ml wody przez 12 min mieszając.",
-        "Dodaj miękkie gotowane jabłko i zblenduj."
+        "Dodaj miękkie gotowane jabłko i zblenduj.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łagodna odmiana dla owsianki.",
       "dietNoteUk": "Лагідна альтернатива вівсянці."
@@ -4173,8 +4471,11 @@
         }
       ],
       "steps": [
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Zalej kuskus wrzącą wodą, przykryj na 5 min.",
-        "Duś obraną morelę 5 min i zblenduj wszystko razem."
+        "Duś obraną morelę 5 min i zblenduj wszystko razem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Gotowe w 10 minut.",
       "dietNoteUk": "Готово за 10 хвилин."
@@ -4211,7 +4512,9 @@
       "steps": [
         "Rozmieszaj proszek w 40 ml zimnego mleka.",
         "Zagotuj resztę mleka (160 ml), wlej rozrobiony budyń.",
-        "Mieszaj 1 min do zgęstnienia i lekko przestudź."
+        "Mieszaj 1 min do zgęstnienia i lekko przestudź.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Jedz letni, nie dodawaj dużo cukru.",
       "dietNoteUk": "Їсти теплим, без зайвого цукру."
@@ -4254,7 +4557,9 @@
       "steps": [
         "Rozmieszaj mąkę w 40 ml zimnej wody.",
         "Zagotuj sok z 70 ml wody.",
-        "Wlej mąkę, mieszaj 1 min, odstaw na 2 min."
+        "Wlej mąkę, mieszaj 1 min, odstaw na 2 min.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Bez pestek i nadmiaru cukru.",
       "dietNoteUk": "Без кісточок і зайвого цукру."
@@ -4295,9 +4600,12 @@
         }
       ],
       "steps": [
+        "Owoce delikatnie opłucz na sitku w chłodnej wodzie i przebierz, usuwając listki i szypułki.",
         "Gotuj jagody w 160 ml wody 7 min, przecedź przez gęste sitko.",
         "Wlej 9 g mąki rozmieszanej w 40 ml zimnej wody.",
-        "Zagotuj 1 min mieszając."
+        "Zagotuj 1 min mieszając.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Przecedzenie usuwa skórki i drobne pestki.",
       "dietNoteUk": "Проціджування прибирає шкірку й насіння."
@@ -4338,9 +4646,12 @@
         }
       ],
       "steps": [
+        "Owoce delikatnie opłucz na sitku w chłodnej wodzie i przebierz, usuwając listki i szypułki.",
         "Gotuj maliny w 160 ml wody 6 min.",
         "Przecedź przez bardzo gęste sitko (zero pestek!).",
-        "Dodaj mąkę ziemniaczaną w 40 ml wody i zagotuj 1 min."
+        "Dodaj mąkę ziemniaczaną w 40 ml wody i zagotuj 1 min.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Drobne pestki malin muszą być odcedzone.",
       "dietNoteUk": "Дрібні кісточки обов'язково відцідити."
@@ -4377,7 +4688,8 @@
       "steps": [
         "Wsyp 10 g mielonego siemienia do zimnej wody.",
         "Podgrzewaj powoli (bez mocnego wrzenia) 5 min mieszając.",
-        "Odstaw na 3 min, pij letnie."
+        "Odstaw na 3 min, pij letnie.",
+        "Przed piciem odstaw na 3–5 minut, aż lekko przestygnie (temp. ok. 40–45°C). Pij małymi łykami, zachowując 1–2 godziny odstępu od leków doustnych."
       ],
       "dietNote": "Zachowaj 1–2 godz. odstępu od leków doustnych.",
       "dietNoteUk": "Інтервал 1–2 год від ліків."
@@ -4418,9 +4730,12 @@
         }
       ],
       "steps": [
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Przełóż składniki do blendera.",
         "Zmiksuj na puszysty krem.",
-        "Podaj w temperaturze pokojowej."
+        "Podaj w temperaturze pokojowej.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Ważne białko na słodko.",
       "dietNoteUk": "Важливий білок на солодко."
@@ -4455,8 +4770,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Wyjmij serek 15 min wcześniej z lodówki.",
-        "Połącz z ciepłym lub pokojowym musem z gotowanego jabłka."
+        "Połącz z ciepłym lub pokojowym musem z gotowanego jabłka.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Łatwe do zjedzenia w 3 minuty.",
       "dietNoteUk": "Легко з'їсти за 3 хвилини."
@@ -4491,7 +4810,10 @@
         }
       ],
       "steps": [
-        "Zblenduj jogurt (nie zimny) z dojrzałym bananem."
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
+        "Zblenduj jogurt (nie zimny) z dojrzałym bananem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Świetna gęsta przekąska białkowa.",
       "dietNoteUk": "Чудовий густий білковий перекус."
@@ -4532,8 +4854,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Duś obraną gruszkę w 30 ml wody 8 min, zblenduj.",
-        "Ostudź do temp. pokojowej i wymieszaj z jogurtem."
+        "Ostudź do temp. pokojowej i wymieszaj z jogurtem.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Prosty deser na popołudnie.",
       "dietNoteUk": "Простий десерт на полуденок."
@@ -4568,8 +4894,11 @@
         }
       ],
       "steps": [
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
         "Zblenduj kefir (wyjęty wcześniej z lodówki) z bananem.",
-        "Pij małymi łykami."
+        "Pij małymi łykami.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Fermentowany nabiał często jest łatwiejszy niż mleko.",
       "dietNoteUk": "Кефір часто легший за молоко."
@@ -4604,7 +4933,10 @@
         }
       ],
       "steps": [
-        "Zblenduj miąższ melona (bez pestek) z kefirem w temp. pokojowej."
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
+        "Zblenduj miąższ melona (bez pestek) z kefirem w temp. pokojowej.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Pij między posiłkami.",
       "dietNoteUk": "Пити між їжею."
@@ -4639,7 +4971,11 @@
         }
       ],
       "steps": [
-        "Zblenduj obraną miękką brzoskwinię z maślanką w temp. pokojowej."
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
+        "Wyjmij nabiał z lodówki ok. 15–20 minut wcześniej, aby nie był zimny prosto z lodówki.",
+        "Zblenduj obraną miękką brzoskwinię z maślanką w temp. pokojowej.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Delikatna dla żołądka.",
       "dietNoteUk": "Делікатна для шлунка."
@@ -4681,7 +5017,9 @@
       ],
       "steps": [
         "Zaparz rumianek w 160 ml wody (5 min), przecedź.",
-        "Włóż sucharki do ciepłego naparu i poczekaj 2–3 min, aż całkowicie zmiękną."
+        "Włóż sucharki do ciepłego naparu i poczekaj 2–3 min, aż całkowicie zmiękną.",
+        "Przed podaniem odstaw na 3–5 minut i sprawdź temperaturę — potrawa powinna być przyjemnie ciepła (letnia, nie gorąca).",
+        "Jeśli konsystencja wydaje się za gęsta, dolej 1–2 łyżki ciepłej przegotowanej wody i krótko wymieszaj."
       ],
       "dietNote": "Nigdy nie jedz twardych sucharków na sucho.",
       "dietNoteUk": "Не їсти твердих сухарів сухими."
@@ -4716,9 +5054,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz jabłko, usuń gniazdo nasienne, pokrój.",
         "Gotuj w garnku w 250 ml wody przez 12 min na małym ogniu.",
-        "Przecedź, pij letni 30 min przed lub po posiłku."
+        "Przecedź, pij letni 30 min przed lub po posiłku.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Miękkie kawałki jabłka można zjeść osobno jako mus.",
       "dietNoteUk": "Варене яблуко можна з'їсти як пюре."
@@ -4753,9 +5094,12 @@
         }
       ],
       "steps": [
+        "Umyj owoc, obierz dokładnie ze skórki, przekrój na ćwiartki i wytnij całe gniazdo nasienne razem z pestkami.",
         "Obierz gruszkę, usuń pestki, pokrój.",
         "Gotuj 12 min w 250 ml wody.",
-        "Odcedź i pij letni."
+        "Odcedź i pij letni.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Bez goździków, cytryny i nadmiaru cukru.",
       "dietNoteUk": "Без спецій, лимона і зайвого цукру."
@@ -4790,9 +5134,12 @@
         }
       ],
       "steps": [
+        "Suszone jabłka dokładnie opłucz na sitku pod ciepłą wodą, żeby zmyć pył, i namocz w czystej wodzie przez 15 minut przed gotowaniem.",
         "Przepłucz susz ciepłą wodą.",
         "Gotuj na małym ogniu 18 min w 280 ml wody.",
-        "Przecedź i pij letni."
+        "Przecedź i pij letni.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Bez śliwek wędzonych i bez kwaśnych owoców.",
       "dietNoteUk": "Без копченого чорносливу."
@@ -4827,9 +5174,12 @@
         }
       ],
       "steps": [
+        "Natnij skórkę na krzyż, zalej owoc wrzątkiem na 1 minutę, przelej zimną wodą i łatwo zdejmij skórkę. Usuń pestkę/twardą szypułkę.",
         "Obierz morele, usuń pestki.",
         "Gotuj 10 min w 250 ml wody.",
-        "Przecedź, pij letni."
+        "Przecedź, pij letni.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Pij małymi łykami między posiłkami.",
       "dietNoteUk": "Пити маленькими ковтками."
@@ -4866,7 +5216,9 @@
       "steps": [
         "Zalej susz lekko przestudzoną wodą (85°C).",
         "Parz pod przykryciem 6 min, przecedź.",
-        "Pij letnią 30 min przed lub po posiłku."
+        "Pij letnią 30 min przed lub po posiłku.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Najlepiej nie pić gorących napojów.",
       "dietNoteUk": "Не пити гарячим."
@@ -4903,7 +5255,9 @@
       "steps": [
         "Zalej melisę wodą o temp. ok. 85–90°C.",
         "Parz pod przykryciem 6 min, wyjmij torebkę.",
-        "Pij ciepłą (letnią) po południu lub wieczorem."
+        "Pij ciepłą (letnią) po południu lub wieczorem.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Bez cytryny i bez dużych ilości cukru.",
       "dietNoteUk": "Без лимона і цукру."
@@ -4940,7 +5294,9 @@
       "steps": [
         "Zalej torebkę 200 ml wody (85°C).",
         "Parz krótko (5 min), aby napar był łagodny.",
-        "Pij letni małymi łykami."
+        "Pij letni małymi łykami.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Dobry po lekkim posiłku (po ok. 30 min).",
       "dietNoteUk": "Добре через 30 хв після їжі."
@@ -4977,7 +5333,9 @@
       "steps": [
         "Zalej torebkę gorącą wodą (90°C).",
         "Parz 4–5 min, wyjmij torebkę.",
-        "Pij ciepłą (nie wrzącą)."
+        "Pij ciepłą (nie wrzącą).",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Bezpieczna alternatywa dla czarnej kawy i mocnej herbaty.",
       "dietNoteUk": "Безпечна заміна кави й міцного чаю."
@@ -5014,7 +5372,9 @@
       "steps": [
         "Zalej torebkę 220 ml wody (85°C).",
         "Parz tylko 3 min, aby nie była kwaśna.",
-        "Pij letnią małymi łykami."
+        "Pij letnią małymi łykami.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "Jeśli piecze w żołądku — zamień na rumianek lub rooibos.",
       "dietNoteUk": "При печії замініть на ромашку."
@@ -5051,7 +5411,9 @@
       "steps": [
         "Zalej torebkę wodą 85°C.",
         "Parz tylko 3 min, przecedź.",
-        "Pij letnią małymi łykami."
+        "Pij letnią małymi łykami.",
+        "Przykryj kubek lub garnek spodeczkiem na czas parzenia. Przed piciem sprawdź temperaturę palcem lub łyżeczką — napój ma być przyjemnie ciepły (ok. 40–45°C), nie wrzący.",
+        "Pij małymi łykami ok. 30 minut przed lub po posiłku (nie w trakcie jedzenia)."
       ],
       "dietNote": "UWAGA: jeśli jest zgaga lub refluks — oznacz Miętę jako „Zakaz”.",
       "dietNoteUk": "УВАГА: при печії позначте м'яту як «Заборона»."
