@@ -1,5 +1,5 @@
 {
-  "version": "4.1.0",
+  "version": "4.2.0",
   "updatedAt": "2026-12-31T18:01:00Z",
   "diagnosisContext": "Delikatna, miękka kuchnia na co dzień — 100 przepisów (50 słonych + 50 słodkich i napojów).",
   "defaultRestrictions": {
@@ -889,7 +889,7 @@
       "textureUk": "Дуже м'яке пюре",
       "shortDescription": "Słodkawy, miękki burak pieczony w całości bez tłuszczu i soli.",
       "shortDescriptionUk": "Солодкавий м'який буряк, запечений без жиру й солі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/330px-Detroitdarkredbeets.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/330px-Borscht_served.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "burak",
@@ -922,7 +922,7 @@
       "textureUk": "М'яке пюре",
       "shortDescription": "Sypki, łagodny ziemniak pieczony w piekarniku z odrobiną świeżego masła.",
       "shortDescriptionUk": "Ніжна запечена картопля зі шматочком свіжого масла.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/BakedPotatoWithButter.jpg/330px-BakedPotatoWithButter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sous_vide_mashed_potatoes.jpg/330px-Sous_vide_mashed_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "ziemniak",
@@ -1251,7 +1251,7 @@
       "textureUk": "Легкий крем",
       "shortDescription": "Bardzo lekka zupka z obranej cukinii i ziemniaka.",
       "shortDescriptionUk": "Дуже легкий супчик з очищеного кабачка й картоплі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Cream_of_broccoli_soup.jpg/330px-Cream_of_broccoli_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "cukinia",
@@ -1304,7 +1304,7 @@
       "textureUk": "Гладкий крем",
       "shortDescription": "Delikatna cukinia zagęszczona miękkim białym ryżem.",
       "shortDescriptionUk": "Ніжний кабачок, загущений м'яким білим рисом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vichyssoise.jpg/330px-Vichyssoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "cukinia",
@@ -1465,7 +1465,7 @@
       "textureUk": "Гладкий рожевий крем",
       "shortDescription": "Słodkawy, łagodny burak bez octu i czosnku.",
       "shortDescriptionUk": "Солодкавий буряк без оцту й часнику.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/330px-Detroitdarkredbeets.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/330px-Borscht_served.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "burak",
@@ -1519,7 +1519,7 @@
       "textureUk": "Оксамитовий крем",
       "shortDescription": "Gęsty, ciepły krem z gotowanego buraka i ryżu.",
       "shortDescriptionUk": "Густий теплий крем із буряка та рису.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/330px-Detroitdarkredbeets.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/330px-Borscht_served.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "burak",
@@ -1620,7 +1620,7 @@
       "textureUk": "Світлий гладкий крем",
       "shortDescription": "Delikatna biała zupa krem o łagodnym aromacie.",
       "shortDescriptionUk": "Ніжний білий крем-суп із м'яким ароматом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sous_vide_mashed_potatoes.jpg/330px-Sous_vide_mashed_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cauliflower_puree.jpg/330px-Cauliflower_puree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "seler",
@@ -1672,7 +1672,7 @@
       "textureUk": "Гладкий білковий крем",
       "shortDescription": "Lekki, pożywny obiad z gotowanej piersi kurczaka i ryżu.",
       "shortDescriptionUk": "Легкий поживний обід із вареної курки та рису.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Velout%C3%A9_de_mousseron.jpg/330px-Velout%C3%A9_de_mousseron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kurczak",
@@ -1836,7 +1836,7 @@
       "textureUk": "Легкий білковий крем",
       "shortDescription": "Bardzo delikatny obiad białkowy z obranej cukinii.",
       "shortDescriptionUk": "Дуже ніжний білковий обід з очищеного кабачка.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/CSA-Striped-Zucchini.jpg/330px-CSA-Striped-Zucchini.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vichyssoise.jpg/330px-Vichyssoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kurczak",
@@ -1945,7 +1945,7 @@
       "textureUk": "Гладке пюре",
       "shortDescription": "Delikatnie parowany kurczak i słodkawy batat.",
       "shortDescriptionUk": "Ніжна курка на парі та солодкавий батат.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG/330px-K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kurczak",
@@ -2055,7 +2055,7 @@
       "textureUk": "Гладкий білковий крем",
       "shortDescription": "Chudy indyk z miękkim ryżem jaśminowym lub białym.",
       "shortDescriptionUk": "Пісна індичка з м'яким рисом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Velout%C3%A9_de_mousseron.jpg/330px-Velout%C3%A9_de_mousseron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "indyk",
@@ -2164,7 +2164,7 @@
       "textureUk": "Дуже м'який крем",
       "shortDescription": "Lekki kuskus, obrana cukinia i gotowany indyk.",
       "shortDescriptionUk": "Легкий кускус, очищений кабачок та індичка.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Vichyssoise.jpg/330px-Vichyssoise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "indyk",
@@ -2273,7 +2273,7 @@
       "textureUk": "Гладке білкове пюре",
       "shortDescription": "Delikatna gotowana cielęcina w kremie ziemniaczano-marchwiowym.",
       "shortDescriptionUk": "Ніжна варена телятина у картопляному кремі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/330px-Chicken_Noodle_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Broth_hg.jpg/330px-Broth_hg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "cielecina",
@@ -2430,7 +2430,7 @@
       "textureUk": "Гладкий рибний крем",
       "shortDescription": "Delikatny dorsz gotowany w wodzie bez ości.",
       "shortDescriptionUk": "Ніжна тріска, зварена без кісток.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Quail_07_bg_041506.jpg/330px-Quail_07_bg_041506.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "dorsz",
@@ -2590,7 +2590,7 @@
       "textureUk": "Гладкий крем",
       "shortDescription": "Biały ryż i chudy filet z mintaja w delikatnej zupce.",
       "shortDescriptionUk": "Білий рис і філе минтая в ніжному супі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Quail_07_bg_041506.jpg/330px-Quail_07_bg_041506.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "mintaj",
@@ -2644,7 +2644,7 @@
       "textureUk": "Гладкий рибний крем",
       "shortDescription": "Delikatna słodkowodna ryba z miękkim kuskusem.",
       "shortDescriptionUk": "Ніжна риба з м'яким кускусом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Uha_013.jpg/330px-Uha_013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "sandacz",
@@ -2871,7 +2871,7 @@
       "textureUk": "Шовковистий крем",
       "shortDescription": "Wartościowe jajko zmiksowane w łagodnej zupce ziemniaczanej.",
       "shortDescriptionUk": "Цінне яйце у ніжному картопляному супі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Sous_vide_mashed_potatoes.jpg/330px-Sous_vide_mashed_potatoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/5-Minute_Egg_Drop_Soup-5_%2832079790121%29.jpg/330px-5-Minute_Egg_Drop_Soup-5_%2832079790121%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "jajko",
@@ -2918,7 +2918,7 @@
       "textureUk": "Дуже легкий і м'який",
       "shortDescription": "Samo delikatne białko jajka ścięte na parze.",
       "shortDescriptionUk": "Сам ніжний білок яйця на парі.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Scrambed_eggs.jpg/330px-Scrambed_eggs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/330px-FoodOmelete.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "bialko_jajka",
@@ -3050,7 +3050,7 @@
       "textureUk": "Кремова каша",
       "shortDescription": "Miękka bezglutenowa polenta z masłem i koperkiem.",
       "shortDescriptionUk": "М'яка безглютенова полента з маслом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cotechino-Servito-Polenta-Lenticchie.jpg/330px-Cotechino-Servito-Polenta-Lenticchie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Grits1.jpg/330px-Grits1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kasza_kukurydziana",
@@ -3142,7 +3142,7 @@
       "textureUk": "Гладка паста",
       "shortDescription": "Szybka przekąska bez gotowania o wysokiej wartości kalorycznej.",
       "shortDescriptionUk": "Швидкий поживний перекус без варіння.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/330px-Persea_americana_fruit_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Labneh01.jpg/330px-Labneh01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "awokado",
@@ -3188,7 +3188,7 @@
       "textureUk": "Оксамитова паста",
       "shortDescription": "Bardzo miękkie i odżywcze awokado z jajkiem.",
       "shortDescriptionUk": "Дуже м'яке й поживне авокадо з яйцем.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/330px-Persea_americana_fruit_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Cottagecheese200px.jpg/330px-Cottagecheese200px.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "awokado",
@@ -3268,7 +3268,7 @@
       "textureUk": "Гладке пюре",
       "shortDescription": "Młody groszek zielony przetarty przez sitko bez łupinek.",
       "shortDescriptionUk": "Молодий горошок, протертий через сито.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cream_of_spinach_soup_%28rotated%29.jpg/330px-Cream_of_spinach_soup_%28rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hernekeitto.jpg/330px-Hernekeitto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "groszek_mlody",
@@ -3313,7 +3313,7 @@
       "textureUk": "Гладкий крем",
       "shortDescription": "Bardzo łagodny krem ze sparzonego pomidora bez skórki i ryżu.",
       "shortDescriptionUk": "Дуже лагідний суп із помідора без шкірки та рису.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Carrot_soup.jpg/330px-Carrot_soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tomato_soup%2C_plant-based_%2844040252791%29.jpg/330px-Tomato_soup%2C_plant-based_%2844040252791%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "pomidor",
@@ -3394,7 +3394,7 @@
       "textureUk": "М'яке пюре",
       "shortDescription": "Naturalnie słodka gruszka upieczona bez skórki i pestek.",
       "shortDescriptionUk": "Природно солодка груша, запечена без шкірки.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/330px-Pears.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hot_and_Sweet_Baked_Apples_-_50495578482.jpg/330px-Hot_and_Sweet_Baked_Apples_-_50495578482.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "gruszka",
@@ -3467,7 +3467,7 @@
       "textureUk": "Гладке пюре",
       "shortDescription": "Słodki, ciepły deser z dojrzałej gruszki bez skórki.",
       "shortDescriptionUk": "Солодкий теплий десерт зі стиглої груші.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pears.jpg/330px-Pears.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Applesauce.jpg/330px-Applesauce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "gruszka",
@@ -3553,7 +3553,7 @@
       "textureUk": "Оксамитове пюре",
       "shortDescription": "Miękka brzoskwinia obrana ze skórki i duszona do miękkości.",
       "shortDescriptionUk": "М'який персик без шкірки, тушкований.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Illustration_Prunus_persica_clean_no_descr.jpg/330px-Illustration_Prunus_persica_clean_no_descr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Custard.jpg/330px-Custard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "brzoskwinia",
@@ -3593,7 +3593,7 @@
       "textureUk": "Гладке пюре",
       "shortDescription": "Słodkie morele duszone krótko i zmiksowane na gładko.",
       "shortDescriptionUk": "Солодкі абрикоси у вигляді гладкого пюре.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Apricot_and_cross_section.jpg/330px-Apricot_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Fruits_jam_variants.jpg/330px-Fruits_jam_variants.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "morela",
@@ -3633,7 +3633,7 @@
       "textureUk": "Солодке пюре",
       "shortDescription": "Delikatna gotowana nektarynka z kremowym bananem.",
       "shortDescriptionUk": "Ніжний нектарин із кремовим бананом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Illustration_Prunus_persica_clean_no_descr.jpg/330px-Illustration_Prunus_persica_clean_no_descr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Custard.jpg/330px-Custard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "nektarynka",
@@ -3678,7 +3678,7 @@
       "textureUk": "Дуже м'який крем",
       "shortDescription": "Najprostsza możliwa przekąska — dojrzały banan rozgnieciony widelcem.",
       "shortDescriptionUk": "Найпростіший перекус — стиглий банан.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bananavarieties.jpg/330px-Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Applesauce.jpg/330px-Applesauce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "banan",
@@ -3710,7 +3710,7 @@
       "textureUk": "Кремовий десерт",
       "shortDescription": "Bardzo miękki i słodki banan podgrzany w piekarniku.",
       "shortDescriptionUk": "Дуже м'який солодкий банан із духовки.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bananavarieties.jpg/330px-Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Hot_and_Sweet_Baked_Apples_-_50495578482.jpg/330px-Hot_and_Sweet_Baked_Apples_-_50495578482.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "banan",
@@ -3788,7 +3788,7 @@
       "textureUk": "Гладкий мус",
       "shortDescription": "Lekki, świeży mus z miękkiego melona w temperaturze pokojowej.",
       "shortDescriptionUk": "Легкий мус зі стиглої дині.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cantaloupe_and_canary_melon.jpg/330px-Cantaloupe_and_canary_melon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kiwi_Smoothie.jpg/330px-Kiwi_Smoothie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "melon",
@@ -3820,7 +3820,7 @@
       "textureUk": "Рідкий мус",
       "shortDescription": "Bardzo lekki i odświeżający mus bez pestek.",
       "shortDescriptionUk": "Дуже легкий мус без насіння.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/330px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/330px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "arbuz",
@@ -3898,7 +3898,7 @@
       "textureUk": "Гладкий крем",
       "shortDescription": "Zmiksowana owsianka na wodzie z miękkim gotowanym jabłkiem.",
       "shortDescriptionUk": "Зблендерована вівсянка з вареним яблуком.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oatmeal.jpg/330px-Oatmeal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Oatmeal_%281%29.jpg/330px-Oatmeal_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "platki_owsiane",
@@ -4083,7 +4083,7 @@
       "textureUk": "Гладка кашка",
       "shortDescription": "Miękka kasza manna na wodzie z brzoskwinią bez skórki.",
       "shortDescriptionUk": "М'яка манна каша з персиком без шкірки.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Illustration_Prunus_persica_clean_no_descr.jpg/330px-Illustration_Prunus_persica_clean_no_descr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Griessbrei.jpg/330px-Griessbrei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kasza_manna",
@@ -4174,7 +4174,7 @@
       "textureUk": "Гладкий рисовий крем",
       "shortDescription": "Delikatny ryż jaśminowy z gotowaną słodką gruszką.",
       "shortDescriptionUk": "Ніжний рис жасмин із вареною грушею.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/330px-Kheer_with_condensed_milk..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kheer.jpg/330px-Kheer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "ryz_jasmin",
@@ -4221,7 +4221,7 @@
       "textureUk": "Пухкий крем",
       "shortDescription": "Błyskawiczne płatki ryżowe z gotowanym słodkim jabłkiem.",
       "shortDescriptionUk": "Швидкі рисові пластівці з вареним яблуком.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kheer_with_condensed_milk..JPG/330px-Kheer_with_condensed_milk..JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kheer.jpg/330px-Kheer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "platki_ryzowe",
@@ -4357,7 +4357,7 @@
       "textureUk": "Оксамитовий пудинг",
       "shortDescription": "Miękka kasza jaglana na wodzie ze słodkim bananem.",
       "shortDescriptionUk": "М'яке пшоно з бананом.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Custard.jpg/330px-Custard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Grits1.jpg/330px-Grits1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kasza_jaglana",
@@ -4403,7 +4403,7 @@
       "textureUk": "Гладка кашка",
       "shortDescription": "Miękka kaszka kukurydziana z gotowanym słodkim jabłkiem.",
       "shortDescriptionUk": "М'яка кукурудзяна кашка з яблуком.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Cotechino-Servito-Polenta-Lenticchie.jpg/330px-Cotechino-Servito-Polenta-Lenticchie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Grits1.jpg/330px-Grits1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kasza_kukurydziana",
@@ -4449,7 +4449,7 @@
       "textureUk": "М'який крем",
       "shortDescription": "Szybki kuskus duszony z morelą bez skórki.",
       "shortDescriptionUk": "Швидкий кускус з абрикосом без шкірки.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Oatmeal_%281%29.jpg/330px-Oatmeal_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kuskus",
@@ -4578,7 +4578,7 @@
       "textureUk": "Гладкий кисіль без шкірки",
       "shortDescription": "Delikatny kisiel z wywaru jagodowego bez skórek i pestek.",
       "shortDescriptionUk": "Ніжний кисіль із чорниці без шкірок.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Blueberries.jpg/330px-Blueberries.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Red_Currant_Kissel.jpg/330px-Red_Currant_Kissel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "jagoda",
@@ -4624,7 +4624,7 @@
       "textureUk": "Гладкий кисіль без кісточок",
       "shortDescription": "Aromatyczny napój-kisiel z malin dokładnie przecedzony przez sitko.",
       "shortDescriptionUk": "Ароматний кисіль із малини без кісточок.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Raspberries_%28Rubus_idaeus%29.jpg/330px-Raspberries_%28Rubus_idaeus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Red_Currant_Kissel.jpg/330px-Red_Currant_Kissel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "malina",
@@ -4670,7 +4670,7 @@
       "textureUk": "Слизовий, огортаючий",
       "shortDescription": "Kojący kleik z mielonego siemienia lnianego dla żołądka.",
       "shortDescriptionUk": "Заспокійливий слиз із льону для шлунка.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_16%29_BHL303594.jpg/330px-K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_16%29_BHL303594.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Compote.jpg/330px-Compote.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "siemie_lniane",
@@ -4708,7 +4708,7 @@
       "textureUk": "Оксамитовий сирок",
       "shortDescription": "Wysokobiałkowy słodki krem bez gotowania.",
       "shortDescriptionUk": "Високобілковий солодкий крем без варіння.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Cottagecheese200px.jpg/330px-Cottagecheese200px.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Panna_Cotta_with_cream_and_garnish.jpg/330px-Panna_Cotta_with_cream_and_garnish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "twarog",
@@ -4754,7 +4754,7 @@
       "textureUk": "Дуже гладкий сирок",
       "shortDescription": "Szybka przekąska z delikatnego serka i gotowanego jabłka.",
       "shortDescriptionUk": "Швидкий перекус із сирка та вареного яблука.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/330px-Joghurt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Labneh01.jpg/330px-Labneh01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "serek_homo",
@@ -4794,7 +4794,7 @@
       "textureUk": "Густий гладкий крем",
       "shortDescription": "Kaloryczny, łagodny deser z gęstego jogurtu greckiego i banana.",
       "shortDescriptionUk": "Калорійний лагідний десерт із грецького йогурту.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/330px-Joghurt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Labneh01.jpg/330px-Labneh01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "jogurt_grecki",
@@ -4832,7 +4832,7 @@
       "textureUk": "Гладкий крем",
       "shortDescription": "Łagodny jogurt z ciepłym musem z duszonej gruszki.",
       "shortDescriptionUk": "Лагідний йогурт із пюре з тушкованої груші.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/330px-Joghurt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Labneh01.jpg/330px-Labneh01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "jogurt",
@@ -4917,7 +4917,7 @@
       "textureUk": "Легкий мус",
       "shortDescription": "Orzeźwiający, ale łagodny mus z melona i kefiru.",
       "shortDescriptionUk": "Освіжаючий лагідний мус із дині й кефіру.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cantaloupe_and_canary_melon.jpg/330px-Cantaloupe_and_canary_melon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kefir_in_a_glass.JPG/330px-Kefir_in_a_glass.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "kefir",
@@ -4955,7 +4955,7 @@
       "textureUk": "Легкий напій",
       "shortDescription": "Łagodna maślanka połączona z musem z obranej brzoskwini.",
       "shortDescriptionUk": "Ніжна маслянка з персиковим пюре.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kefir_in_a_glass.JPG/330px-Kefir_in_a_glass.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/330px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "maslanka",
@@ -4994,7 +4994,7 @@
       "textureUk": "Дуже м'які",
       "shortDescription": "Stary, sprawdzony i bardzo spokojny posiłek na wrażliwy żołądek.",
       "shortDescriptionUk": "Перевірений спокійний перекус для чутливого шлунка.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kamomillasaunio_%28Matricaria_recutita%29.JPG/330px-Kamomillasaunio_%28Matricaria_recutita%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "sucharki",
@@ -5198,7 +5198,7 @@
       "textureUk": "Теплий трав'яний чай",
       "shortDescription": "Ulubiony kojący napar do picia między posiłkami.",
       "shortDescriptionUk": "Улюблений заспокійливий чай.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kamomillasaunio_%28Matricaria_recutita%29.JPG/330px-Kamomillasaunio_%28Matricaria_recutita%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "rumianek",
@@ -5237,7 +5237,7 @@
       "textureUk": "Заспокійливий настій",
       "shortDescription": "Delikatna herbata z melisy — uspokaja żołądek i ułatwia sen.",
       "shortDescriptionUk": "Ніжний чай із меліси — заспокоює та допомагає спати.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lemon_balm_plant.jpg/330px-Lemon_balm_plant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Peppermint_tea_2.jpg/330px-Peppermint_tea_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "melisa",
@@ -5276,7 +5276,7 @@
       "textureUk": "Лагідний настій",
       "shortDescription": "Tradycyjna herbatka pomagająca przy lekkich wzdęciach.",
       "shortDescriptionUk": "Трав'яний чай при легкому здутті.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Foeniculum_July_2011-1a.jpg/330px-Foeniculum_July_2011-1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Green_tea_3_appearances.jpg/330px-Green_tea_3_appearances.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "koper_wloski",
@@ -5315,7 +5315,7 @@
       "textureUk": "Лагідний напій",
       "shortDescription": "Naturalnie słodkawa czerwona herbatka bez kofeiny i goryczy.",
       "shortDescriptionUk": "Природно солодкавий чай без кофеїну.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rooibos_geschnitten.jpg/330px-Rooibos_geschnitten.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Hibiscus_Delight_tisane.jpg/330px-Hibiscus_Delight_tisane.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "rooibos",
@@ -5354,7 +5354,7 @@
       "textureUk": "Ніжний настій",
       "shortDescription": "Bardzo słabo parzona dzika róża (mało kwaśna).",
       "shortDescriptionUk": "Дуже слабкий настій шипшини.",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Rose_hips.jpg/330px-Rose_hips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Nyponsoppa.jpg/330px-Nyponsoppa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "ingredients": [
         {
           "id": "dzika_roza",
